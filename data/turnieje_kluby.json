@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-11-28T13:02:36+00:00",
-  "liczba_turniejow": 55,
+  "pobrano_utc": "2026-11-29T13:27:22+00:00",
+  "liczba_turniejow": 51,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-11-01&data_do=2026-11-30&zakladka=0",
@@ -33,46 +33,6 @@
     }
   ],
   "turnieje": [
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Grand Prix Mazowsza Juniorów",
-      "data_od": "2026-11-28",
-      "data_do": "2026-11-28",
-      "miasto": "Warszawa",
-      "miejsce": "Park Tennis Academy, Warszawa",
-      "kategorie": "JUNIORZY U12 JUNIORZY U14 JUNIORZY U16 JUNIORZY U18",
-      "url": "https://kluby.org/turnieje/12523"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Perun Kids Cup",
-      "data_od": "2026-11-28",
-      "data_do": "2026-11-28",
-      "miasto": "Warszawa",
-      "miejsce": "Perun Wesoła, Warszawa",
-      "kategorie": "TENIS10 CZERWONA (Chłopcy) TENIS10 CZERWONA (Dziewczynki) TENIS10 ZIELONA (Chłopcy) TENIS10 ZIELONA (Dziewczynki)",
-      "url": "https://kluby.org/turnieje/12311"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "TENES GMP Single Cup kat. kobiety OPEN",
-      "data_od": "2026-11-28",
-      "data_do": "2026-11-28",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "KOBIETY OPEN",
-      "url": "https://kluby.org/turnieje/12300"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
-      "data_od": "2026-11-28",
-      "data_do": "2026-11-28",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12425"
-    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "Indywidualny Turniej Tenisa Open",

@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-11-28T13:01:54+00:00",
+  "pobrano_utc": "2026-11-29T13:26:41+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Cuply Masters Stargard 28.11 - dla zaawansowanych",
-      "data_od": "2026-11-28",
-      "data_do": "2026-11-28",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/cuply-stargard-masters-open"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Cuply Challenger Szczecin 29.11 - do 4.0 NTRP",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "MAJERAN - ZOOM Tenis CUP X (Futures do 2.5 NTRP)",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19",
+      "miasto": "Szczecin",
+      "miejsce": "Zoom Tennis Academy, Szczecin",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x"
     }
   ]
 }
