@@ -1,15 +1,15 @@
 {
   "rok": 2026,
-  "aktualizacja_utc": "2026-11-23T16:32:41+00:00",
+  "aktualizacja_utc": "2026-11-30T17:30:20+00:00",
   "bledy_zrodel": [],
   "liczba_rekordow_zrodlowych": {
-    "PZT TOP": 174,
+    "PZT TOP": 177,
     "TKKF Skanda": 33,
-    "Cuply": 44,
-    "PLT": 510,
-    "Kluby.org": 541
+    "Cuply": 46,
+    "PLT": 515,
+    "Kluby.org": 545
   },
-  "liczba_po_filtrze_dat_i_roku": 1302,
+  "liczba_po_filtrze_dat_i_roku": 1316,
   "liczba_odrzuconych_jakosc": 2,
   "odrzucone_jakosc": [
     {
@@ -35,21 +35,21 @@
       ]
     }
   ],
-  "liczba_po_kontroli_jakosci": 1300,
+  "liczba_po_kontroli_jakosci": 1314,
   "liczba_potencjalnych_par_duplikatow": 0,
-  "liczba_niezweryfikowanych": 549,
+  "liczba_niezweryfikowanych": 553,
   "liczba_wg_statusu_archiwum": {
-    "niezweryfikowany": 549,
-    "rozegrany": 163,
-    "zakonczony_wg_zrodla": 588
+    "niezweryfikowany": 553,
+    "rozegrany": 166,
+    "zakonczony_wg_zrodla": 595
   },
   "audyt": {
-    "aktualizacja_utc": "2026-11-23T16:32:46+00:00",
-    "pzt_liczba": 172,
-    "pzt_szczegoly_pobrane_w_tym_przebiegu": 6,
+    "aktualizacja_utc": "2026-11-30T17:30:25+00:00",
+    "pzt_liczba": 175,
+    "pzt_szczegoly_pobrane_w_tym_przebiegu": 5,
     "pzt_bledy_szczegolow": 0,
-    "pzt_z_miastem": 172,
-    "pzt_z_potwierdzonymi_wynikami": 163,
+    "pzt_z_miastem": 175,
+    "pzt_z_potwierdzonymi_wynikami": 166,
     "pzt_bez_potwierdzonych_wynikow": 9,
     "liczba_kandydatow_duplikatow": 0,
     "kandydaci_wg_pewnosci": {}
