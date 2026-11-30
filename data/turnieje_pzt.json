@@ -1,39 +1,9 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-11-29T13:26:39+00:00",
-  "liczba_turniejow": 16,
+  "pobrano_utc": "2026-11-30T15:30:37+00:00",
+  "liczba_turniejow": 13,
   "turnieje": [
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "VOLVO Zwierzyniec Cup 2026",
-      "data_od": "2026-11-27",
-      "data_do": "2026-11-29",
-      "miasto": "Białystok",
-      "ranga": "2",
-      "kategorie": "35+, Open Amator, Open",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=90BEF6A3-95D9-4EDC-8F2B-F026D634350F"
-    },
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
-      "data_od": "2026-11-28",
-      "data_do": "2026-11-29",
-      "miasto": "KEDZIERZYN-KOZLE",
-      "ranga": "3",
-      "kategorie": "50+, 60+",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=EB0A88D5-D047-49B4-B9C2-6D9830751765"
-    },
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "SMECZ PIASECZNO",
-      "data_od": "2026-11-29",
-      "data_do": "2026-11-29",
-      "miasto": "PIASECZNO",
-      "ranga": "3",
-      "kategorie": "60+, 70+, 80+",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=EDDE49D4-949E-4CCC-AA6B-9B033647BEB5"
-    },
     {
       "zrodlo": "PZT TOP",
       "nazwa": "SMESCZ PIASECZNO",
@@ -151,7 +121,7 @@
       "data_do": "2027-01-10",
       "miasto": "Stalowa Wola",
       "ranga": "3",
-      "kategorie": "Open Amator",
+      "kategorie": "Open Amator, Open",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=D8B08A83-75FD-463D-863E-327B4C3B5394"
     },
     {
