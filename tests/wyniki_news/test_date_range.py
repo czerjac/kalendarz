@@ -1,6 +1,6 @@
 import unittest
 from datetime import date
-from wyniki_news.build import overlaps_date_range, weekly_window, auto_fetch_due
+from wyniki_news.build import overlaps_date_range, weekly_window, auto_fetch_due, skip_scheduled_snapshot
 
 class DateRangeTests(unittest.TestCase):
     def test_overlap_includes_spanning_tournament(self):
@@ -26,5 +26,14 @@ class DateRangeTests(unittest.TestCase):
         self.assertFalse(auto_fetch_due(older, {}, today))
         current=dict(old, data_do='2026-11-29')
         self.assertTrue(auto_fetch_due(current, {old['url']:{'ready':True}}, today))
+
+    def test_tuesday_refresh_not_skipped_after_monday(self):
+        monday={'run_date':'2026-11-30', 'generated_at':'2026-11-30T06:12:00+00:00'}
+        tuesday={'run_date':'2026-11-30', 'generated_at':'2026-12-01T10:12:00+00:00'}
+        self.assertTrue(skip_scheduled_snapshot(monday, date(2026, 11, 30)))
+        self.assertFalse(skip_scheduled_snapshot(monday, date(2026, 12, 1)))
+        self.assertTrue(skip_scheduled_snapshot(tuesday, date(2026, 12, 1)))
+        self.assertFalse(skip_scheduled_snapshot(monday, date(2026, 12, 2)))
+        self.assertTrue(skip_scheduled_snapshot(tuesday, date(2026, 12, 2)))
 
 if __name__=='__main__': unittest.main()
