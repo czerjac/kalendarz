@@ -39,17 +39,32 @@ Próba użycia skryptu nie zastępuje prawnej oceny wykorzystania zbioru wynikó
 
 ---
 
-## Harmonogram
+## Harmonogram, wyników z weekendu i ręczne uruchomienie
 
-`wyniki-newsy.yml`: wtorek 04:00, `Europe/Warsaw` (uwzględnia czas letni). GitHub może opóźnić zadanie; harmonogram wymaga aktywnego workflow na głównej gałęzi. Ręczne uruchomienie jest dostępne w Actions.
+Kolektor GitHub Actions `wyniki-newsy.yml` jest zaplanowany na **poniedziałek 05:17** (pierwsze relacje z weekendu) i **wtorek 09:17** (powtórny odczyt, nawet jeśli poniedziałkowa paczka już istnieje). **Środa 09:17** jest zapasem, gdy wtorkowy odczyt nie został uruchomiony. Czasy są w `Europe/Warsaw`; GitHub Actions nie gwarantuje punktualności, dlatego wtyczka WordPress ma także powtórne próby.
 
-Kolektor sprawdza wyłącznie turnieje zakończone w poprzednich siedmiu dniach kalendarzowych: wtorek–poniedziałek. WordPress odbiera tylko zestaw z ostatniego wtorku i tylko ten sam zakres siedmiu dni. Nie ma automatycznego uzupełniania starszych wyników. Starsze przygotowane archiwum pozostaje dostępne przez przycisk w panelu; jego ponowne pobranie ze źródeł wymaga ręcznego polecenia `python -m wyniki_news.build --backfill`.
+Wszystkie standardowe przebiegi pobierają turnieje z poprzedniego, zakończonego tygodnia **poniedziałek–niedziela**, a także powtarzają odczyty **niepełnych lub błędnych** danych z poprzednich 14 dni (razem okno 21 dni). Ręczne **Run workflow** na GitHubie zawsze pobiera dane ponownie. Duplikaty wpisów są blokowane identyfikatorem i fingerprintem. Dla starszych dat istnieją parametry `--date-from` / `--date-to` i `--backfill` uruchamiane osobno; przycisk panelu nie zmienia tego zakresu.
 
-Wtyczka odbiera plik raz w tygodniu, we wtorek o 04:30 czasu polskiego, po przygotowaniu danych przez GitHub. Automatyczny import obejmuje cały tygodniowy zestaw; limit 10 dotyczy tylko ręcznego importu archiwum. Nie ma godzinowego sprawdzania ani automatycznych ponowień. WP-Cron zależy od ruchu: aby wykonać odbiór bez odwiedzin, wystarczy uruchomienie WordPress Cron na hostingu raz we wtorek o 04:30. Nie zmieniaj harmonogramów wymaganych przez inne wtyczki. GitHub może opóźnić zadanie; gdy świeżego zestawu zabraknie, w raporcie będzie komunikat i potrzebny będzie import ręczny. Godzina rozpoczęcia zbierania nie jest gwarancją dokładnej godziny publikacji.
+WordPress odbiera paczkę w poniedziałek od 06:30 oraz zapasowo dwa razy dziennie w poniedziałek, wtorek i środę. Wtyczka wymaga ruchu na stronie lub standardowego wywoływania WP-Cron przez hosting. Każdy automatyczny import może uzupełnić wyniki z 21 dni, ale nie nadpisze ręcznie edytowanych lub opublikowanych treści; korekty będą w metaboxie do zatwierdzenia.
+
+### Przycisk w WordPressie
+
+Wtyczka w wersji **0.5.0** pokazuje w menu **Narzędzia → Wyniki Tenis NET** dwa oddzielne przyciski:
+1. **Uruchom pobieranie wyników na GitHubie** — wywołuje GitHub `workflow_dispatch` dla gałęzi `main`; nie importuje od razu, lecz zleca osobny proces; ma zabezpieczenia CSRF, uprawnienie `manage_options` i blokadę przypadkowego powtórzenia przez 3 minuty.
+2. **Zaimportuj najnowsze wyniki z GitHuba** — pobiera ostatni przygotowany `feed.json` i sprawdza jego tygodniową datę. Nie uruchamia scraperów.
+
+Do pierwszego przycisku trzeba jednorazowo utworzyć fine-grained GitHub PAT, ograniczony do repozytorium `czerjac/kalendarz`, z dostępem **Actions: Read and write**, i umieścić go **wyłącznie po stronie serwera WordPress**, w `wp-config.php`, np.:
+```php
+define('TNW_GITHUB_WORKFLOW_TOKEN', 'TUTAJ_WKLEJ_TOKEN_NA_SERWERZE');
+```
+Nie umieszczaj rzeczywistego tokena w repozytorium, w czacie, w treści wpisu ani w edytorze plików wtyczki. Jeśli brak tokena, wtyczka pokazuje instrukcję, a GitHub nadal można uruchomić ręcznie: https://github.com/czerjac/kalendarz/actions/workflows/wyniki-newsy.yml
+
+GitHub na odpowiedź `workflow_dispatch` zwraca HTTP 204 — oznacza to **przyjęcie zlecenia**, nie zakończenie pobierania ani gotowe szkice. Wtyczka nie przechowuje tokena w opcjach WordPressa i nie wypisuje go w raportach.
+
 
 ## Instalacja
 
-1. Zrób kopię zapasową WordPressa. Zainstaluj ZIP `tenis-net-wyniki-0.1.1.zip` przez Wtyczki → Dodaj nową → Wyślij wtyczkę; włącz. Jeśli masz wersję 0.1.0, wybierz zastąpienie aktualnej wtyczki nową wersją. Godzinowe zadanie zostanie usunięte automatycznie; ustawienia i wpisy pozostaną. Nie usuwaj wtyczki kalendarza.
+1. Zrób kopię zapasową WordPressa. Zainstaluj ZIP `tenis-net-wyniki-0.5.0.zip` przez Wtyczki → Dodaj nową → Wyślij wtyczkę; włącz. Jeśli masz wersję 0.1.0, wybierz zastąpienie aktualnej wtyczki nową wersją. Dotychczasowe zadanie tygodniowe zostanie zastąpione wersją poniedziałkową; ustawienia i wpisy pozostaną. Nie usuwaj wtyczki kalendarza.
 2. Narzędzia → Wyniki Tenis NET: wybierz kategorię i autora. Pozostaw szkice oraz wyłączony odbiór automatyczny. Zapisz.
 3. Importuj pierwszych 10 turniejów i sprawdź je w sekcji Wpisy → Szkice: wygląd tabel, polskie znaki, źródło i kategorię.
 4. Gdy próbka jest poprawna, możesz opublikować te szkice zwykłymi narzędziami WordPressa. Zmiana trybu nie publikuje automatycznie identycznych szkiców już zaimportowanych.
