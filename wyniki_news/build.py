@@ -413,6 +413,23 @@ def metadata_for_result(t, known):
     return fallback[0] if len(fallback) == 1 else {}
 
 
+def weekly_window(today):
+    """Fixed Tuesday–Monday week, also when a fallback runs Wednesday/Thursday."""
+    tuesday = today - timedelta(days=(today.weekday() - 1) % 7)
+    return tuesday, tuesday - timedelta(days=7), tuesday - timedelta(days=1)
+
+
+def auto_fetch_due(item, attempts, today):
+    """Fetch the last completed week; retry older incomplete/failed events for 21 days."""
+    _, start, end = weekly_window(today)
+    finished = date.fromisoformat(item.get('data_do') or item['data_od'])
+    if start <= finished <= end:
+        return True
+    if start - timedelta(days=14) <= finished < start:
+        return not attempts.get(item['url'], {}).get('ready', False)
+    return False
+
+
 def overlaps_date_range(item, start, end):
     if start is None or end is None:
         return True
@@ -429,7 +446,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--today', type=date.fromisoformat)
-    ap.add_argument('--backfill', action='store_true', help='Ręcznie odśwież całe archiwum po 1 lipca; domyślnie tylko ostatnie 7 dni')
+    ap.add_argument('--backfill', action='store_true', help='Ręcznie odśwież całe archiwum po 1 lipca; domyślnie ostatni zakończony tydzień i niepełne z 21 dni')
+    ap.add_argument('--skip-if-fresh', action='store_true', help='Dla zapasowego CRON: pomiń odczyt, jeśli tydzień już przygotowano')
     ap.add_argument('--date-from', dest='date_from', type=date.fromisoformat, help='Początek celowanego zakresu YYYY-MM-DD')
     ap.add_argument('--date-to', dest='date_to', type=date.fromisoformat, help='Koniec celowanego zakresu YYYY-MM-DD')
     args = ap.parse_args()
@@ -439,6 +457,12 @@ def main():
         ap.error('--date-from nie może być późniejsza niż --date-to')
     now = datetime.now(timezone.utc)
     today = args.today or datetime.now(ZoneInfo('Europe/Warsaw')).date()
+    tuesday, _, _ = weekly_window(today)
+    if args.skip_if_fresh and not args.backfill and args.date_from is None:
+        previous_feed = load(OUT / 'feed.json', {})
+        if previous_feed.get('run_date') == tuesday.isoformat():
+            print('Zestaw za ten tydzień już istnieje; zapasowy CRON nie powiela odczytów.', flush=True)
+            return
     state = load(OUT / 'stan.json', {'known': {}, 'attempts': {}, 'results': {}})
     state['known'].update(discover())
     candidates = [
@@ -450,9 +474,7 @@ def main():
     for x in candidates:
         if x.get('zrodlo') not in ADAPTERS:
             continue
-        # Weekly snapshot only; older events require an explicit manual backfill.
-        age = (today - date.fromisoformat(x.get('data_do') or x['data_od'])).days
-        if args.backfill or args.date_from is not None or age <= 7:
+        if args.backfill or args.date_from is not None or auto_fetch_due(x, state['attempts'], today):
             jobs.append(x)
     jobs.sort(key=lambda x: (state['attempts'].get(x['url'], {}).get('date', ''), x['data_od'], x.get('zrodlo', '')))
     if args.limit:
@@ -487,7 +509,7 @@ def main():
     feed = {
         'schema_version': 1,
         'generated_at': now.isoformat(),
-        'run_date': today.isoformat(),
+        'run_date': (today if args.backfill or args.date_from is not None else tuesday).isoformat(),
         'cutoff_exclusive': CUTOFF.isoformat(),
         'weekend_start': weekend_start.isoformat(),
         'weekend_end': monday.isoformat(),
