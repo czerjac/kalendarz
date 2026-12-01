@@ -13,7 +13,12 @@ function delete_option($k) { global $options; unset($options[$k]); }
 function user_can(...$a) { return true; }
 function wp_remote_get(...$a) { global $feed; return $feed; }
 function is_wp_error($v) { return false; }
-function wp_remote_retrieve_response_code($r) { return 200; }
+function wp_remote_retrieve_response_code($r) { return $r['_code'] ?? 200; }
+function get_transient($k) { global $options; return $options['_transient_'.$k] ?? false; }
+function set_transient($k,$v,$ttl) { global $options; $options['_transient_'.$k]=$v; return true; }
+function delete_transient($k) { global $options; unset($options['_transient_'.$k]); }
+function wp_json_encode($v) { return json_encode($v); }
+function wp_remote_post($url,$args) { global $dispatch_requests; $dispatch_requests[]=array('url'=>$url,'args'=>$args); return array('_code'=>204); }
 function wp_remote_retrieve_body($r) { return json_encode($r); }
 function get_posts($q) { global $posts,$meta; foreach($posts as $p) {
     if(isset($q['name']) && $p->post_name === $q['name'])return array(clone $p);
@@ -65,18 +70,17 @@ $feed['posts']=array(); for($i=10;$i<23;$i++)$feed['posts'][]=entry($i);
 Tenis_NET_Wyniki::import(true); check(count($posts)===13,'backfill batch limited to ten');
 Tenis_NET_Wyniki::import(true); check(count($posts)===16,'next batch continues without duplicates');
 $now = new DateTimeImmutable('now', new DateTimeZone('Europe/Warsaw'));
-$tuesday = $now->modify('tuesday this week')->setTime(4,0);
-if ($now < $tuesday) $tuesday = $tuesday->modify('-7 days');
-$posts=array(); $meta=array(); $post_terms=array(); $feed['run_date']=$tuesday->format('Y-m-d'); $feed['posts']=array();
-for($i=100;$i<113;$i++) { $e=entry($i); $e['date_end']=$tuesday->modify('-7 days')->format('Y-m-d'); $feed['posts'][]=$e; }
-$old=entry(200); $old['date_end']=$tuesday->modify('-22 days')->format('Y-m-d'); $feed['posts'][]=$old;
-$retry=entry(202,false,'still missing'); $retry['date_end']=$tuesday->modify('-8 days')->format('Y-m-d'); $feed['posts'][]=$retry;
-$future=entry(201); $future['date_end']=$tuesday->format('Y-m-d'); $feed['posts'][]=$future;
+$monday = $now->modify('monday this week')->setTime(0,0);
+$posts=array(); $meta=array(); $post_terms=array(); $feed['run_date']=$monday->format('Y-m-d'); $feed['posts']=array();
+for($i=100;$i<113;$i++) { $e=entry($i); $e['date_end']=$monday->modify('-7 days')->format('Y-m-d'); $feed['posts'][]=$e; }
+$old=entry(200); $old['date_end']=$monday->modify('-22 days')->format('Y-m-d'); $feed['posts'][]=$old;
+$retry=entry(202,false,'still missing'); $retry['date_end']=$monday->modify('-8 days')->format('Y-m-d'); $feed['posts'][]=$retry;
+$future=entry(201); $future['date_end']=$monday->format('Y-m-d'); $feed['posts'][]=$future;
 Tenis_NET_Wyniki::import(false);
 check(count($posts)===14,'weekly import includes last 21 days, skipping older records and current Tuesday');
 check($posts[14]->post_status==='draft','delayed incomplete result stays draft');
 $next=Tenis_NET_Wyniki::next_run(new DateTimeImmutable('2026-10-20 05:00',new DateTimeZone('Europe/Warsaw')));
-check($next->format('Y-m-d H:i P')==='2026-10-27 04:30 +01:00','weekly time survives autumn clock change');
+check($next->format('Y-m-d H:i P')==='2026-10-26 06:30 +01:00','Monday receiver survives autumn clock change');
 
 $posts=array(); $meta=array(); $post_terms=array(); $feed['posts']=array(
     entry(301,true,'plt result','plt'),
@@ -117,3 +121,13 @@ $feed['posts']=array($a,$b,$c);
 Tenis_NET_Wyniki::import(true,'2026-08-29','2026-08-30');
 check(count($posts)===2,'manual date range imports only overlapping tournaments');
 check(isset($posts[1]) && isset($posts[2]),'date range includes tournament spanning into selected weekend');
+
+$dispatch_requests=array();
+check(Tenis_NET_Wyniki::github_dispatch() === false, 'GitHub trigger refuses missing credentials');
+check(count($dispatch_requests)===0, 'missing token does not dispatch');
+define('TNW_GITHUB_WORKFLOW_TOKEN', 'test-only-fake-token');
+check(Tenis_NET_Wyniki::github_dispatch() === true, 'GitHub dispatch accepts HTTP 204');
+check(count($dispatch_requests)===1, 'one workflow dispatch created');
+check($dispatch_requests[0]['url']==='https://api.github.com/repos/czerjac/kalendarz/actions/workflows/wyniki-newsy.yml/dispatches', 'dispatch targets only configured workflow');
+check(json_decode($dispatch_requests[0]['args']['body'], true)['ref']==='main', 'dispatch always uses main');
+check(Tenis_NET_Wyniki::github_dispatch() === false && count($dispatch_requests)===1, 'rapid repeated dispatch is rate-limited');
