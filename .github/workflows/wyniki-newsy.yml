@@ -15,7 +15,13 @@ on:
       - '.github/workflows/wyniki-newsy.yml'
   workflow_dispatch:
   schedule:
-    - cron: '0 4 * * 2'
+    - cron: '17 4 * * 2'
+      timezone: Europe/Warsaw
+    - cron: '17 11 * * 2'
+      timezone: Europe/Warsaw
+    - cron: '17 8 * * 3'
+      timezone: Europe/Warsaw
+    - cron: '17 8 * * 4'
       timezone: Europe/Warsaw
 
 concurrency:
@@ -42,9 +48,14 @@ jobs:
         run: |
           php -l wordpress/tenis-net-wyniki/tenis-net-wyniki.php
           php tests/wyniki_news/wordpress_import_test.php
-      - name: Pobierz dostępne wyniki z poprzednich siedmiu dni
+      - name: Pobierz ostatni zakończony tydzień i ponów niepełne wyniki
         if: github.event_name != 'pull_request'
-        run: python -m wyniki_news.build
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python -m wyniki_news.build --skip-if-fresh
+          else
+            python -m wyniki_news.build
+          fi
       - name: Zapisz wyłącznie osobny katalog wyników
         if: github.event_name != 'pull_request'
         run: |
