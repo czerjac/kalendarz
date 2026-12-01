@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-24T13:13:43.917590+00:00",
-  "run_date": "2026-11-24",
+  "generated_at": "2026-12-01T10:58:13.579029+00:00",
+  "run_date": "2026-11-30",
   "cutoff_exclusive": "2026-07-01",
-  "weekend_start": "2026-11-20",
-  "weekend_end": "2026-11-23",
+  "weekend_start": "2026-11-27",
+  "weekend_end": "2026-11-30",
   "supported_sources": [
     "PLT",
     "Cuply",
@@ -8730,7 +8730,7 @@
     {
       "id": "pzt:9BCCBC4B-7B22-4FF9-A886-CDA244141B72",
       "title": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-11-15)",
-      "content": "<p>W dniu 15 listopada 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Grotowski Tadeusz</strong> – Batorski Stanisław 6:3<br>\n<strong>Batorski Stanisław</strong> – Bąkowski Mirosław 6:0<br>\n<strong>Grotowski Tadeusz</strong> – Bąkowski Mirosław 7:6</p>\n<h4>Grupa B</h4>\n<p><strong>Naskręcki Piotr Leszek</strong> – Kosmacki Andrzej 6:2<br>\n<strong>Naskręcki Piotr Leszek</strong> – Samojłowicz Krzysztof 7:5<br>\n<strong>Samojłowicz Krzysztof</strong> – Kosmacki Andrzej 6:3</p>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Mocoń Marian</strong> – Maranda Piotr 6:4<br>\n<strong>Mocoń Marian</strong> – Wójcik Ryszard 6:2<br>\n<strong>Maranda Piotr</strong> – Wójcik Ryszard 6:1</p>\n<h4>Grupa B</h4>\n<p><strong>Dąbrowski Mirosław</strong> – Witkowski Waldemar 6:1<br>\n<strong>Dąbrowski Mirosław</strong> – Bąk Wiesław 6:2<br>\n<strong>Bąk Wiesław</strong> – Witkowski Waldemar 6:1</p>\n<h3>80+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Kołodziejczyk Andrzej</strong> – Szafrański Zygmunt 6:0<br>\n<strong>Kołodziejczyk Andrzej</strong> – Wróblewski Ksawery 6:0<br>\n<strong>Szafrański Zygmunt</strong> – Wróblewski Ksawery 6:0<br>\n<strong>Kołodziejczyk Andrzej</strong> – Rytych Wojciech 6:0<br>\n<strong>Szafrański Zygmunt</strong> – Rytych Wojciech 6:4<br>\n<strong>Rytych Wojciech</strong> – Wróblewski Ksawery 6:0<br>\n<strong>Kołodziejczyk Andrzej</strong> – Podobas Jan 6:0<br>\n<strong>Szafrański Zygmunt</strong> – Podobas Jan 6:0<br>\n<strong>Wróblewski Ksawery</strong> – Podobas Jan 6:2<br>\n<strong>Rytych Wojciech</strong> – Podobas Jan 6:1</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Mocoń Marian</strong> – Dąbrowski Mirosław 6:0</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Bąk Wiesław</strong> – Maranda Piotr 6:0</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Wójcik Ryszard</strong> – Witkowski Waldemar 6:1</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=9BCCBC4B-7B22-4FF9-A886-CDA244141B72\">PZT TOP — wyniki turnieju</a>.</p>",
+      "content": "<p>W dniu 15 listopada 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Grotowski Tadeusz</strong> – Batorski Stanisław 6:3<br>\n<strong>Batorski Stanisław</strong> – Bąkowski Mirosław 6:0<br>\n<strong>Grotowski Tadeusz</strong> – Bąkowski Mirosław 7:6</p>\n<h4>Grupa B</h4>\n<p><strong>Naskręcki Piotr Leszek</strong> – Kosmacki Andrzej 6:2<br>\n<strong>Naskręcki Piotr Leszek</strong> – Samojłowicz Krzysztof 7:5<br>\n<strong>Samojłowicz Krzysztof</strong> – Kosmacki Andrzej 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Batorski Stanisław</strong> – Naskręcki Piotr Leszek 6:2<br>\n<strong>Grotowski Tadeusz</strong> – Samojłowicz Krzysztof 6:1</p>\n<h4>Finał</h4>\n<p><strong>Batorski Stanisław</strong> – Grotowski Tadeusz 6:4 6:3</p>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Mocoń Marian</strong> – Maranda Piotr 6:4<br>\n<strong>Mocoń Marian</strong> – Wójcik Ryszard 6:2<br>\n<strong>Maranda Piotr</strong> – Wójcik Ryszard 6:1</p>\n<h4>Grupa B</h4>\n<p><strong>Dąbrowski Mirosław</strong> – Witkowski Waldemar 6:1<br>\n<strong>Dąbrowski Mirosław</strong> – Bąk Wiesław 6:2<br>\n<strong>Bąk Wiesław</strong> – Witkowski Waldemar 6:1</p>\n<h3>80+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Kołodziejczyk Andrzej</strong> – Szafrański Zygmunt 6:0<br>\n<strong>Kołodziejczyk Andrzej</strong> – Wróblewski Ksawery 6:0<br>\n<strong>Szafrański Zygmunt</strong> – Wróblewski Ksawery 6:0<br>\n<strong>Kołodziejczyk Andrzej</strong> – Rytych Wojciech 6:0<br>\n<strong>Szafrański Zygmunt</strong> – Rytych Wojciech 6:4<br>\n<strong>Rytych Wojciech</strong> – Wróblewski Ksawery 6:0<br>\n<strong>Kołodziejczyk Andrzej</strong> – Podobas Jan 6:0<br>\n<strong>Szafrański Zygmunt</strong> – Podobas Jan 6:0<br>\n<strong>Wróblewski Ksawery</strong> – Podobas Jan 6:2<br>\n<strong>Rytych Wojciech</strong> – Podobas Jan 6:1</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Mocoń Marian</strong> – Dąbrowski Mirosław 6:0</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Bąk Wiesław</strong> – Maranda Piotr 6:0</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Wójcik Ryszard</strong> – Witkowski Waldemar 6:1</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=9BCCBC4B-7B22-4FF9-A886-CDA244141B72\">PZT TOP — wyniki turnieju</a>.</p>",
       "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=9BCCBC4B-7B22-4FF9-A886-CDA244141B72",
       "source": "PZT TOP",
       "date_start": "2026-11-15",
@@ -8738,7 +8738,6 @@
       "ready": false,
       "issues": [
         "70+. Gra pojedyncza. Mężczyźni: Nieustalony rodzaj drabinki PZT; wymagana kontrola (nie traktować jako głównej)",
-        "ECE30DF6-6C52-47B1-B4F2-CE9AE06F7247: Nie znaleziono tabeli meczów",
         "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ],
       "voivodeship": "",
@@ -8746,7 +8745,7 @@
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "3b369e052f4eb91247e8219512cc6d9b384f4fd579330921f08e451137a0291c"
+      "fingerprint": "ae9bbc4366490d3ac0cb6b5400e3378c41b6067ae0acb43dbb46258aeb410d4d"
     },
     {
       "id": "kluby:12389",
@@ -8768,9 +8767,9 @@
     },
     {
       "id": "pzt:3FCB5F0E-71E3-4988-802A-6A5B66BD2E1D",
-      "title": "SMECZ PIASECZNO — wyniki (2026-11-20)",
-      "content": "<p>W dniu 20 listopada 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>70+. Gra podwójna. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Dąbrowski Mirosław, Lichocki Krzysztof</strong> – Przywara Zbigniew, Han Tadeusz 7:5 6:4<br>\n<strong>Dąbrowski Mirosław, Lichocki Krzysztof</strong> – Kopczyński Andrzej, Wetesko Andrzej 6:2 6:4<br>\n<strong>Kopczyński Andrzej, Wetesko Andrzej</strong> – Przywara Zbigniew, Han Tadeusz 7:5 4:6 10:8</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=3FCB5F0E-71E3-4988-802A-6A5B66BD2E1D\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=3FCB5F0E-71E3-4988-802A-6A5B66BD2E1D",
+      "title": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-11-20)",
+      "content": "<p>W dniu 20 listopada 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>70+. Gra podwójna. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Dąbrowski Mirosław, Lichocki Krzysztof</strong> – Przywara Zbigniew, Han Tadeusz 7:5 6:4<br>\n<strong>Dąbrowski Mirosław, Lichocki Krzysztof</strong> – Kopczyński Andrzej, Wetesko Andrzej 6:2 6:4<br>\n<strong>Kopczyński Andrzej, Wetesko Andrzej</strong> – Przywara Zbigniew, Han Tadeusz 7:5 4:6 10:8</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=3FCB5F0E-71E3-4988-802A-6A5B66BD2E1D\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=3FCB5F0E-71E3-4988-802A-6A5B66BD2E1D",
       "source": "PZT TOP",
       "date_start": "2026-11-20",
       "date_end": "2026-11-20",
@@ -8778,12 +8777,12 @@
       "issues": [
         "Turniej grupowy bez pojedynczego finału — news wymaga kontroli redakcyjnej"
       ],
-      "voivodeship": "mazowieckie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "01ab92056d31394c3597213ec1980bd5f36d04f306ab7565e74af87d8a8aa47d"
+      "fingerprint": "ba14bae94b07f4cd685fdf2258ccde19706320466fa5d162d73f483432b287ed"
     },
     {
       "id": "cuply:110",
@@ -8804,21 +8803,18 @@
     },
     {
       "id": "kluby:12178",
-      "title": "Mixt Open — wyniki (2026-11-21)",
-      "content": "<p>W dniu 21 listopada 2026 na obiekcie Spójnia Górna, Warszawa (Warszawa) rozegrano turniej <em>„Mixt Open”</em> w kategorii DEBEL MIKST. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12178\">Kluby.org — wyniki turnieju</a>.</p>",
+      "title": "Warszawa: Kowal Joanna, Osak Adrian triumfują w turnieju Mixt Open",
+      "content": "<p>W dniu 21 listopada 2026 na obiekcie Spójnia Górna, Warszawa (Warszawa) rozegrano turniej <em>„Mixt Open”</em> w kategorii DEBEL MIKST. W turnieju triumfuje para <strong>Kowal Joanna, Osak Adrian</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Pawłowska Dorota, Pietrzak Sebastian</strong> – Kościuk Żaklina, Sikorski Waldemar 6/0<br>\nLoputs Anhelina, Janiak Łukasz – <strong>Jarzęcka Iza, Nawrocki - Woźniak Ryszard</strong> 4/6<br>\n<strong>Pawłowska Dorota, Pietrzak Sebastian</strong> – Jarzęcka Iza, Nawrocki - Woźniak Ryszard 6/0<br>\n<strong>Loputs Anhelina, Janiak Łukasz</strong> – Kościuk Żaklina, Sikorski Waldemar 6/4<br>\n<strong>Pawłowska Dorota, Pietrzak Sebastian</strong> – Loputs Anhelina, Janiak Łukasz 6/3<br>\n<strong>Jarzęcka Iza, Nawrocki - Woźniak Ryszard</strong> – Kościuk Żaklina, Sikorski Waldemar 6/3</p>\n<h2>Grupa B</h2>\n<p>Romaniuk Aleksandra, Osiak Dariusz – <strong>Kot Agnieszka, Rudnicki Mariusz</strong> 6/7<br>\nFedenko Anna, Fabisiak Adam – <strong>Kowal Joanna, Osak Adrian</strong> 1/6<br>\nRomaniuk Aleksandra, Osiak Dariusz – <strong>Kowal Joanna, Osak Adrian</strong> 0/6<br>\nFedenko Anna, Fabisiak Adam – <strong>Kot Agnieszka, Rudnicki Mariusz</strong> 2/6<br>\n<strong>Romaniuk Aleksandra, Osiak Dariusz</strong> – Fedenko Anna, Fabisiak Adam 6/1<br>\n<strong>Kowal Joanna, Osak Adrian</strong> – Kot Agnieszka, Rudnicki Mariusz 6/2</p>\n<h2>Grupa C</h2>\n<p>Czarkowska-Napierska Karolina, Chilczuk Filip – <strong>Wardyńska Katarzyna, Jasieński Maciej</strong> 4/6<br>\nGoławska Milena, Mróz Sławomir – <strong>Boguszewicz Monika, Sawicki Paweł</strong> 3/6<br>\nCzarkowska-Napierska Karolina, Chilczuk Filip – <strong>Boguszewicz Monika, Sawicki Paweł</strong> 2/6<br>\nGoławska Milena, Mróz Sławomir – <strong>Wardyńska Katarzyna, Jasieński Maciej</strong> 2/6<br>\n<strong>Czarkowska-Napierska Karolina, Chilczuk Filip</strong> – Goławska Milena, Mróz Sławomir 6/4<br>\n<strong>Boguszewicz Monika, Sawicki Paweł</strong> – Wardyńska Katarzyna, Jasieński Maciej 6/3</p>\n<h2>Grupa D</h2>\n<p><strong>Liepelt Agnieszka, Laskowski Robert</strong> – Neumann De Spallart Joanna, Niewiadomski Michał 7/6<br>\nFrydrych Małgorzata, Oliver Checkiewicz – <strong>Kabulska Agnieszka, Pastewka Marcin</strong> 2/6<br>\n<strong>Liepelt Agnieszka, Laskowski Robert</strong> – Kabulska Agnieszka, Pastewka Marcin 6/4<br>\nFrydrych Małgorzata, Oliver Checkiewicz – <strong>Neumann De Spallart Joanna, Niewiadomski Michał</strong> 1/6<br>\n<strong>Liepelt Agnieszka, Laskowski Robert</strong> – Frydrych Małgorzata, Oliver Checkiewicz 6/3<br>\nKabulska Agnieszka, Pastewka Marcin – <strong>Neumann De Spallart Joanna, Niewiadomski Michał</strong> 0/6</p>\n<h2>Grupa E</h2>\n<p>Wareluk Justyna, Shylin Maksym – <strong>Szczepaniak Justyna, Chłopik Jakub</strong> 6/7<br>\nOlszewska Agnieszka, Jeżewski Filip – <strong>Gawryszewska Julia, Sypniewski Maciej</strong> 4/6<br>\nWareluk Justyna, Shylin Maksym – <strong>Gawryszewska Julia, Sypniewski Maciej</strong> 2/6<br>\n<strong>Olszewska Agnieszka, Jeżewski Filip</strong> – Szczepaniak Justyna, Chłopik Jakub 6/4<br>\n<strong>Wareluk Justyna, Shylin Maksym</strong> – Olszewska Agnieszka, Jeżewski Filip 6/2<br>\n<strong>Gawryszewska Julia, Sypniewski Maciej</strong> – Szczepaniak Justyna, Chłopik Jakub 7/5</p>\n<h2>Grupa F</h2>\n<p><strong>Jabłońska Joanna, Żebrowski Marcin</strong> – Próchnicka Ewa, Mokrzański Michał 6/1<br>\nBedyńska Paulina, Czyżewski Tomasz – <strong>Kowalczyk Natalia, Hlubiński Radosław</strong> 2/6<br>\nJabłońska Joanna, Żebrowski Marcin – <strong>Kowalczyk Natalia, Hlubiński Radosław</strong> 1/6<br>\nBedyńska Paulina, Czyżewski Tomasz – <strong>Próchnicka Ewa, Mokrzański Michał</strong> 6/7<br>\n<strong>Jabłońska Joanna, Żebrowski Marcin</strong> – Bedyńska Paulina, Czyżewski Tomasz 6/0<br>\n<strong>Kowalczyk Natalia, Hlubiński Radosław</strong> – Próchnicka Ewa, Mokrzański Michał 6/3</p>\n<h2>1/8 finału</h2>\n<p><strong>Pawłowska Dorota, Pietrzak Sebastian</strong> – Jabłońska Joanna, Żebrowski Marcin 6/1<br>\nWardyńska Katarzyna, Jasieński Maciej – <strong>Neumann De Spallart Joanna, Niewiadomski Michał</strong> 5/7<br>\n<strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Wareluk Justyna, Shylin Maksym 6/2<br>\nJarzęcka Iza, Nawrocki - Woźniak Ryszard – <strong>Kowalczyk Natalia, Hlubiński Radosław</strong> 1/6</p>\n<h2>1/4 finału</h2>\n<p><strong>Pawłowska Dorota, Pietrzak Sebastian</strong> – Neumann De Spallart Joanna, Niewiadomski Michał 6/3<br>\nGawryszewska Julia, Sypniewski Maciej – <strong>Boguszewicz Monika, Sawicki Paweł</strong> 4/6<br>\nKot Agnieszka, Rudnicki Mariusz – <strong>Liepelt Agnieszka, Laskowski Robert</strong> 0/6<br>\n<strong>Kowal Joanna, Osak Adrian</strong> – Kowalczyk Natalia, Hlubiński Radosław 7/5</p>\n<h2>1/2 finału</h2>\n<p><strong>Pawłowska Dorota, Pietrzak Sebastian</strong> – Boguszewicz Monika, Sawicki Paweł 6/1<br>\nLiepelt Agnieszka, Laskowski Robert – <strong>Kowal Joanna, Osak Adrian</strong> 2/6</p>\n<h2>finał</h2>\n<p>Pawłowska Dorota, Pietrzak Sebastian – <strong>Kowal Joanna, Osak Adrian</strong> 4/6</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12178\">Kluby.org — wyniki turnieju</a>.</p>",
       "source_url": "https://kluby.org/turnieje/12178",
       "source": "Kluby.org",
       "date_start": "2026-11-21",
       "date_end": "2026-11-21",
-      "ready": false,
-      "issues": [
-        "Brak wyników meczów",
-        "DEBEL MIKST: Nie znaleziono tabeli meczów"
-      ],
+      "ready": true,
+      "issues": [],
       "voivodeship": "",
       "cycle": "",
       "tags": [],
-      "fingerprint": "88d47cdcb49e3475ba111f658200ddc9b91c678bfadab1e31f8115bb6df6e2ca"
+      "fingerprint": "a7bad1951501f6189640d2655a085fd52e37f0c648dc4b17a140ff188978a22f"
     },
     {
       "id": "kluby:12299",
@@ -8972,21 +8968,18 @@
     },
     {
       "id": "kluby:12415",
-      "title": "Turniej Mikstowy — wyniki (2026-11-22)",
-      "content": "<p>W dniu 22 listopada 2026 na obiekcie Klub Sportowy Masters, Mińsk Mazowiecki (Mińsk Mazowiecki) rozegrano turniej <em>„Turniej Mikstowy”</em> w kategorii DEBEL MIKST. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12415\">Kluby.org — wyniki turnieju</a>.</p>",
+      "title": "Mińsk Mazowiecki: Loputs Anhelina, Kalinowski Dariusz triumfują w turnieju Turniej Mikstowy",
+      "content": "<p>W dniu 22 listopada 2026 na obiekcie Klub Sportowy Masters, Mińsk Mazowiecki (Mińsk Mazowiecki) rozegrano turniej <em>„Turniej Mikstowy”</em> w kategorii DEBEL MIKST. W turnieju triumfuje para <strong>Loputs Anhelina, Kalinowski Dariusz</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Popis Patryk, Gliwińska Emilia – <strong>Loputs Anhelina, Kalinowski Dariusz</strong> 6/9<br>\nSurowiec Piotr, Wojewoda Iwona – <strong>Loputs Anhelina, Kalinowski Dariusz</strong> 4/9<br>\n<strong>Popis Patryk, Gliwińska Emilia</strong> – Surowiec Piotr, Wojewoda Iwona 9/4</p>\n<h2>Grupa B</h2>\n<p><strong>Popis #1 Jacek, Białek Aleksandra</strong> – Barlik Artur, Zuzia Barlik 9/0<br>\n<strong>Misiewicz Piotr, Mackiewicz zuzanna</strong> – Barlik Artur, Zuzia Barlik 9/5<br>\n<strong>Popis #1 Jacek, Białek Aleksandra</strong> – Misiewicz Piotr, Mackiewicz zuzanna 9/1</p>\n<h2>Grupa C</h2>\n<p><strong>Ostrowski Robert, Helinska Marlena</strong> – Szuba Marek, Gadaj-Świerżewska Monika 9/4<br>\nGągol Łukasz, Gągol Weronika – <strong>Szuba Marek, Gadaj-Świerżewska Monika</strong> 4/9<br>\n<strong>Ostrowski Robert, Helinska Marlena</strong> – Gągol Łukasz, Gągol Weronika 9/8</p>\n<h2>1/2 finału</h2>\n<p><strong>Loputs Anhelina, Kalinowski Dariusz</strong> – Ostrowski Robert, Helinska Marlena 6/2<br>\n<strong>Szuba Marek, Gadaj-Świerżewska Monika</strong> – Popis #1 Jacek, Białek Aleksandra 6/4</p>\n<h2>finał</h2>\n<p><strong>Loputs Anhelina, Kalinowski Dariusz</strong> – Szuba Marek, Gadaj-Świerżewska Monika 6/3</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12415\">Kluby.org — wyniki turnieju</a>.</p>",
       "source_url": "https://kluby.org/turnieje/12415",
       "source": "Kluby.org",
       "date_start": "2026-11-22",
       "date_end": "2026-11-22",
-      "ready": false,
-      "issues": [
-        "Brak wyników meczów",
-        "DEBEL MIKST: Nie znaleziono tabeli meczów"
-      ],
+      "ready": true,
+      "issues": [],
       "voivodeship": "",
       "cycle": "",
       "tags": [],
-      "fingerprint": "7aee19ff053080ae2fefc9358bc69cd4ceb17ba0148a7536f6e988f00bf3ed3a"
+      "fingerprint": "7ef9b6e97c59bad553a36dc462d374fc24bdd44b7305d6ca1ae7e4a3a395fb47"
     },
     {
       "id": "plt:5582",
@@ -9127,6 +9120,324 @@
         "Tenis Open Polska PZT"
       ],
       "fingerprint": "2c5607ddfd1143df0bb9e80a612c25721a2773f9af464951a09cf267385cf2c7"
+    },
+    {
+      "id": "cuply:111",
+      "title": "Stargard: Dawid Giętkowski triumfuje w turnieju Cuply Masters Stargard 28.11 - dla zaawansowanych",
+      "content": "<p>W dniu 28 listopada 2026 na obiekcie SOT Stargardzki Ośrodek Tenisowy, Stargard (Stargard) rozegrano turniej <em>„Cuply Masters Stargard 28.11 - dla zaawansowanych”</em> w kategorii Singiel; Cuply Masters (dla zaawansowanych amatorów). Zawody były częścią cyklu Cuply. W turnieju triumfuje <strong>Dawid Giętkowski</strong>. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p>Michał Osipowicz – <strong>Wojciech Kotowski</strong> 2:4, 2:4<br>\n<strong>Michał Andrzejewski</strong> – Krzysztof Szymon 4:1, 4:1<br>\n<strong>Michał Andrzejewski</strong> – Wojciech Kotowski 4:0, 4:0<br>\nMichał Osipowicz – <strong>Krzysztof Szymon</strong> 1:4, 2:4<br>\n<strong>Michał Andrzejewski</strong> – Michał Osipowicz 4:1, 4:0<br>\nWojciech Kotowski – <strong>Krzysztof Szymon</strong> 2:4, 2:4</p>\n<h2>Grupa B</h2>\n<p><strong>Tomasz Giętkowski</strong> – Maciej Bączyk 4:0, 4:1<br>\n<strong>Maciej Bączyk</strong> – Florian Szarek 4:0, 4:2<br>\n<strong>Tomasz Giętkowski</strong> – Florian Szarek 4:0, 4:0</p>\n<h2>Grupa C</h2>\n<p><strong>Dawid Giętkowski</strong> – Samuel Witek 4:3, 4:3<br>\n<strong>Kuba Słowicki</strong> – Marceli Śniadecki 1:4, 4:0, 10:7<br>\n<strong>Dawid Giętkowski</strong> – Marceli Śniadecki 4:1, 4:1<br>\nKuba Słowicki – <strong>Samuel Witek</strong> 4:2, 0:4, 8:10<br>\n<strong>Marceli Śniadecki</strong> – Samuel Witek 1:4, 4:1, 10:7<br>\n<strong>Dawid Giętkowski</strong> – Kuba Słowicki 2:4, 4:2, 10:7</p>\n<h2>Ćwierćfinały</h2>\n<p>Tomasz Giętkowski – Wolny los Wolny los · 28.11.2026 13:28 Brak potwierdzonego wyniku<br>\nWolny los – Michał Andrzejewski Wolny los · 28.11.2026 13:30 Brak potwierdzonego wyniku<br>\n<strong>Dawid Giętkowski</strong> – Samuel Witek 4:2, 4:3<br>\nMaciej Bączyk – <strong>Krzysztof Szymon</strong> 0:4, 1:4</p>\n<h2>Półfinały</h2>\n<p><strong>Tomasz Giętkowski</strong> – Krzysztof Szymon 4:2, 4:0<br>\n<strong>Dawid Giętkowski</strong> – Michał Andrzejewski 4:3, 2:4, 10:5</p>\n<h2>Finał</h2>\n<p>Tomasz Giętkowski – <strong>Dawid Giętkowski</strong> 4:1, 3:4, 6:10</p>\n<p>Źródło: <a href=\"https://cuply.pl/turnieje/cuply-stargard-masters-open\">Cuply — wyniki turnieju</a>.</p>",
+      "source_url": "https://cuply.pl/turnieje/cuply-stargard-masters-open",
+      "source": "Cuply",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": false,
+      "issues": [
+        "Brak części rozegranych meczów lub wyników",
+        "Ćwierćfinały mecz 1: brak potwierdzonego wyniku",
+        "Ćwierćfinały mecz 4: brak potwierdzonego wyniku"
+      ],
+      "voivodeship": "",
+      "cycle": "Cuply",
+      "tags": [
+        "Cuply"
+      ],
+      "fingerprint": "d180c8356f33e1ff330c2ff220982f5cee4e0b82238b360152c82b0d23475461"
+    },
+    {
+      "id": "kluby:12300",
+      "title": "Warszawa: Kot Agnieszka triumfuje w turnieju TENES GMP Single Cup kat. kobiety OPEN",
+      "content": "<p>W dniu 28 listopada 2026 na obiekcie TENES Klub Sportowy, Warszawa (Warszawa) rozegrano turniej <em>„TENES GMP Single Cup kat. kobiety OPEN”</em> w kategorii KOBIETY OPEN. W turnieju triumfuje <strong>Kot Agnieszka</strong>. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p>Góral Agnieszka – <strong>Białek Aleksandra</strong> 4/6<br>\nGoławska Milena – <strong>Białek Aleksandra</strong> 6/7<br>\nGóral Agnieszka – <strong>Goławska Milena</strong> 3/6</p>\n<h2>Grupa B</h2>\n<p><strong>Golonka Ewa</strong> – Mariańska-Masiarz Zuzanna 6/0<br>\n<strong>Kot Agnieszka</strong> – Mariańska-Masiarz Zuzanna 6/3<br>\nGolonka Ewa – <strong>Kot Agnieszka</strong> 1/6</p>\n<h2>Grupa C</h2>\n<p>Lytvynova Alina – <strong>Tracz Aleksandra</strong> 3/6<br>\nGorska Weronika – <strong>Tracz Aleksandra</strong> 4/6<br>\n<strong>Lytvynova Alina</strong> – Gorska Weronika 6/3</p>\n<h2>Grupa D</h2>\n<p><strong>Jarząbek Justyna</strong> – Rozsypał Anna 6/0<br>\nPardała-Dybał Anna – Rozsypał Anna Brak potwierdzonego wyniku<br>\n<strong>Jarząbek Justyna</strong> – Pardała-Dybał Anna 6/0</p>\n<h2>1/2 finału</h2>\n<p><strong>Białek Aleksandra</strong> – Jarząbek Justyna 6/3<br>\nTracz Aleksandra – <strong>Kot Agnieszka</strong> 3/6</p>\n<h2>finał</h2>\n<p>Białek Aleksandra – <strong>Kot Agnieszka</strong> 4/6</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12300\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12300",
+      "source": "Kluby.org",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": false,
+      "issues": [
+        "KOBIETY OPEN: Brak części rozegranych meczów lub wyników"
+      ],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "11942be2c4fb9d5f74af4614a04631423f47a61db7ad01525391c69552c37c0b"
+    },
+    {
+      "id": "kluby:12369",
+      "title": "OLSZYNKA MIKST - Open — wyniki (2026-11-28)",
+      "content": "<p>W dniu 28 listopada 2026 na obiekcie TKKF OLSZYNKA (Warszawa) rozegrano turniej <em>„OLSZYNKA MIKST - Open”</em> w kategorii DEBEL MIKST. Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12369\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12369",
+      "source": "Kluby.org",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": false,
+      "issues": [
+        "Brak wyników meczów",
+        "DEBEL MIKST: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "682ee2b1e5667b654e3874094d28cdfe3db849e4e0919e5287a5ceb84c199cc3"
+    },
+    {
+      "id": "kluby:12370",
+      "title": "OLSZYNKA MIKST - 50+ — wyniki (2026-11-28)",
+      "content": "<p>W dniu 28 listopada 2026 na obiekcie TKKF OLSZYNKA (Warszawa) rozegrano turniej <em>„OLSZYNKA MIKST - 50+”</em> w kategorii DEBEL MIKST +50. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12370\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12370",
+      "source": "Kluby.org",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": false,
+      "issues": [
+        "Badminton: Nie znaleziono tabeli meczów",
+        "Beach Tennis: Nie znaleziono tabeli meczów",
+        "Bilard/Snooker: Nie znaleziono tabeli meczów",
+        "Boiska: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "Fitness: Nie znaleziono tabeli meczów",
+        "Golf: Nie znaleziono tabeli meczów",
+        "Inne: Nie znaleziono tabeli meczów",
+        "Padel: Nie znaleziono tabeli meczów",
+        "Pickleball: Nie znaleziono tabeli meczów",
+        "Sporty walki: Nie znaleziono tabeli meczów",
+        "Squash: Nie znaleziono tabeli meczów",
+        "Tenis stołowy: Nie znaleziono tabeli meczów",
+        "Tenis: Nie znaleziono tabeli meczów",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "9b67f07499ffe6010e3091d51d34c11218824a6bac1d9a77597c4d6337d10b83"
+    },
+    {
+      "id": "kluby:12425",
+      "title": "Warszawa: Gawenda Rafał triumfuje w turnieju TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
+      "content": "<p>W dniu 28 listopada 2026 na obiekcie TENES Klub Sportowy, Warszawa (Warszawa) rozegrano turniej <em>„TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów”</em> w kategorii OPEN. W turnieju triumfuje <strong>Gawenda Rafał</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Soroka Piotr</strong> – Milewski Wojciech 6/2<br>\n<strong>Bieńko Piotr</strong> – Gawenda Rafał 7/5<br>\nSoroka Piotr – <strong>Gawenda Rafał</strong> 3/6<br>\n<strong>Bieńko Piotr</strong> – Milewski Wojciech 6/2<br>\nSoroka Piotr – <strong>Bieńko Piotr</strong> 3/6<br>\n<strong>Gawenda Rafał</strong> – Milewski Wojciech 6/3</p>\n<h2>Grupa B</h2>\n<p><strong>Łukasik Grzegorz</strong> – Ogonowski Maciej 9/0<br>\n<strong>Kuryś Miłosz</strong> – Omelian Dmytro 9/0<br>\nŁukasik Grzegorz – <strong>Omelian Dmytro</strong> 1/9<br>\n<strong>Kuryś Miłosz</strong> – Ogonowski Maciej 9/0<br>\nŁukasik Grzegorz – <strong>Kuryś Miłosz</strong> 4/9<br>\n<strong>Omelian Dmytro</strong> – Ogonowski Maciej 9/0</p>\n<h2>1/2 finału</h2>\n<p><strong>Bieńko Piotr</strong> – Omelian Dmytro 6/4<br>\n<strong>Gawenda Rafał</strong> – Kuryś Miłosz 6/1</p>\n<h2>finał</h2>\n<p>Bieńko Piotr – <strong>Gawenda Rafał</strong> 2/6</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12425\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12425",
+      "source": "Kluby.org",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "3c8171e992be77498d8d6ab1658df40a706b99f4948ff9520e8bb2b1e0401d03"
+    },
+    {
+      "id": "kluby:12522",
+      "title": "Olszynka Silvers Cup - Singiel M +45 — wyniki (2026-11-28)",
+      "content": "<p>W dniu 28 listopada 2026 na obiekcie TKKF OLSZYNKA (Warszawa) rozegrano turniej <em>„Olszynka Silvers Cup - Singiel M +45”</em> w kategorii SENIORZY +45. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12522\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12522",
+      "source": "Kluby.org",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": false,
+      "issues": [
+        "Brak wyników meczów",
+        "SENIORZY +45: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "caf1f8dc9530c7d9503dce2b46cd08b1b3186469992a14549fa95fbf5f2ba69b"
+    },
+    {
+      "id": "plt:5678",
+      "title": "Trzebownisko: Mateusz Łach triumfuje w turnieju Teho Cup IV 2026",
+      "content": "<p>W dniu 28 listopada 2026 w miejscowości Trzebownisko rozegrano turniej <em>„Teho Cup IV 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Mateusz Łach</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Różycki 4:2, 4:1<br>\n<strong>Mateusz Łach</strong> – Maciej Wójcik 4:0, 4:0 (walkower)<br>\n<strong>Mateusz Różycki</strong> – Maciej Wójcik 4:0, 4:0 (walkower)</p>\n<h2>Grupa B</h2>\n<p><strong>Damian Gumieniak</strong> – Dominik Bolka 4:0, 4:0<br>\n<strong>Damian Gumieniak</strong> – Mateusz Żak 4:1, 4:1<br>\nDominik Bolka – <strong>Mateusz Żak</strong> 1:4, 1:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Żak 4:1, 4:0<br>\nDamian Gumieniak – <strong>Mateusz Różycki</strong> 0:4, 2:4</p>\n<h2>FINAŁ</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Różycki 4:2, 4:3</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678/wyniki",
+      "source": "PLT",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "6d8e3c327df93a6e103e68ad669f9de3ffa26b159dde340380345faa5df0992a"
+    },
+    {
+      "id": "plt:5709",
+      "title": "Jesienny Turniej w Rakietmanii 2026 — wyniki (2026-11-28)",
+      "content": "<p>W dniu 28 listopada 2026 w miejscowości Lublin rozegrano turniej <em>„Jesienny Turniej w Rakietmanii 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Paweł Rozwadowski – <strong>Karol Marosz</strong> 2:4, 4:2, 8:10<br>\nPatryk Sadowski – <strong>Damian Chabrowski</strong> 1:4, 1:4<br>\n<strong>Paweł Rozwadowski</strong> – Nikodem Janus 4:0, 4:0<br>\n<strong>Karol Marosz</strong> – Patryk Sadowski 4:3, 4:1<br>\n<strong>Damian Chabrowski</strong> – Nikodem Janus 4:0, 4:1<br>\n<strong>Paweł Rozwadowski</strong> – Patryk Sadowski 4:2, 4:3<br>\n<strong>Karol Marosz</strong> – Nikodem Janus 4:0, 4:0<br>\n<strong>Paweł Rozwadowski</strong> – Damian Chabrowski 0:4, 4:3, 10:5<br>\n<strong>Patryk Sadowski</strong> – Nikodem Janus 4:0, 4:1<br>\n<strong>Karol Marosz</strong> – Damian Chabrowski 4:3, 4:0</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-w-rakietmanii-2026-5709/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-w-rakietmanii-2026-5709/wyniki",
+      "source": "PLT",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "lubelskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "2d525287a1dd7a7f34355ea79d968cef4873361703aef53e8b0ae35147462eb1"
+    },
+    {
+      "id": "cuply:116",
+      "title": "Szczecin: Florian Szarek triumfuje w turnieju Cuply Challenger Szczecin 29.11 - do 4.0 NTRP",
+      "content": "<p>W dniu 29 listopada 2026 na obiekcie Tennis Arena, Szczecin (Szczecin) rozegrano turniej <em>„Cuply Challenger Szczecin 29.11 - do 4.0 NTRP”</em> w kategorii Singiel; Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP). Zawody były częścią cyklu Cuply. W turnieju triumfuje <strong>Florian Szarek</strong>. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p><strong>Marceli Śniadecki</strong> – Sebastian Wiśniewski 4:1, 4:1<br>\n<strong>Michal Brunka</strong> – Jan Gonczarko 4:0, 4:2<br>\nJan Gonczarko – <strong>Sebastian Wiśniewski</strong> 3:4, 2:4<br>\n<strong>Marceli Śniadecki</strong> – Jan Gonczarko 4:0, 4:1<br>\nMichal Brunka – <strong>Sebastian Wiśniewski</strong> 1:4, 4:0, 7:10<br>\nMarceli Śniadecki – <strong>Michal Brunka</strong> 4:3, 1:4, 8:10</p>\n<h2>Grupa B</h2>\n<p><strong>Aleksander Krasiński</strong> – Filip Szarek 4:3, 4:3<br>\n<strong>Mateusz Kowalski</strong> – Karol Modrzejewski 4:1, 4:0<br>\n<strong>Aleksander Krasiński</strong> – Karol Modrzejewski 4:0, 4:2<br>\n<strong>Mateusz Kowalski</strong> – Filip Szarek 4:3, 4:0<br>\nAleksander Krasiński – <strong>Mateusz Kowalski</strong> 1:4, 3:4<br>\n<strong>Karol Modrzejewski</strong> – Filip Szarek 4:1, 3:4, 10:8</p>\n<h2>Grupa C</h2>\n<p><strong>Filip Szymański</strong> – Jacek Krzysik 4:0, 4:3<br>\nFlorian Szarek – <strong>Filip Szymański</strong> 4:2, 2:4, 6:10<br>\n<strong>Michał Dobrowolski</strong> – Jacek Krzysik 4:1, 4:2<br>\n<strong>Florian Szarek</strong> – Jacek Krzysik 4:0, 4:0<br>\n<strong>Michał Dobrowolski</strong> – Filip Szymański 4:3, 4:1<br>\n<strong>Florian Szarek</strong> – Michał Dobrowolski 4:0, 4:3</p>\n<h2>Grupa D</h2>\n<p>Mateusz Stępień – <strong>Tomasz Burkowski</strong> 1:4, 1:4<br>\n<strong>Julia Ankudowicz</strong> – Tomasz Burkowski 1:4, 4:1, 10:5<br>\n<strong>Dominik Mikołajko</strong> – Tomasz Burkowski 4:1, 3:4, 10:0<br>\nMateusz Stępień – <strong>Julia Ankudowicz</strong> 3:4, 4:3, 7:10<br>\n<strong>Dominik Mikołajko</strong> – Julia Ankudowicz 4:0, 4:2<br>\n<strong>Dominik Mikołajko</strong> – Mateusz Stępień 2:4, 4:1, 10:5</p>\n<h2>Ćwierćfinały</h2>\n<p><strong>Marceli Śniadecki</strong> – Aleksander Krasiński 4:1, 2:4, 10:5<br>\n<strong>Florian Szarek</strong> – Tomasz Burkowski 4:1, 4:1<br>\n<strong>Mateusz Kowalski</strong> – Michal Brunka 4:3, 4:2<br>\n<strong>Dominik Mikołajko</strong> – Michał Dobrowolski 4:1, 4:0</p>\n<h2>Półfinały</h2>\n<p>Marceli Śniadecki – <strong>Florian Szarek</strong> 1:4, 1:4<br>\nMateusz Kowalski – <strong>Dominik Mikołajko</strong> 3:4, 3:4</p>\n<h2>Finał</h2>\n<p><strong>Florian Szarek</strong> – Dominik Mikołajko 4:3, 4:1</p>\n<h2>Mecz o 3. miejsce</h2>\n<p>Marceli Śniadecki – Mateusz Kowalski Brak potwierdzonego wyniku</p>\n<p>Źródło: <a href=\"https://cuply.pl/turnieje/cuply-challenger-szczecin-2911-do-40-ntrp\">Cuply — wyniki turnieju</a>.</p>",
+      "source_url": "https://cuply.pl/turnieje/cuply-challenger-szczecin-2911-do-40-ntrp",
+      "source": "Cuply",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": false,
+      "issues": [
+        "Brak części rozegranych meczów lub wyników",
+        "Mecz o 3. miejsce mecz 1: brak potwierdzonego wyniku"
+      ],
+      "voivodeship": "",
+      "cycle": "Cuply",
+      "tags": [
+        "Cuply"
+      ],
+      "fingerprint": "930da0edeeffb41d8574860ee6b8f8522b4f0471862e4e3e9548a35fd4e78f9a"
+    },
+    {
+      "id": "kluby:12085",
+      "title": "Warszawa: Kot Agnieszka, Rudnicki Mariusz triumfują w turnieju Debel Mikst 35+ Zima z WARS-em 2026/27",
+      "content": "<p>W dniu 29 listopada 2026 na obiekcie TKKF Wars, Warszawa (Warszawa) rozegrano turniej <em>„Debel Mikst 35+ Zima z WARS-em 2026/27”</em> w kategorii DEBEL MIKST. W turnieju triumfuje para <strong>Kot Agnieszka, Rudnicki Mariusz</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Agata Krzemien, Łukaszewicz Marcin 6/3<br>\n<strong>Jarzęcka Iza, Poroszewski Marcin</strong> – Kościuk Żaklina, Sikorski Waldemar 6/5<br>\n<strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Kościuk Żaklina, Sikorski Waldemar 6/3<br>\n<strong>Jarzęcka Iza, Poroszewski Marcin</strong> – Agata Krzemien, Łukaszewicz Marcin 6/0<br>\n<strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Jarzęcka Iza, Poroszewski Marcin 6/5<br>\n<strong>Kościuk Żaklina, Sikorski Waldemar</strong> – Agata Krzemien, Łukaszewicz Marcin 6/2</p>\n<h2>Grupa B</h2>\n<p><strong>Goławska Milena, Osiak Mariusz</strong> – Kabulska Agnieszka, Pastewka Marcin 6/1<br>\n<strong>Boguszewicz Monika, Piorun Mariusz</strong> – Perzyńska Elżbieta, Kozłowski Artur 6/4<br>\n<strong>Goławska Milena, Osiak Mariusz</strong> – Perzyńska Elżbieta, Kozłowski Artur 6/2<br>\nBoguszewicz Monika, Piorun Mariusz – <strong>Kabulska Agnieszka, Pastewka Marcin</strong> 4/6<br>\nGoławska Milena, Osiak Mariusz – <strong>Boguszewicz Monika, Piorun Mariusz</strong> 2/6<br>\n<strong>Perzyńska Elżbieta, Kozłowski Artur</strong> – Kabulska Agnieszka, Pastewka Marcin 6/2</p>\n<h2>Grupa C</h2>\n<p><strong>Zachwiej Paulina, Osiak Dariusz</strong> – Gregorowicz Anna, Kolczyński Piotr 6/1<br>\nWilk Sylwia, Janiak Łukasz – <strong>Fabjaniak Katarzyna, Wiśniewski Łukasz</strong> 4/6<br>\n<strong>Zachwiej Paulina, Osiak Dariusz</strong> – Fabjaniak Katarzyna, Wiśniewski Łukasz 6/5<br>\n<strong>Wilk Sylwia, Janiak Łukasz</strong> – Gregorowicz Anna, Kolczyński Piotr 6/2<br>\n<strong>Zachwiej Paulina, Osiak Dariusz</strong> – Wilk Sylwia, Janiak Łukasz 6/1<br>\n<strong>Fabjaniak Katarzyna, Wiśniewski Łukasz</strong> – Gregorowicz Anna, Kolczyński Piotr 6/0</p>\n<h2>Grupa D</h2>\n<p>Czyż Karolina, Soszka Grzegorz – <strong>Micek Mirosława, Wojciechowski Filip</strong> 1/6<br>\nŻywiecka Monika, Fabisiak Adam – <strong>Micek Mirosława, Wojciechowski Filip</strong> 2/6<br>\nCzyż Karolina, Soszka Grzegorz – <strong>Żywiecka Monika, Fabisiak Adam</strong> 1/6</p>\n<h2>1/4 finału</h2>\n<p><strong>Zachwiej Paulina, Osiak Dariusz</strong> – Jarzęcka Iza, Poroszewski Marcin 6/2<br>\nŻywiecka Monika, Fabisiak Adam – <strong>Boguszewicz Monika, Piorun Mariusz</strong> 2/6<br>\nGoławska Milena, Osiak Mariusz – <strong>Micek Mirosława, Wojciechowski Filip</strong> 4/6<br>\nFabjaniak Katarzyna, Wiśniewski Łukasz – <strong>Kot Agnieszka, Rudnicki Mariusz</strong> 2/6</p>\n<h2>1/2 finału</h2>\n<p>Zachwiej Paulina, Osiak Dariusz – <strong>Boguszewicz Monika, Piorun Mariusz</strong> 2/6<br>\nMicek Mirosława, Wojciechowski Filip – <strong>Kot Agnieszka, Rudnicki Mariusz</strong> 4/6</p>\n<h2>finał</h2>\n<p>Boguszewicz Monika, Piorun Mariusz – <strong>Kot Agnieszka, Rudnicki Mariusz</strong> 6/7</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12085\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12085",
+      "source": "Kluby.org",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "b4c488b55e1ecc5f91fa0c232c95cd3f9d483bc3fe1ca8891bc0a372e7088333"
+    },
+    {
+      "id": "kluby:12482",
+      "title": "Mińsk Mazowiecki: Hys Bartek triumfuje w turnieju Indywidualny Turniej Tenisa Open",
+      "content": "<p>W dniu 29 listopada 2026 na obiekcie Klub Sportowy Masters, Mińsk Mazowiecki (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Tenisa Open”</em> w kategorii OPEN. W turnieju triumfuje <strong>Hys Bartek</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Bartnicki Wiktor</strong> – Pańkowski Staś 9/6<br>\n<strong>Popis Patryk</strong> – Pańkowski Staś 9/2<br>\n<strong>Bartnicki Wiktor</strong> – Popis Patryk 9/7</p>\n<h2>Grupa B</h2>\n<p><strong>Ostapchuk Mykhailo</strong> – Komoń Daniel 9/1<br>\n<strong>Bek Michał</strong> – Komoń Daniel 9/0<br>\nOstapchuk Mykhailo – <strong>Bek Michał</strong> 1/9</p>\n<h2>Grupa C</h2>\n<p>Shafran Oleksandr – <strong>Tuchynskyi Serhii</strong> 4/9<br>\n<strong>Kielak Jan</strong> – Tuchynskyi Serhii 9/5<br>\nShafran Oleksandr – <strong>Kielak Jan</strong> 1/9</p>\n<h2>Grupa D</h2>\n<p>Zawadzki Cezary – <strong>Traczyk Patryk</strong> 0/9<br>\nPyrek Michał – <strong>Traczyk Patryk</strong> 1/9<br>\n<strong>Zawadzki Cezary</strong> – Pyrek Michał 9/3</p>\n<h2>Grupa E</h2>\n<p>Chróst Mateusz – <strong>Barwikowski Marcin</strong> 0/9<br>\nSzczepański Dominik – <strong>Barwikowski Marcin</strong> 0/9<br>\nChróst Mateusz – <strong>Szczepański Dominik</strong> 3/9</p>\n<h2>Grupa F</h2>\n<p>Pluta Hubert – <strong>Hys Bartek</strong> 1/9<br>\nFlisek Patryk – <strong>Hys Bartek</strong> 4/9<br>\nPluta Hubert – <strong>Flisek Patryk</strong> 2/9</p>\n<h2>1/4 finału</h2>\n<p>Kielak Jan – <strong>Hys Bartek</strong> 4/6<br>\n<strong>Flisek Patryk</strong> – Bartnicki Wiktor 7/6<br>\nBek Michał – <strong>Traczyk Patryk</strong> 6/7<br>\nPopis Patryk – <strong>Barwikowski Marcin</strong> 1/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Hys Bartek</strong> – Flisek Patryk 6/3<br>\nTraczyk Patryk – <strong>Barwikowski Marcin</strong> 2/6</p>\n<h2>finał</h2>\n<p><strong>Hys Bartek</strong> – Barwikowski Marcin 6/4</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12482\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12482",
+      "source": "Kluby.org",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "910549b6e77b44dfa67f9b9d08acdf9706dcdffb98c1d0aadfef91c7e2c98bc9"
+    },
+    {
+      "id": "plt:5645",
+      "title": "Rudawa k. Krakowa: Jacek Borys triumfuje w turnieju Singlowe Weekendy w Rudawa Tennis Club V 2026",
+      "content": "<p>W dniu 29 listopada 2026 w miejscowości Rudawa k. Krakowa rozegrano turniej <em>„Singlowe Weekendy w Rudawa Tennis Club V 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Jacek Borys</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Andrzej Folfas – <strong>Jan Chojnacki</strong> 2:4, 2:4<br>\nSzymon Rymar – <strong>Gerard Ciepiela</strong> 0:4, 0:4<br>\n<strong>Andrzej Folfas</strong> – Szymon Rymar 4:0, 4:0<br>\nJan Chojnacki – <strong>Gerard Ciepiela</strong> 1:4, 0:4<br>\nAndrzej Folfas – <strong>Gerard Ciepiela</strong> 4:1, 1:4, 1:10<br>\n<strong>Jan Chojnacki</strong> – Szymon Rymar 4:0, 4:0</p>\n<h2>Grupa B</h2>\n<p>Wiktor Nogawka – <strong>Jacek Borys</strong> 3:4, 3:4<br>\nWiktor Nogawka – <strong>Przemysław Piątek</strong> 2:4, 4:2, 6:10<br>\n<strong>Jacek Borys</strong> – Przemysław Piątek 4:2, 3:4, 10:7</p>\n<h2>1/2 FINAŁU</h2>\n<p>Gerard Ciepiela – <strong>Przemysław Piątek</strong> 4:2, 2:4, 6:10<br>\n<strong>Jacek Borys</strong> – Jan Chojnacki 4:3, 4:2</p>\n<h2>FINAŁ</h2>\n<p>Przemysław Piątek – <strong>Jacek Borys</strong> 2:4, 4:2, 8:10</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-v-2026-5645/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-v-2026-5645/wyniki",
+      "source": "PLT",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "a8ee785989b14e0248c57c5cca8461bdb162ff73bec35d940d554564082f3e70"
+    },
+    {
+      "id": "plt:5666",
+      "title": "Warszawa: Jan Kuhn triumfuje w turnieju Jesienny Turniej o Puchar Olszynki Grochowskiej 2026",
+      "content": "<p>W dniu 29 listopada 2026 w miejscowości Warszawa rozegrano turniej <em>„Jesienny Turniej o Puchar Olszynki Grochowskiej 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Jan Kuhn</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Kostyantyn Tarnopolskyy</strong> – Krzysztof Majszyk 4:3, 4:0<br>\n<strong>Artur Szymczyk</strong> – Jan Kuhn 4:2, 1:4, 10:6<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Artur Szymczyk 4:2, 4:0<br>\nKrzysztof Majszyk – <strong>Jan Kuhn</strong> 0:4, 0:4<br>\nKostyantyn Tarnopolskyy – <strong>Jan Kuhn</strong> 2:4, 3:4<br>\nKrzysztof Majszyk – <strong>Artur Szymczyk</strong> 3:4, 0:4</p>\n<h2>Grupa B</h2>\n<p><strong>Marek Gutjar</strong> – Artur Mazur 1:4, 4:0, 10:6<br>\n<strong>Tomasz Woźniak</strong> – Adam Majnert 4:2, 4:1<br>\n<strong>Marek Gutjar</strong> – Tomasz Woźniak 4:3, 4:0<br>\n<strong>Artur Mazur</strong> – Adam Majnert 4:0, 4:3<br>\n<strong>Marek Gutjar</strong> – Adam Majnert 4:1, 4:0<br>\n<strong>Artur Mazur</strong> – Tomasz Woźniak 2:4, 4:1, 10:8</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Jan Kuhn</strong> – Artur Mazur 4:0, 4:2<br>\nMarek Gutjar – <strong>Kostyantyn Tarnopolskyy</strong> 2:4, 4:2, 3:10</p>\n<h2>FINAŁ</h2>\n<p><strong>Jan Kuhn</strong> – Kostyantyn Tarnopolskyy 4:3, 4:2</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5666/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5666/wyniki",
+      "source": "PLT",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "ba572daf1c634a00a9a9dc627aa1c70b9be4bfb46fdffa53b59393c4e74b6755"
+    },
+    {
+      "id": "plt:5667",
+      "title": "Warszawa: Maciej Murawiec triumfuje w turnieju Jesienny Turniej o Puchar Olszynki Grochowskiej 2026",
+      "content": "<p>W dniu 29 listopada 2026 w miejscowości Warszawa rozegrano turniej <em>„Jesienny Turniej o Puchar Olszynki Grochowskiej 2026”</em> w kategorii 2. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Maciej Murawiec</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Filip Borowiec</strong> – Bernard Szymański 4:1, 4:2<br>\n<strong>Filip Borowiec</strong> – Maciej Murawiec 2:4, 4:2, 10:4<br>\nBernard Szymański – <strong>Maciej Murawiec</strong> 0:4, 0:4</p>\n<h2>Grupa B</h2>\n<p><strong>Bartłomiej Winek</strong> – Kacper Szczepański 4:1, 4:1<br>\nBartłomiej Winek – <strong>Olek Dzieżyc</strong> 3:4, 0:4<br>\nKacper Szczepański – <strong>Olek Dzieżyc</strong> 0:4, 1:4</p>\n<h2>Grupa C</h2>\n<p><strong>Remigiusz Półtorak</strong> – Marek Szkolnikowski 4:0, 4:0 (walkower)<br>\nRemigiusz Półtorak – <strong>Kamil Skroński</strong> 3:4, 3:4<br>\nMarek Szkolnikowski – <strong>Kamil Skroński</strong> 1:4, 0:4</p>\n<h2>Grupa D</h2>\n<p>Olena Tarnopolska – <strong>Igor Smoliński</strong> 1:4, 1:4<br>\nOlena Tarnopolska – <strong>Sebastian Czerklewicz</strong> 1:4, 4:2, 8:10<br>\n<strong>Igor Smoliński</strong> – Sebastian Czerklewicz 4:3, 4:3</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Filip Borowiec</strong> – Bartłomiej Winek 4:0, 4:0<br>\n<strong>Kamil Skroński</strong> – Sebastian Czerklewicz 4:0, 4:2<br>\nOlek Dzieżyc – <strong>Maciej Murawiec</strong> 0:4, 0:4<br>\nIgor Smoliński – <strong>Remigiusz Półtorak</strong> 1:4, 1:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Filip Borowiec</strong> – Kamil Skroński 4:2, 4:0<br>\n<strong>Maciej Murawiec</strong> – Remigiusz Półtorak 4:1, 4:0</p>\n<h2>FINAŁ</h2>\n<p>Filip Borowiec – <strong>Maciej Murawiec</strong> 3:4, 2:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5667/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5667/wyniki",
+      "source": "PLT",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "0aec853f64e4e27b3861d8cb3a21826a24be40a0575e7b080d9bb7d065767775"
+    },
+    {
+      "id": "pzt:90BEF6A3-95D9-4EDC-8F2B-F026D634350F",
+      "title": "VOLVO Zwierzyniec Cup 2026, Akademia Tenisowa Dzikiewicz — wyniki (2026-11-27)",
+      "content": "<p>W dniach 27–29 listopada 2026 w miejscowości Białystok rozegrano turniej <em>„VOLVO Zwierzyniec Cup 2026, Akademia Tenisowa Dzikiewicz”</em> w kategorii 35+, Open Amator, Open. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>35+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Runda: 1</h4>\n<p><strong>Kraszewski Konrad</strong> – Lisek Wojciech 6:4 7:6<br>\n<strong>Głowacz Artur</strong> – Dzienis Piotr 6:4 6:3<br>\n<strong>Krasowski Artur</strong> – Kulesza Grzegorz 6:2 6:3<br>\n<strong>Budzicki Dariusz</strong> – Czernow-Grajewski Tomasz 6:2 6:2<br>\n<strong>Bikowski Karol</strong> – Sądel Maciej 6:3 6:2<br>\n<strong>Nelke Marek</strong> – Usarek Robert w.o.<br>\n<strong>Kołakowski Daniel</strong> – Kovtun Serhii 6:2 6:3</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Lasocki Maciej</strong> – Kraszewski Konrad 6:1 6:4<br>\n<strong>Krasowski Artur</strong> – Głowacz Artur 6:2 6:3<br>\n<strong>Bikowski Karol</strong> – Budzicki Dariusz 6:3 6:3<br>\n<strong>Kołakowski Daniel</strong> – Nelke Marek 6:1 6:0</p>\n<h4>Półfinał</h4>\n<p><strong>Krasowski Artur</strong> – Lasocki Maciej 6:2 6:2<br>\n<strong>Kołakowski Daniel</strong> – Bikowski Karol 6:3 6:4</p>\n<h4>Finał</h4>\n<p><strong>Krasowski Artur</strong> – Kołakowski Daniel 6:2 3:6 10:4</p>\n<h3>Open. Gra podwójna. Mieszany</h3>\n<h4>Ćwierćfinał</h4>\n<p><strong>Kaczynska Maja, Kołakowski Daniel</strong> – Dąbrowska Martyna, Bikowski Karol 6:3 7:6<br>\n<strong>Liu XiangQing, Harbatsevich Tsimur</strong> – Sądel Krystyna, Lasocki Maciej 6:2 7:5</p>\n<h4>Półfinał</h4>\n<p><strong>Dzikiewicz Izabela, Matyczak Mateusz</strong> – Kaczynska Maja, Kołakowski Daniel 6:3 6:3<br>\n<strong>Liu XiangQing, Harbatsevich Tsimur</strong> – Sosnowska Agnieszka, Lemański Waldemar 6:3 6:4</p>\n<h4>Finał</h4>\n<p><strong>Liu XiangQing, Harbatsevich Tsimur</strong> – Dzikiewicz Izabela, Matyczak Mateusz 4:6 6:4 10:3</p>\n<h3>Open. Gra pojedyncza. Mężczyźni</h3>\n<h4>Runda: 1</h4>\n<p><strong>Dzikiewicz Piotr</strong> – Harbatsevich Tsimur 6:4 6:3<br>\n<strong>Czernialis Paweł</strong> – Łakus Bartłomiej 6:3 6:2<br>\n<strong>Vittek Adrian</strong> – Luto Hubert 7:5 7:6<br>\n<strong>Hlubiński Radosław</strong> – Ginter Filip 7:6 6:3<br>\n<strong>Sosnowski Hubert</strong> – Ilaszczuk Mateusz 6:3 6:2<br>\n<strong>Omieljanowicz Adam</strong> – Paszko Przemysław w.o.</p>\n<h4>Runda: 2</h4>\n<p><strong>Lutkowski Wojciech</strong> – Dzikiewicz Piotr 6:3 6:1<br>\n<strong>Dzikiewicz Paweł</strong> – Czernialis Paweł 6:3 6:0<br>\n<strong>Kozica Paweł</strong> – Vittek Adrian 6:0 6:0<br>\n<strong>Lipka Paweł</strong> – Matyczak Mateusz 6:0 6:1<br>\n<strong>Czembrowski Piotr</strong> – Koczorowski Gabriel 7:5 6:3<br>\n<strong>Hlubiński Radosław</strong> – Ziętkowski Kacper 0:6 6:3 10:7<br>\n<strong>Mrachkovskyi Mykhailo</strong> – Sosnowski Hubert 7:6 6:3<br>\n<strong>Wrzesień Leszek</strong> – Omieljanowicz Adam 6:1 6:0</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Lutkowski Wojciech</strong> – Dzikiewicz Paweł 5:7 7:5 10:6<br>\n<strong>Kozica Paweł</strong> – Lipka Paweł 6:1 6:2<br>\n<strong>Czembrowski Piotr</strong> – Hlubiński Radosław w.o.<br>\n<strong>Wrzesień Leszek</strong> – Mrachkovskyi Mykhailo 3:6 3:0 :ret.</p>\n<h4>Półfinał</h4>\n<p><strong>Kozica Paweł</strong> – Lutkowski Wojciech 6:1 4:6 10:8<br>\n<strong>Wrzesień Leszek</strong> – Czembrowski Piotr 6:0 2:0 :ret.</p>\n<h4>Finał</h4>\n<p><strong>Kozica Paweł</strong> – Wrzesień Leszek 6:2 6:1</p>\n<h3>Open. Gra podwójna. Mężczyźni</h3>\n<h4>Ćwierćfinał</h4>\n<p><strong>Lutkowski Wojciech, Wrzesień Leszek</strong> – Czembrowski Piotr, Ginter Filip 6:3 7:5<br>\n<strong>Czernialis Paweł, Luto Hubert</strong> – Lemański Waldemar, Lisek Wojciech 6:3 6:4<br>\n<strong>Kozica Paweł, Ziętkowski Kacper</strong> – Ilaszczuk Mateusz, Vittek Adrian 6:3 6:2<br>\n<strong>Dzikiewicz Paweł, Dzikiewicz Piotr</strong> – Budzicki Dariusz, Kulesza Grzegorz 6:2 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Czernialis Paweł, Luto Hubert</strong> – Lutkowski Wojciech, Wrzesień Leszek w.o.<br>\n<strong>Kozica Paweł, Ziętkowski Kacper</strong> – Dzikiewicz Paweł, Dzikiewicz Piotr 7:6 3:6 10:7</p>\n<h4>Finał</h4>\n<p><strong>Kozica Paweł, Ziętkowski Kacper</strong> – Czernialis Paweł, Luto Hubert 6:2 3:6 10:6</p>\n<h3>Open Amator. Gra pojedyncza. Kobiety</h3>\n<h4>Runda: 1</h4>\n<p><strong>Fiuk Izabela</strong> – Witczak Klaudia w.o.<br>\n<strong>Dąbrowska Martyna</strong> – Leszczyńska Gabriela w.o.<br>\n<strong>Peczulis Greta</strong> – Kalinowska Ewa 5:7 7:6 10:8<br>\n<strong>Reducha-Wiśniewolska Ewa</strong> – Śliwowska Małgorzata Ewa w.o.</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Sosnowska Agnieszka</strong> – Fiuk Izabela 6:0 6:0<br>\n<strong>Kaczynska Maja</strong> – Dąbrowska Martyna 6:4 6:7 10:5<br>\n<strong>Liu XiangQing</strong> – Peczulis Greta 6:0 6:0<br>\n<strong>Sądel Krystyna</strong> – Reducha-Wiśniewolska Ewa 6:2 6:0</p>\n<h4>Półfinał</h4>\n<p><strong>Sosnowska Agnieszka</strong> – Kaczynska Maja 6:0 6:0<br>\n<strong>Liu XiangQing</strong> – Sądel Krystyna 6:0 6:0</p>\n<h4>Finał</h4>\n<p><strong>Liu XiangQing</strong> – Sosnowska Agnieszka 6:1 6:2</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=90BEF6A3-95D9-4EDC-8F2B-F026D634350F\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=90BEF6A3-95D9-4EDC-8F2B-F026D634350F",
+      "source": "PZT TOP",
+      "date_start": "2026-11-27",
+      "date_end": "2026-11-29",
+      "ready": false,
+      "issues": [
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "9f1739e36a31ec48e9ef5f7390f4edb2a279012fa0927fdfe2add51679001815"
+    },
+    {
+      "id": "pzt:EB0A88D5-D047-49B4-B9C2-6D9830751765",
+      "title": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\", Kędzierzyński Klub Tenisowy — wyniki (2026-11-28)",
+      "content": "<p>W dniach 28–29 listopada 2026 w miejscowości KEDZIERZYN-KOZLE rozegrano turniej <em>„&quot;Quaglia Cup&quot; TENIS CLUB KK &quot;ZIMA 2026/27&quot;, Kędzierzyński Klub Tenisowy”</em> w kategorii 50+, 60+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Jaros Piotr</strong> – Rybiński Bogusław 6:2 6:2<br>\n<strong>Jaros Piotr</strong> – Rogowski Tadeusz 6:4 6:4<br>\n<strong>Rogowski Tadeusz</strong> – Rybiński Bogusław 6:2 6:2</p>\n<h4>Grupa B</h4>\n<p><strong>Pielka Adam</strong> – Szewczyk Adam 6:4 6:3<br>\n<strong>Pielka Adam</strong> – Kerner Adam 6:4 6:4<br>\n<strong>Kerner Adam</strong> – Szewczyk Adam 7:5 7:6</p>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Runda: 1</h4>\n<p><strong>Janiszak Jan</strong> – Stępień Marcin 6:2 6:2</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Kapkowski Marek</strong> – Musiorski Tomasz 6:3 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Wojtala Arkadiusz</strong> – Kapkowski Marek 6:7 6:2 10:1<br>\n<strong>Janiszak Jan</strong> – Kubajka Jarosław 6:3 7:6</p>\n<h4>Finał</h4>\n<p><strong>Wojtala Arkadiusz</strong> – Janiszak Jan 6:3 6:4</p>\n<h2>Turniej pocieszenia — wyniki dodatkowe</h2>\n<p>Mecze pocieszenia nie są zaliczane do punktacji GP Tour.</p>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Półfinał</h4>\n<p><strong>Musiorski Tomasz</strong> – Dłutowski Jarosław 6:2 7:5<br>\n<strong>Kowalski Hieronim</strong> – Stępień Marcin 6:7 6:4 11:9</p>\n<h4>Finał</h4>\n<p><strong>Musiorski Tomasz</strong> – Kowalski Hieronim 6:2 6:2</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Jaros Piotr</strong> – Pielka Adam 6:3 6:3</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Rogowski Tadeusz</strong> – Kerner Adam 6:3 6:3</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Szewczyk Adam</strong> – Rybiński Bogusław 6:4 7:5</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=EB0A88D5-D047-49B4-B9C2-6D9830751765\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=EB0A88D5-D047-49B4-B9C2-6D9830751765",
+      "source": "PZT TOP",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-29",
+      "ready": false,
+      "issues": [
+        "50+. Gra pojedyncza. Mężczyźni: Nieustalony rodzaj drabinki PZT; wymagana kontrola (nie traktować jako głównej)",
+        "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "39c59ddef184961cad7f1a3704a30da763fd57c7b2e687262cb421bb7102b097"
+    },
+    {
+      "id": "pzt:EDDE49D4-949E-4CCC-AA6B-9B033647BEB5",
+      "title": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-11-29)",
+      "content": "<p>W dniu 29 listopada 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Naskręcki Piotr Leszek</strong> – Batorski Stanisław 7:5<br>\n<strong>Batorski Stanisław</strong> – Voigt Andrzej 6:3<br>\n<strong>Naskręcki Piotr Leszek</strong> – Voigt Andrzej 6:1</p>\n<h4>Grupa B</h4>\n<p><strong>Wawrzyniak Tomasz</strong> – Grotowski Tadeusz 6:3<br>\n<strong>Wawrzyniak Tomasz</strong> – Olak Piotr 6:4<br>\n<strong>Olak Piotr</strong> – Grotowski Tadeusz 6:4</p>\n<h4>Półfinał</h4>\n<p><strong>Naskręcki Piotr Leszek</strong> – Olak Piotr 6:1<br>\n<strong>Batorski Stanisław</strong> – Wawrzyniak Tomasz 6:1</p>\n<h4>Finał</h4>\n<p><strong>Naskręcki Piotr Leszek</strong> – Batorski Stanisław 7:6 10:7</p>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Mocoń Marian</strong> – Szczepkowski Tadeusz 6:4<br>\n<strong>Mocoń Marian</strong> – Wetesko Andrzej 7:5<br>\n<strong>Wetesko Andrzej</strong> – Szczepkowski Tadeusz 6:2<br>\n<strong>Mocoń Marian</strong> – Witkowski Waldemar 6:2<br>\n<strong>Szczepkowski Tadeusz</strong> – Witkowski Waldemar 6:4<br>\n<strong>Wetesko Andrzej</strong> – Witkowski Waldemar 6:2<br>\n<strong>Kopczyński Andrzej</strong> – Mocoń Marian 7:6<br>\n<strong>Szczepkowski Tadeusz</strong> – Kopczyński Andrzej 6:0<br>\n<strong>Wetesko Andrzej</strong> – Kopczyński Andrzej 6:2<br>\n<strong>Witkowski Waldemar</strong> – Kopczyński Andrzej 6:1</p>\n<h3>80+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Mrozek Roman</strong> – Wróblewski Ksawery 6:1<br>\n<strong>Mrozek Roman</strong> – Podobas Jan 6:1<br>\n<strong>Wróblewski Ksawery</strong> – Podobas Jan 6:2</p>\n<h4>Grupa B</h4>\n<p><strong>Jesionek Henryk</strong> – Szafrański Zygmunt 6:3<br>\n<strong>Szafrański Zygmunt</strong> – Olszewski Aleksander 6:2<br>\n<strong>Jesionek Henryk</strong> – Olszewski Aleksander 6:2</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>80+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Mrozek Roman</strong> – Jesionek Henryk 6:0</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Szafrański Zygmunt</strong> – Wróblewski Ksawery 6:0</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Olszewski Aleksander</strong> – Podobas Jan 6:1</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=EDDE49D4-949E-4CCC-AA6B-9B033647BEB5\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=EDDE49D4-949E-4CCC-AA6B-9B033647BEB5",
+      "source": "PZT TOP",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": false,
+      "issues": [
+        "80+. Gra pojedyncza. Mężczyźni: Nieustalony rodzaj drabinki PZT; wymagana kontrola (nie traktować jako głównej)",
+        "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "72160eca6fe64bee9de5ac7b74088fe9a3f0237931c7b7d8f2f893fefff52c2b"
     }
   ]
 }
