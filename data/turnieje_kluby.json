@@ -1,15 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-11-30T15:31:15+00:00",
-  "liczba_turniejow": 52,
+  "pobrano_utc": "2026-12-01T22:42:11+00:00",
+  "liczba_turniejow": 57,
   "miesiace_sprawdzone": [
     {
-      "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-11-01&data_do=2026-11-30&zakladka=0",
-      "liczba": 46
-    },
-    {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 26
+      "liczba": 29
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -30,6 +26,10 @@
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-05-01&data_do=2027-05-31&zakladka=0",
       "liczba": 0
+    },
+    {
+      "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-06-01&data_do=2027-06-30&zakladka=0",
+      "liczba": 2
     }
   ],
   "turnieje": [
@@ -82,6 +82,26 @@
       "miejsce": "TenisPoint, Warszawa",
       "kategorie": "TENIS10 ZIELONA JUNIORZY U14 JUNIORZY U18 DEBEL JUNIORZY",
       "url": "https://kluby.org/turnieje/12539"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Zima Tenis 10 Cup o puchar A. Radwańskiej",
+      "data_od": "2026-12-05",
+      "data_do": "2026-12-05",
+      "miasto": "Warszawa",
+      "miejsce": "WKT Mera, Warszawa",
+      "kategorie": "TENIS10 CZERWONA (GSSRED) TENIS10 CZERWONA (BSRED)",
+      "url": "https://kluby.org/turnieje/12564"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Zima Tenis 10 Cup o puchar A. Radwańskiej",
+      "data_od": "2026-12-05",
+      "data_do": "2026-12-06",
+      "miasto": "Warszawa",
+      "miejsce": "WKT Mera, Warszawa",
+      "kategorie": "TENIS10 ZIELONA (GSGREEN) TENIS10 ZIELONA (BSGREEN)",
+      "url": "https://kluby.org/turnieje/12565"
     },
     {
       "zrodlo": "Kluby.org",
@@ -142,6 +162,16 @@
       "miejsce": "TENES Klub Sportowy, Warszawa",
       "kategorie": "OPEN",
       "url": "https://kluby.org/turnieje/12481"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Zima Tenis 10 Cup o puchar A. Radwańskiej",
+      "data_od": "2026-12-06",
+      "data_do": "2026-12-06",
+      "miasto": "Warszawa",
+      "miejsce": "WKT Mera, Warszawa",
+      "kategorie": "TENIS10 POMARAŃCZOWA (GSORANGE) TENIS10 POMARAŃCZOWA (BSORANGE)",
+      "url": "https://kluby.org/turnieje/12563"
     },
     {
       "zrodlo": "Kluby.org",
@@ -280,7 +310,7 @@
       "data_do": "2026-12-23",
       "miasto": "Warszawa",
       "miejsce": "Perun Wesoła, Warszawa",
-      "kategorie": "",
+      "kategorie": "TENIS10 ZIELONA",
       "url": "https://kluby.org/turnieje/12538"
     },
     {
@@ -552,6 +582,26 @@
       "miejsce": "TKKF Wars, Warszawa",
       "kategorie": "DEBEL KOBIETY",
       "url": "https://kluby.org/turnieje/12102"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej singlowy",
+      "data_od": "2027-06-12",
+      "data_do": "2027-06-12",
+      "miasto": "Żyrardów",
+      "miejsce": "Matchpoint Żyrardów, Żyrardów",
+      "kategorie": "OPEN (Męski) KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12543"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej deblowy",
+      "data_od": "2027-06-19",
+      "data_do": "2027-06-19",
+      "miasto": "Żyrardów",
+      "miejsce": "Matchpoint Żyrardów, Żyrardów",
+      "kategorie": "DEBEL (Męski) DEBEL KOBIETY",
+      "url": "https://kluby.org/turnieje/12544"
     }
   ]
 }
