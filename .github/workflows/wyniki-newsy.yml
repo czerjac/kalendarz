@@ -48,6 +48,16 @@ jobs:
         run: |
           php -l wordpress/tenis-net-wyniki/tenis-net-wyniki.php
           php tests/wyniki_news/wordpress_import_test.php
+      - name: Zbuduj instalacyjny ZIP wtyczki WordPress
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: cd wordpress && zip -qr ../tenis-net-wyniki-0.5.0.zip tenis-net-wyniki
+      - name: Udostępnij ZIP do aktualizacji WordPressa
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tenis-net-wyniki-0.5.0
+          path: tenis-net-wyniki-0.5.0.zip
+          retention-days: 7
       - name: Pobierz ostatni zakończony tydzień i ponów niepełne wyniki
         if: github.event_name != 'pull_request'
         run: |
