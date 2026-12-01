@@ -414,9 +414,9 @@ def metadata_for_result(t, known):
 
 
 def weekly_window(today):
-    """Fixed Tuesday–Monday week, also when a fallback runs Wednesday/Thursday."""
-    tuesday = today - timedelta(days=(today.weekday() - 1) % 7)
-    return tuesday, tuesday - timedelta(days=7), tuesday - timedelta(days=1)
+    """Return Monday anchor and previous completed Monday–Sunday week."""
+    monday = today - timedelta(days=today.weekday())
+    return monday, monday - timedelta(days=7), monday - timedelta(days=1)
 
 
 def auto_fetch_due(item, attempts, today):
@@ -446,7 +446,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--limit', type=int, default=0)
     ap.add_argument('--today', type=date.fromisoformat)
-    ap.add_argument('--backfill', action='store_true', help='Ręcznie odśwież całe archiwum po 1 lipca; domyślnie ostatni zakończony tydzień i niepełne z 21 dni')
+    ap.add_argument('--backfill', action='store_true', help='Ręcznie odśwież całe archiwum po 1 lipca; domyślnie ostatni zakończony tydzień (pn–nd) i niepełne z 21 dni')
     ap.add_argument('--skip-if-fresh', action='store_true', help='Dla zapasowego CRON: pomiń odczyt, jeśli tydzień już przygotowano')
     ap.add_argument('--date-from', dest='date_from', type=date.fromisoformat, help='Początek celowanego zakresu YYYY-MM-DD')
     ap.add_argument('--date-to', dest='date_to', type=date.fromisoformat, help='Koniec celowanego zakresu YYYY-MM-DD')
@@ -457,11 +457,14 @@ def main():
         ap.error('--date-from nie może być późniejsza niż --date-to')
     now = datetime.now(timezone.utc)
     today = args.today or datetime.now(ZoneInfo('Europe/Warsaw')).date()
-    tuesday, _, _ = weekly_window(today)
+    monday_anchor, _, _ = weekly_window(today)
     if args.skip_if_fresh and not args.backfill and args.date_from is None:
         previous_feed = load(OUT / 'feed.json', {})
-        if previous_feed.get('run_date') == tuesday.isoformat():
-            print('Zestaw za ten tydzień już istnieje; zapasowy CRON nie powiela odczytów.', flush=True)
+        # Skip only a same-day successful snapshot, so Tuesday truly re-fetches Monday's results.
+        previous_day = str(previous_feed.get('generated_at') or '')[:10]
+        if (previous_feed.get('run_date') == monday_anchor.isoformat()
+                and previous_day == today.isoformat()):
+            print('Dzisiejszy zestaw już przygotowano; nie ponawiam zadań automatycznych.', flush=True)
             return
     state = load(OUT / 'stan.json', {'known': {}, 'attempts': {}, 'results': {}})
     state['known'].update(discover())
@@ -509,7 +512,7 @@ def main():
     feed = {
         'schema_version': 1,
         'generated_at': now.isoformat(),
-        'run_date': (today if args.backfill or args.date_from is not None else tuesday).isoformat(),
+        'run_date': (today if args.backfill or args.date_from is not None else monday_anchor).isoformat(),
         'cutoff_exclusive': CUTOFF.isoformat(),
         'weekend_start': weekend_start.isoformat(),
         'weekend_end': monday.isoformat(),
