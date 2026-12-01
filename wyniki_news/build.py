@@ -419,6 +419,18 @@ def weekly_window(today):
     return monday, monday - timedelta(days=7), monday - timedelta(days=1)
 
 
+def skip_scheduled_snapshot(previous_feed, today):
+    """Monday and Tuesday are independent passes; Wednesday is a fallback."""
+    monday, _, _ = weekly_window(today)
+    if previous_feed.get('run_date') != monday.isoformat():
+        return False
+    last_day = str(previous_feed.get('generated_at') or '')[:10]
+    if last_day == today.isoformat():
+        return True
+    # Wednesday fallback is unnecessary once the actual Tuesday refresh succeeded.
+    return today.weekday() >= 2 and last_day >= (monday + timedelta(days=1)).isoformat()
+
+
 def auto_fetch_due(item, attempts, today):
     """Fetch the last completed week; retry older incomplete/failed events for 21 days."""
     _, start, end = weekly_window(today)
@@ -460,11 +472,8 @@ def main():
     monday_anchor, _, _ = weekly_window(today)
     if args.skip_if_fresh and not args.backfill and args.date_from is None:
         previous_feed = load(OUT / 'feed.json', {})
-        # Skip only a same-day successful snapshot, so Tuesday truly re-fetches Monday's results.
-        previous_day = str(previous_feed.get('generated_at') or '')[:10]
-        if (previous_feed.get('run_date') == monday_anchor.isoformat()
-                and previous_day == today.isoformat()):
-            print('Dzisiejszy zestaw już przygotowano; nie ponawiam zadań automatycznych.', flush=True)
+        if skip_scheduled_snapshot(previous_feed, today):
+            print('Aktualny zestaw już przygotowano; zapasowe pobieranie jest zbędne.', flush=True)
             return
     state = load(OUT / 'stan.json', {'known': {}, 'attempts': {}, 'results': {}})
     state['known'].update(discover())
