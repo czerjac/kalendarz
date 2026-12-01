@@ -194,7 +194,7 @@ final class Tenis_NET_Wyniki {
             $tuesday = $now->modify('tuesday this week')->setTime(4, 0);
             if ($now < $tuesday) { $tuesday = $tuesday->modify('-7 days'); }
             if (!$manual && ($feed['run_date'] ?? '') !== $tuesday->format('Y-m-d')) {
-                update_option('tnw_last_report', 'Brak świeżego wtorkowego zestawu. Nie ponawiano automatycznie; można użyć importu ręcznego.', false); return;
+                update_option('tnw_last_report', 'Brak świeżego zestawu za bieżący tydzień — oczekiwanie na GitHub. Próby odbioru od wtorku do czwartku są zaplanowane; ręczny import czyta tylko istniejący plik.', false); return;
             }
             $done = 0; $unchanged = 0; $remaining = 0; $matched = 0; $taxonomy_notes = array();
             foreach ($feed['posts'] as $entry) {
