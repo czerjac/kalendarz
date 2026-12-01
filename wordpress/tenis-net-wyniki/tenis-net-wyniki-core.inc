@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Tenis NET – Wyniki i newsy
  * Description: Importuje osobny plik wyników z GitHuba do zwykłych wpisów. Nie zmienia kalendarza.
- * Version: 0.4.0
+ * Version: 0.5.0
  * Requires PHP: 7.4
  * Author: Tenis NET
  */
@@ -12,6 +12,7 @@ final class Tenis_NET_Wyniki {
     const FEED = 'https://raw.githubusercontent.com/czerjac/kalendarz/main/data/wyniki_news/feed.json';
     const OPTION = 'tnw_settings';
     const HOOK = 'tnw_check_weekly_feed';
+    const RETRY_HOOK = 'tnw_retry_weekly_feed';
 
     public static function init() {
         add_action('init', array(__CLASS__, 'migrate_schedule'));
@@ -20,6 +21,7 @@ final class Tenis_NET_Wyniki {
         add_action('admin_post_tnw_import', array(__CLASS__, 'manual'));
         add_action('admin_post_tnw_import_range', array(__CLASS__, 'manual_range'));
         add_action(self::HOOK, array(__CLASS__, 'scheduled'));
+        add_action(self::RETRY_HOOK, array(__CLASS__, 'retry_scheduled'));
         add_action('add_meta_boxes', function() {
             add_meta_box('tnw_source', 'Wyniki Tenis NET — aktualizacja źródła', array(__CLASS__, 'metabox'), 'post', 'normal');
         });
@@ -39,16 +41,24 @@ final class Tenis_NET_Wyniki {
     }
 
     public static function migrate_schedule() {
-        if (get_option('tnw_schedule_version') !== '0.2.0') {
+        if (get_option('tnw_schedule_version') !== '0.5.0') {
             wp_clear_scheduled_hook(self::HOOK);
-            update_option('tnw_schedule_version', '0.2.0', false);
+            wp_clear_scheduled_hook(self::RETRY_HOOK);
+            update_option('tnw_schedule_version', '0.5.0', false);
         }
         if (!wp_next_scheduled(self::HOOK)) {
             wp_schedule_single_event(self::next_run(new DateTimeImmutable('now'))->getTimestamp(), self::HOOK);
         }
+        if (!wp_next_scheduled(self::RETRY_HOOK)) {
+            // WP-Cron runs on traffic: twice-daily fallbacks survive delayed GitHub schedules.
+            wp_schedule_event(time() + 300, 'twicedaily', self::RETRY_HOOK);
+        }
     }
 
-    public static function deactivate() { wp_clear_scheduled_hook(self::HOOK); }
+    public static function deactivate() {
+        wp_clear_scheduled_hook(self::HOOK);
+        wp_clear_scheduled_hook(self::RETRY_HOOK);
+    }
     public static function menu() { add_management_page('Wyniki Tenis NET', 'Wyniki Tenis NET', 'manage_options', 'tnw', array(__CLASS__, 'page')); }
     private static function settings() { return wp_parse_args(get_option(self::OPTION, array()), array('enabled' => false, 'mode' => 'draft', 'category' => 0, 'author' => 0)); }
     private static function guard() { if (!current_user_can('manage_options')) { wp_die('Brak uprawnień.'); } }
@@ -57,7 +67,7 @@ final class Tenis_NET_Wyniki {
         self::guard(); $s = self::settings();
         echo '<div class="wrap"><h1>Wyniki i newsy Tenis NET</h1><p>Obsługiwane źródła: PLT, Cuply, Kluby.org i PZT TOP. Niepełne lub niejednoznaczne wyniki pozostają szkicami do kontroli redakcyjnej.</p>';
         echo '<p>Kategoria wpisu jest dobierana automatycznie według województwa. Tagi są przypisywane tylko dla ustalonych źródeł i cykli. Wtyczka nie tworzy nowych kategorii ani tagów.</p>';
-        echo '<p>GitHub zbiera wyniki raz w tygodniu, we wtorek o 04:00 czasu polskiego, z poprzednich siedmiu dni (wtorek–poniedziałek). WordPress odbiera zestaw raz, o 04:30, aby dać czas na jego przygotowanie. Nie ma godzinowego sprawdzania ani automatycznych ponowień. Przy braku ruchu wystarczy cotygodniowe uruchomienie WordPress Cron przez hosting we wtorek o 04:30. GitHub może opóźnić zbieranie; brak świeżego zestawu zostanie zapisany w raporcie.</p>';
+        echo '<p>GitHub próbuje zbierać wyniki we wtorek o 04:17 i 11:17 oraz zapasowo w środę i czwartek o 08:17 czasu polskiego. Odczyt dotyczy ostatniego zakończonego tygodnia (wtorek–poniedziałek), z ponawianiem niepełnych wyników z poprzednich 21 dni. WordPress sprawdza aktualny zestaw w każdy wtorek o 04:30 oraz zapasowo dwa razy dziennie od wtorku do czwartku. WordPress Cron wymaga ruchu lub CRON hostingu; bez tego zadania mogą się opóźnić. Powtórny odbiór nie tworzy duplikatów.</p>';
         echo '<form method="post" action="' . esc_url(admin_url('admin-post.php')) . '"><input type="hidden" name="action" value="tnw_save">';
         wp_nonce_field('tnw_save');
         echo '<p><label><input type="checkbox" name="enabled" value="1" ' . checked($s['enabled'], true, false) . '> Włącz cotygodniowy odbiór newsów</label></p>';
@@ -108,6 +118,13 @@ final class Tenis_NET_Wyniki {
 
     public static function scheduled() {
         self::migrate_schedule();
+        $s = self::settings(); if (empty($s['enabled'])) { return; }
+        self::import(false);
+    }
+
+    public static function retry_scheduled() {
+        $now = new DateTimeImmutable('now', new DateTimeZone('Europe/Warsaw'));
+        if (!in_array((int) $now->format('N'), array(2, 3, 4), true)) { return; }
         $s = self::settings(); if (empty($s['enabled'])) { return; }
         self::import(false);
     }
@@ -179,19 +196,20 @@ final class Tenis_NET_Wyniki {
             if (!$manual && ($feed['run_date'] ?? '') !== $tuesday->format('Y-m-d')) {
                 update_option('tnw_last_report', 'Brak świeżego wtorkowego zestawu. Nie ponawiano automatycznie; można użyć importu ręcznego.', false); return;
             }
-            $done = 0; $unchanged = 0; $remaining = 0; $taxonomy_notes = array();
+            $done = 0; $unchanged = 0; $remaining = 0; $matched = 0; $taxonomy_notes = array();
             foreach ($feed['posts'] as $entry) {
                 if (!self::valid($entry)) { throw new Exception('Nieprawidłowy rekord wyników; przerwano import.'); }
                 if (!$manual) {
                     $end = $entry['date_end'];
-                    // Exactly the previous seven calendar days, Tuesday through Monday.
-                    if ($end < $tuesday->modify('-7 days')->format('Y-m-d') || $end >= $tuesday->format('Y-m-d')) { continue; }
+                    // Last 21 days: current completed week plus late/partial results from prior weeks.
+                    if ($end < $tuesday->modify('-21 days')->format('Y-m-d') || $end >= $tuesday->format('Y-m-d')) { continue; }
                 }
                 if ($manual && $range_from !== null && $range_to !== null) {
                     $start = $entry['date_start'] ?? $entry['date_end'];
                     $end = $entry['date_end'] ?? $entry['date_start'];
                     if ($end < $range_from || $start > $range_to) { continue; }
                 }
+                $matched++;
                 $slug = 'tnw-' . str_replace(':', '-', $entry['id']);
                 $existing = get_posts(array('name' => $slug, 'post_type' => 'post', 'post_status' => array('publish', 'draft', 'pending', 'future', 'private', 'trash'), 'numberposts' => 1));
                 if (!$existing) { $existing = get_posts(array('meta_key' => '_tnw_id', 'meta_value' => $entry['id'], 'post_type' => 'post', 'post_status' => array('publish', 'draft', 'pending', 'future', 'private', 'trash'), 'numberposts' => 1)); }
@@ -230,7 +248,7 @@ final class Tenis_NET_Wyniki {
             }
             $taxonomy_notes = array_values(array_unique($taxonomy_notes));
             $taxonomy_report = $taxonomy_notes ? "\nUwagi kategorii/tagów:\n- " . implode("\n- ", $taxonomy_notes) : '';
-            update_option('tnw_last_report', $now->format('Y-m-d H:i') . "\nObsłużono: $done\nBez zmian: $unchanged\nPozostało w tym zakresie: $remaining\nKorekty opublikowanych wpisów znajdują się w ich edytorze." . $taxonomy_report, false);
+            update_option('tnw_last_report', $now->format('Y-m-d H:i') . "\nZestaw GitHub: " . ($feed['run_date'] ?? 'brak daty') . "\nTurnieje w zakresie: $matched\nObsłużono: $done\nBez zmian: $unchanged\nPozostało w tym zakresie: $remaining\nKorekty opublikowanych wpisów znajdują się w ich edytorze." . $taxonomy_report, false);
         } catch (Exception $e) { update_option('tnw_last_report', $e->getMessage(), false); }
         finally { delete_option('tnw_import_lock'); }
     }
