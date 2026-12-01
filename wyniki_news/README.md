@@ -39,13 +39,14 @@ Próba użycia skryptu nie zastępuje prawnej oceny wykorzystania zbioru wynikó
 
 ---
 
-## Harmonogram
+## Harmonogram i odzyskiwanie opóźnionych wyników
 
-`wyniki-newsy.yml`: wtorek 04:00, `Europe/Warsaw` (uwzględnia czas letni). GitHub może opóźnić zadanie; harmonogram wymaga aktywnego workflow na głównej gałęzi. Ręczne uruchomienie jest dostępne w Actions.
+`wyniki-newsy.yml`: wtorek 04:17 i 11:17 oraz zapasowe uruchomienia w środę i czwartek o 08:17 (Europe/Warsaw). Harmonogram GitHub Actions nie gwarantuje punktualności, dlatego używamy kilku terminów. Zaplanowany przebieg sprawdza, czy plik `feed.json` ma już `run_date` bieżącego wtorku; jeśli tak, pomija powtórne kosztowne odczyty. Ręczne **Run workflow** zawsze pobiera ponownie.
 
-Kolektor sprawdza wyłącznie turnieje zakończone w poprzednich siedmiu dniach kalendarzowych: wtorek–poniedziałek. WordPress odbiera tylko zestaw z ostatniego wtorku i tylko ten sam zakres siedmiu dni. Nie ma automatycznego uzupełniania starszych wyników. Starsze przygotowane archiwum pozostaje dostępne przez przycisk w panelu; jego ponowne pobranie ze źródeł wymaga ręcznego polecenia `python -m wyniki_news.build --backfill`.
+Każde zwykłe pobranie (również ręczne w środę/czwartek) używa stałego ostatniego zakończonego tygodnia **wtorek–poniedziałek**. Dodatkowo ponownie sprawdza turnieje z poprzednich 14 dni, jeżeli wcześniejszy odczyt był niepełny lub zakończył się błędem — maksymalnie 21 dni od wtorku. Ponowienie nie usuwa ostatnich poprawnych danych. Własny zakres pozostaje dostępny z `--date-from` / `--date-to`, pełny backfill przez `--backfill`.
 
-Wtyczka odbiera plik raz w tygodniu, we wtorek o 04:30 czasu polskiego, po przygotowaniu danych przez GitHub. Automatyczny import obejmuje cały tygodniowy zestaw; limit 10 dotyczy tylko ręcznego importu archiwum. Nie ma godzinowego sprawdzania ani automatycznych ponowień. WP-Cron zależy od ruchu: aby wykonać odbiór bez odwiedzin, wystarczy uruchomienie WordPress Cron na hostingu raz we wtorek o 04:30. Nie zmieniaj harmonogramów wymaganych przez inne wtyczki. GitHub może opóźnić zadanie; gdy świeżego zestawu zabraknie, w raporcie będzie komunikat i potrzebny będzie import ręczny. Godzina rozpoczęcia zbierania nie jest gwarancją dokładnej godziny publikacji.
+WordPress odbiera zestaw we wtorek o 04:30 i ma zapasowe próby dwa razy dziennie od wtorku do czwartku. Automatyczny odbiór obejmuje ostatnie 21 dni, aby uwzględnić wyniki opublikowane z opóźnieniem. Nie uruchamia scraperów i nie potrzebuje tokena GitHub; importuje publiczny `feed.json`. Nie powiela wpisów, a opublikowanych lub ręcznie edytowanych nie nadpisuje. WP-Cron potrzebuje odwiedzin lub uruchamiania przez CRON hostingu. Zestaw nieaktualny daje w panelu komunikat zamiast pozornego sukcesu.
+
 
 ## Instalacja
 
