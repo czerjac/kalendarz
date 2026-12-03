@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-01T22:42:11+00:00",
-  "liczba_turniejow": 57,
+  "pobrano_utc": "2026-12-03T04:02:30+00:00",
+  "liczba_turniejow": 58,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -21,7 +21,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-04-01&data_do=2027-04-30&zakladka=0",
-      "liczba": 3
+      "liczba": 4
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-05-01&data_do=2027-05-31&zakladka=0",
@@ -572,6 +572,16 @@
       "miejsce": "TKKF Wars, Warszawa",
       "kategorie": "DEBEL",
       "url": "https://kluby.org/turnieje/12101"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej o Puchar Prezesa Podkarpackiej Izby Lekarskiej - Kwiecień 2027",
+      "data_od": "2027-04-10",
+      "data_do": "2027-04-11",
+      "miasto": "Rzeszów",
+      "miejsce": "STREFA SPORTU, Rzeszów",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12566"
     },
     {
       "zrodlo": "Kluby.org",
