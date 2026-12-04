@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-03T04:02:30+00:00",
-  "liczba_turniejow": 58,
+  "pobrano_utc": "2026-12-04T05:16:15+00:00",
+  "liczba_turniejow": 60,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 29
+      "liczba": 31
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -33,6 +33,16 @@
     }
   ],
   "turnieje": [
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Mikołajkowy Charytatywny Turniej Deblowy o Puchar Konsula",
+      "data_od": "2026-12-05",
+      "data_do": "2026-12-05",
+      "miasto": "Bydgoszcz",
+      "miejsce": "Fast Tennis & Padel Club, Bydgoszcz",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12573"
+    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "Turniej Dzieci i Młodzieży",
@@ -312,6 +322,16 @@
       "miejsce": "Perun Wesoła, Warszawa",
       "kategorie": "TENIS10 ZIELONA",
       "url": "https://kluby.org/turnieje/12538"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Indywidualny Turniej Kobiet",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
+      "kategorie": "KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12574"
     },
     {
       "zrodlo": "Kluby.org",

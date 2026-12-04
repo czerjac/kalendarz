@@ -1,8 +1,8 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-03T04:01:47+00:00",
-  "liczba_turniejow": 13,
+  "pobrano_utc": "2026-12-04T05:15:35+00:00",
+  "liczba_turniejow": 15,
   "turnieje": [
     {
       "zrodlo": "PZT TOP",
@@ -116,6 +116,16 @@
     },
     {
       "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
+      "data_od": "2027-01-09",
+      "data_do": "2027-01-10",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "ranga": "3",
+      "kategorie": "Open",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=78C898FD-A05F-4B9A-BA5D-461025F9E1CE"
+    },
+    {
+      "zrodlo": "PZT TOP",
       "nazwa": "GRAND PRIX STALOWEJ WOLI AMATORÓW",
       "data_od": "2027-01-09",
       "data_do": "2027-01-10",
@@ -123,6 +133,16 @@
       "ranga": "3",
       "kategorie": "Open Amator, Open",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=D8B08A83-75FD-463D-863E-327B4C3B5394"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-24",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "ranga": "3",
+      "kategorie": "50+, 60+",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=AF2B9EAF-CC6B-4FB8-A703-317954EDD312"
     },
     {
       "zrodlo": "PZT TOP",
