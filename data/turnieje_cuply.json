@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-04T05:15:37+00:00",
+  "pobrano_utc": "2026-12-05T13:23:44+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "SLT Mexicano Diamonds dla Kobiet (1 liga, ekstraliga) - 1 kolejka 4.12",
-      "data_od": "2026-12-04",
-      "data_do": "2026-12-04",
-      "miasto": "Szczecin",
-      "miejsce": "Tennis Arena, Szczecin",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Cuply Challenger Stargard - dla średniozaawansowanych do 4.0 NTRP",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Otwarte Mistrzostwa Zielonej Góry dla średniozaawansowanych do 4.0 NTRP",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Zielona Góra",
+      "miejsce": "Przytok Tennis Club, Zielona Góra",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-zielonej-gory-dla-sredniozaawansowanych-do-40-ntrp"
     }
   ]
 }

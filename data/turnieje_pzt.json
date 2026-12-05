@@ -1,19 +1,9 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-04T05:15:35+00:00",
+  "pobrano_utc": "2026-12-05T13:23:42+00:00",
   "liczba_turniejow": 15,
   "turnieje": [
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "SMESCZ PIASECZNO",
-      "data_od": "2026-12-04",
-      "data_do": "2026-12-04",
-      "miasto": "PIASECZNO",
-      "ranga": "3",
-      "kategorie": "70+",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E"
-    },
     {
       "zrodlo": "PZT TOP",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
@@ -73,6 +63,16 @@
       "ranga": "3",
       "kategorie": "70+",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "Zimowe Mistrzostwa Kalisza w grach podwójnych",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-20",
+      "miasto": "Kalisz",
+      "ranga": "3",
+      "kategorie": "Open Amator, Open",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953"
     },
     {
       "zrodlo": "PZT TOP",

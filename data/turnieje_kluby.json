@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-04T05:16:15+00:00",
-  "liczba_turniejow": 60,
+  "pobrano_utc": "2026-12-05T13:24:29+00:00",
+  "liczba_turniejow": 64,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 31
+      "liczba": 35
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -35,6 +35,16 @@
   "turnieje": [
     {
       "zrodlo": "Kluby.org",
+      "nazwa": "Mikołajkowy Turniej Deblowy",
+      "data_od": "2026-12-05",
+      "data_do": "2026-12-05",
+      "miasto": "Barlinek",
+      "miejsce": "Akademia Tenisa Barlinek, Barlinek",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12579"
+    },
+    {
+      "zrodlo": "Kluby.org",
       "nazwa": "Mikołajkowy Charytatywny Turniej Deblowy o Puchar Konsula",
       "data_od": "2026-12-05",
       "data_do": "2026-12-05",
@@ -45,13 +55,33 @@
     },
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "Turniej Dzieci i Młodzieży",
+      "nazwa": "Turniej Dzieci i Młodzieży do 17 lat",
       "data_od": "2026-12-05",
       "data_do": "2026-12-05",
       "miasto": "Płock",
       "miejsce": "ASAJA SPORT, Płock",
-      "kategorie": "",
+      "kategorie": "JUNIORZY",
       "url": "https://kluby.org/turnieje/12550"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej dla Dzieci i Młodzieży do 10 lat",
+      "data_od": "2026-12-05",
+      "data_do": "2026-12-05",
+      "miasto": "Płock",
+      "miejsce": "ASAJA SPORT, Płock",
+      "kategorie": "JUNIORZY",
+      "url": "https://kluby.org/turnieje/12576"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej dla Dzieci i Młodzieży do 13 lat",
+      "data_od": "2026-12-05",
+      "data_do": "2026-12-05",
+      "miasto": "Płock",
+      "miejsce": "ASAJA SPORT, Płock",
+      "kategorie": "JUNIORZY",
+      "url": "https://kluby.org/turnieje/12575"
     },
     {
       "zrodlo": "Kluby.org",
@@ -202,6 +232,16 @@
       "miejsce": "TENES Klub Sportowy, Warszawa",
       "kategorie": "OPEN",
       "url": "https://kluby.org/turnieje/12372"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "WKT Mera Cup",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-12",
+      "miasto": "Warszawa",
+      "miejsce": "WKT Mera, Warszawa",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12578"
     },
     {
       "zrodlo": "Kluby.org",
