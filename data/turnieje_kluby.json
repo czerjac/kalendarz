@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-05T13:24:29+00:00",
-  "liczba_turniejow": 64,
+  "pobrano_utc": "2026-12-06T13:34:07+00:00",
+  "liczba_turniejow": 54,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 35
+      "liczba": 36
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -35,106 +35,6 @@
   "turnieje": [
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "Mikołajkowy Turniej Deblowy",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Barlinek",
-      "miejsce": "Akademia Tenisa Barlinek, Barlinek",
-      "kategorie": "DEBEL",
-      "url": "https://kluby.org/turnieje/12579"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Mikołajkowy Charytatywny Turniej Deblowy o Puchar Konsula",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Bydgoszcz",
-      "miejsce": "Fast Tennis & Padel Club, Bydgoszcz",
-      "kategorie": "DEBEL",
-      "url": "https://kluby.org/turnieje/12573"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Turniej Dzieci i Młodzieży do 17 lat",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Płock",
-      "miejsce": "ASAJA SPORT, Płock",
-      "kategorie": "JUNIORZY",
-      "url": "https://kluby.org/turnieje/12550"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Turniej dla Dzieci i Młodzieży do 10 lat",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Płock",
-      "miejsce": "ASAJA SPORT, Płock",
-      "kategorie": "JUNIORZY",
-      "url": "https://kluby.org/turnieje/12576"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Turniej dla Dzieci i Młodzieży do 13 lat",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Płock",
-      "miejsce": "ASAJA SPORT, Płock",
-      "kategorie": "JUNIORZY",
-      "url": "https://kluby.org/turnieje/12575"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Mikołajkowy Turniej Akademii TENES Junior (dla gr. Pomarańczowych, Zielonych i Żółtych)",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12479"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Mikołajkowy Turniej Mikstowy",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Warszawa",
-      "miejsce": "Warsaw West Tennis Club, Warszawa",
-      "kategorie": "DEBEL MIKST",
-      "url": "https://kluby.org/turnieje/12497"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Nocowanka w TENES - edycja Mikołajkowa",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12480"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Puchar Świętego Mikołaja",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Warszawa",
-      "miejsce": "TenisPoint, Warszawa",
-      "kategorie": "TENIS10 ZIELONA JUNIORZY U14 JUNIORZY U18 DEBEL JUNIORZY",
-      "url": "https://kluby.org/turnieje/12539"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Zima Tenis 10 Cup o puchar A. Radwańskiej",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Warszawa",
-      "miejsce": "WKT Mera, Warszawa",
-      "kategorie": "TENIS10 CZERWONA (GSSRED) TENIS10 CZERWONA (BSRED)",
-      "url": "https://kluby.org/turnieje/12564"
-    },
-    {
-      "zrodlo": "Kluby.org",
       "nazwa": "Zima Tenis 10 Cup o puchar A. Radwańskiej",
       "data_od": "2026-12-05",
       "data_do": "2026-12-06",
@@ -142,16 +42,6 @@
       "miejsce": "WKT Mera, Warszawa",
       "kategorie": "TENIS10 ZIELONA (GSGREEN) TENIS10 ZIELONA (BSGREEN)",
       "url": "https://kluby.org/turnieje/12565"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Rybienko Indoor Series - DEBEL Vol.2",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Wyszków",
-      "miejsce": "Tenis w Rybienku Leśnym, Wyszków",
-      "kategorie": "DEBEL",
-      "url": "https://kluby.org/turnieje/12494"
     },
     {
       "zrodlo": "Kluby.org",
@@ -212,6 +102,16 @@
       "miejsce": "WKT Mera, Warszawa",
       "kategorie": "TENIS10 POMARAŃCZOWA (GSORANGE) TENIS10 POMARAŃCZOWA (BSORANGE)",
       "url": "https://kluby.org/turnieje/12563"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Amatorskie Mistrzostwa ASAJA Sport",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-12",
+      "miasto": "Płock",
+      "miejsce": "ASAJA SPORT, Płock",
+      "kategorie": "KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12581"
     },
     {
       "zrodlo": "Kluby.org",

@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-05T13:23:44+00:00",
+  "pobrano_utc": "2026-12-06T13:33:23+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Cuply Challenger Stargard - dla średniozaawansowanych do 4.0 NTRP",
-      "data_od": "2026-12-05",
-      "data_do": "2026-12-05",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Cuply Ladies Kołobrzeg - Turniej dla Kobiet",
@@ -120,6 +107,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Masters Kołobrzeg - dla zaawansowanych",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Kołobrzeg",
+      "miejsce": "Baltic Tennis Club Kołobrzeg, Kołobrzeg",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych"
     },
     {
       "zrodlo": "Cuply",
