@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-06T13:33:23+00:00",
+  "pobrano_utc": "2026-12-07T15:30:35+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Cuply Ladies Kołobrzeg - Turniej dla Kobiet",
-      "data_od": "2026-12-06",
-      "data_do": "2026-12-06",
-      "miasto": "Kołobrzeg",
-      "miejsce": "Baltic Tennis Club Kołobrzeg, Kołobrzeg",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/cuply-ladies-kolobrzeg-turniej-dla-kobiet"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "SLT Mexicano Pearls dla Kobiet (2 liga, rookie) - 1 kolejka 11.12",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-zielonej-gory-dla-sredniozaawansowanych-do-40-ntrp"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "DUO ZOOM & BREJK Open V - turniej deblowy w formule Pro-AM",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02",
+      "miasto": "Szczecin / Mierzyn",
+      "miejsce": "Zoom Tennis Academy, Szczecin / Mierzyn",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/duo-zoom-brejk-open-v-turniej-deblowy-na-zaproszenie"
     }
   ]
 }

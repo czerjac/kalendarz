@@ -1,7 +1,12 @@
 {
-  "aktualizacja_utc": "2026-12-06T13:35:17+00:00",
-  "liczba_nierozpoznanych_miast": 1,
+  "aktualizacja_utc": "2026-12-07T15:32:41+00:00",
+  "liczba_nierozpoznanych_miast": 2,
   "miasta": [
+    {
+      "miasto": "Giebułtów k. Krakowa",
+      "powod": "brak_jednoznacznego_wojewodztwa",
+      "dowody": []
+    },
     {
       "miasto": "Kalisz",
       "powod": "brak_jednoznacznego_wojewodztwa",
