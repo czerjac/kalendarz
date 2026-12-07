@@ -1,16 +1,16 @@
 {
   "rok": 2026,
-  "aktualizacja_utc": "2026-11-30T17:30:20+00:00",
+  "aktualizacja_utc": "2026-12-07T17:37:41+00:00",
   "bledy_zrodel": [],
   "liczba_rekordow_zrodlowych": {
-    "PZT TOP": 177,
+    "PZT TOP": 180,
     "TKKF Skanda": 33,
-    "Cuply": 46,
-    "PLT": 515,
-    "Kluby.org": 545
+    "Cuply": 50,
+    "PLT": 526,
+    "Kluby.org": 554
   },
-  "liczba_po_filtrze_dat_i_roku": 1316,
-  "liczba_odrzuconych_jakosc": 2,
+  "liczba_po_filtrze_dat_i_roku": 1343,
+  "liczba_odrzuconych_jakosc": 3,
   "odrzucone_jakosc": [
     {
       "id": "2d47e8e6e89c36",
@@ -33,24 +33,34 @@
         "rozgrywki_ligowe_lub_challenge",
         "wydarzenie_wielotygodniowe"
       ]
+    },
+    {
+      "id": "e57485027aad89",
+      "zrodlo": "Cuply",
+      "nazwa": "SLT Mexicano Futures (3 liga, rookie OPEN) - 1 kolejka 08.01.2027",
+      "data_od": "2026-01-08",
+      "data_do": "2026-12-04",
+      "powody": [
+        "podejrzanie_dlugi_termin_cuply"
+      ]
     }
   ],
-  "liczba_po_kontroli_jakosci": 1314,
+  "liczba_po_kontroli_jakosci": 1340,
   "liczba_potencjalnych_par_duplikatow": 0,
-  "liczba_niezweryfikowanych": 553,
+  "liczba_niezweryfikowanych": 565,
   "liczba_wg_statusu_archiwum": {
-    "niezweryfikowany": 553,
+    "niezweryfikowany": 565,
     "rozegrany": 166,
-    "zakonczony_wg_zrodla": 595
+    "zakonczony_wg_zrodla": 609
   },
   "audyt": {
-    "aktualizacja_utc": "2026-11-30T17:30:25+00:00",
-    "pzt_liczba": 175,
+    "aktualizacja_utc": "2026-12-07T17:37:45+00:00",
+    "pzt_liczba": 178,
     "pzt_szczegoly_pobrane_w_tym_przebiegu": 5,
     "pzt_bledy_szczegolow": 0,
-    "pzt_z_miastem": 175,
+    "pzt_z_miastem": 178,
     "pzt_z_potwierdzonymi_wynikami": 166,
-    "pzt_bez_potwierdzonych_wynikow": 9,
+    "pzt_bez_potwierdzonych_wynikow": 12,
     "liczba_kandydatow_duplikatow": 0,
     "kandydaci_wg_pewnosci": {}
   }
