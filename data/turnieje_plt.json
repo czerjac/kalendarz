@@ -1,8 +1,8 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund",
-  "pobrano_utc": "2026-12-07T15:30:52+00:00",
-  "liczba_turniejow": 22,
+  "pobrano_utc": "2026-12-08T15:32:18+00:00",
+  "liczba_turniejow": 23,
   "kategorie_sprawdzone": [
     {
       "kategoria": "Puchar PLT",
@@ -12,7 +12,7 @@
     {
       "kategoria": "1. Liga",
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/lista-rund?incoming=true",
-      "liczba": 8
+      "liczba": 9
     },
     {
       "kategoria": "2. Liga",
@@ -49,6 +49,15 @@
       "data_do": "2026-12-12",
       "miasto": "Lublin",
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750"
+    },
+    {
+      "zrodlo": "PLT",
+      "kategoria": "1. Liga",
+      "nazwa": "1. LIGA. Turniej o Puchar Zakończenia Sezonu 2026",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-13",
+      "miasto": "Trzcianka",
+      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-turniej-o-puchar-zakonczenia-sezonu-2026-5775"
     },
     {
       "zrodlo": "PLT",
