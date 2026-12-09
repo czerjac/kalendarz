@@ -1,7 +1,7 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-08T15:31:53+00:00",
+  "pobrano_utc": "2026-12-09T17:57:46+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
     {
@@ -110,19 +110,6 @@
     },
     {
       "zrodlo": "Cuply",
-      "nazwa": "Otwarte Mistrzostwa Zielonej Góry dla średniozaawansowanych do 4.0 NTRP",
-      "data_od": "2026-12-27",
-      "data_do": "2026-12-27",
-      "miasto": "Zielona Góra",
-      "miejsce": "Przytok Tennis Club, Zielona Góra",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-zielonej-gory-dla-sredniozaawansowanych-do-40-ntrp"
-    },
-    {
-      "zrodlo": "Cuply",
       "nazwa": "DUO ZOOM & BREJK Open V - turniej deblowy w formule Pro-AM",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/duo-zoom-brejk-open-v-turniej-deblowy-na-zaproszenie"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Challenger Stargard 9.01 średniozaawansowani (do 4.0/1700 ELO)",
+      "data_od": "2027-01-09",
+      "data_do": "2027-01-10",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-challenger-stargard-901-sredniozaawansowani-do-401700-elo"
     }
   ]
 }

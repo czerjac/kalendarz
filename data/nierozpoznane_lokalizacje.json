@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-08T15:33:42+00:00",
-  "liczba_nierozpoznanych_miast": 3,
+  "aktualizacja_utc": "2026-12-09T17:59:59+00:00",
+  "liczba_nierozpoznanych_miast": 4,
   "miasta": [
     {
       "miasto": "Giebułtów k. Krakowa",
@@ -34,7 +34,7 @@
       "powod": "brak_jednoznacznego_wojewodztwa",
       "dowody": [
         {
-          "display_name": "Trzcianka, powiat czarnkowsko-trzcianecki, województwo wielkopolskie, 64-980, Polska",
+          "display_name": "Trzcianka, gmina Trzcianka, powiat czarnkowsko-trzcianecki, województwo wielkopolskie, 64-980, Polska",
           "wojewodztwo": "wielkopolskie"
         },
         {
@@ -51,6 +51,32 @@
         },
         {
           "display_name": "Trzcianka, gmina Szydłowo, powiat mławski, województwo mazowieckie, 06-516, Polska",
+          "wojewodztwo": "mazowieckie"
+        }
+      ]
+    },
+    {
+      "miasto": "Wyszków",
+      "powod": "brak_jednoznacznego_wojewodztwa",
+      "dowody": [
+        {
+          "display_name": "Wyszków, gmina Wyszków, powiat wyszkowski, województwo mazowieckie, Polska",
+          "wojewodztwo": "mazowieckie"
+        },
+        {
+          "display_name": "Wyszków, gmina Liw, powiat węgrowski, województwo mazowieckie, 07-100, Polska",
+          "wojewodztwo": "mazowieckie"
+        },
+        {
+          "display_name": "Wyszków, gmina Bogatynia, powiat zgorzelecki, województwo dolnośląskie, Polska",
+          "wojewodztwo": "dolnośląskie"
+        },
+        {
+          "display_name": "Wyszków, gmina Wyszków, powiat wyszkowski, województwo mazowieckie, 02-700, Polska",
+          "wojewodztwo": "mazowieckie"
+        },
+        {
+          "display_name": "powiat wyszkowski, województwo mazowieckie, Polska",
           "wojewodztwo": "mazowieckie"
         }
       ]
