@@ -1,13 +1,13 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund",
-  "pobrano_utc": "2026-12-09T17:58:10+00:00",
-  "liczba_turniejow": 23,
+  "pobrano_utc": "2026-12-10T19:44:49+00:00",
+  "liczba_turniejow": 21,
   "kategorie_sprawdzone": [
     {
       "kategoria": "Puchar PLT",
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund?incoming=true",
-      "liczba": 2
+      "liczba": 1
     },
     {
       "kategoria": "1. Liga",
@@ -17,7 +17,7 @@
     {
       "kategoria": "2. Liga",
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/lista-rund?incoming=true",
-      "liczba": 8
+      "liczba": 7
     },
     {
       "kategoria": "PLT Kobiet",
@@ -148,24 +148,6 @@
       "data_do": "2026-12-13",
       "miasto": "Warszawa",
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756"
-    },
-    {
-      "zrodlo": "PLT",
-      "kategoria": "2. Liga",
-      "nazwa": "2. LIGA. Jesienne Mistrzostwa Łodzi 2026",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Łódź",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-lodzi-2026-5699"
-    },
-    {
-      "zrodlo": "PLT",
-      "kategoria": "Puchar PLT",
-      "nazwa": "PUCHAR PLT. Jesienne Mistrzostwa Łodzi 2026",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Łódź",
-      "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698"
     },
     {
       "zrodlo": "PLT",

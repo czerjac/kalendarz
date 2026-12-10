@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-09T17:59:59+00:00",
-  "liczba_nierozpoznanych_miast": 4,
+  "aktualizacja_utc": "2026-12-10T19:46:35+00:00",
+  "liczba_nierozpoznanych_miast": 3,
   "miasta": [
     {
       "miasto": "Giebułtów k. Krakowa",
@@ -25,32 +25,6 @@
         },
         {
           "display_name": "Kalisz, gmina Regimin, powiat ciechanowski, województwo mazowieckie, Polska",
-          "wojewodztwo": "mazowieckie"
-        }
-      ]
-    },
-    {
-      "miasto": "Trzcianka",
-      "powod": "brak_jednoznacznego_wojewodztwa",
-      "dowody": [
-        {
-          "display_name": "Trzcianka, gmina Trzcianka, powiat czarnkowsko-trzcianecki, województwo wielkopolskie, 64-980, Polska",
-          "wojewodztwo": "wielkopolskie"
-        },
-        {
-          "display_name": "Trzcianka, gmina Janów, powiat sokólski, województwo podlaskie, Polska",
-          "wojewodztwo": "podlaskie"
-        },
-        {
-          "display_name": "Trzcianka, gmina Przasnysz, powiat przasnyski, województwo mazowieckie, Polska",
-          "wojewodztwo": "mazowieckie"
-        },
-        {
-          "display_name": "Trzcianka, gmina Osiek, powiat staszowski, województwo świętokrzyskie, Polska",
-          "wojewodztwo": "świętokrzyskie"
-        },
-        {
-          "display_name": "Trzcianka, gmina Szydłowo, powiat mławski, województwo mazowieckie, 06-516, Polska",
           "wojewodztwo": "mazowieckie"
         }
       ]

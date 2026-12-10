@@ -1,12 +1,12 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-09T17:57:46+00:00",
+  "pobrano_utc": "2026-12-10T19:44:29+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
     {
       "zrodlo": "Cuply",
-      "nazwa": "SLT Mexicano Pearls dla Kobiet (2 liga, rookie) - 1 kolejka 11.12",
+      "nazwa": "SLT Mexicano Pearls i Diamonds dla Kobiet (2 liga, rookie) - 1 kolejka 11.12",
       "data_od": "2026-12-11",
       "data_do": "2026-12-11",
       "miasto": "Szczecin",
