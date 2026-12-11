@@ -1,7 +1,7 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund",
-  "pobrano_utc": "2026-12-10T19:44:49+00:00",
+  "pobrano_utc": "2026-12-11T20:57:44+00:00",
   "liczba_turniejow": 21,
   "kategorie_sprawdzone": [
     {
@@ -36,7 +36,11 @@
     }
   ],
   "ostrzezenia": [
+    "Puchar PLT: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów",
+    "1. Liga: pusty odczyt po ponowieniu; zachowano 9 poprzednich przyszłych rekordów",
+    "2. Liga: pusty odczyt po ponowieniu; zachowano 7 poprzednich przyszłych rekordów",
     "PLT Kobiet: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów",
+    "Deble i Miksty: pusty odczyt po ponowieniu; zachowano 2 poprzednich przyszłych rekordów",
     "Kategorie wiekowe: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów"
   ],
   "bledy": [],

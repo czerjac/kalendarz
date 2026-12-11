@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-10T19:45:14+00:00",
-  "liczba_turniejow": 50,
+  "pobrano_utc": "2026-12-11T20:58:09+00:00",
+  "liczba_turniejow": 48,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 39
+      "liczba": 37
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -40,8 +40,8 @@
       "data_do": "2026-12-12",
       "miasto": "Płock",
       "miejsce": "ASAJA SPORT, Płock",
-      "kategorie": "KOBIETY OPEN",
-      "url": "https://kluby.org/turnieje/12581"
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12603"
     },
     {
       "zrodlo": "Kluby.org",
@@ -65,23 +65,13 @@
     },
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "Turniej Przedświąteczny",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-12",
-      "miasto": "Warszawa",
-      "miejsce": "Korty Macieja, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12584"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "WKT Mera Cup",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-12",
-      "miasto": "Warszawa",
-      "miejsce": "WKT Mera, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12578"
+      "nazwa": "Turniej Świąteczny",
+      "data_od": "2026-12-13",
+      "data_do": "2026-12-13",
+      "miasto": "Kielce",
+      "miejsce": "KT Wschodnia Kielce, Kielce",
+      "kategorie": "OPEN KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12604"
     },
     {
       "zrodlo": "Kluby.org",
@@ -112,16 +102,6 @@
       "miejsce": "Warsaw West Tennis Club, Warszawa",
       "kategorie": "JUNIORZY U12 JUNIORZY U14 JUNIORZY U18 JUNIORKI U12 JUNIORKI U14 JUNIORKI U18",
       "url": "https://kluby.org/turnieje/12444"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Turniej Przedświąteczny",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Warszawa",
-      "miejsce": "Korty Macieja, Warszawa",
-      "kategorie": "KOBIETY OPEN",
-      "url": "https://kluby.org/turnieje/12585"
     },
     {
       "zrodlo": "Kluby.org",
