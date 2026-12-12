@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-11T20:57:15+00:00",
+  "pobrano_utc": "2026-12-12T19:42:03+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "SLT Mexicano Pearls i Diamonds dla Kobiet (2 liga, rookie) - 1 kolejka 11.12",
-      "data_od": "2026-12-11",
-      "data_do": "2026-12-11",
-      "miasto": "Szczecin",
-      "miejsce": "Tennis Arena, Szczecin",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Challenger Gryfino dla średniozaawansowanych do 4.0 NTRP",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-zielonej-gory-dla-sredniozaawansowanych-do-40-ntrp"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "SLT Mexicano Masters (Ekstraliga, Ultraliga) - 1 kolejka 15.01",
+      "data_od": "2027-01-15",
+      "data_do": "2027-01-15",
+      "miasto": "Szczecin",
+      "miejsce": "Tennis Arena, Szczecin",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/slt-mexicano-masters-ekstraliga-ultraliga-1-kolejka-1501"
     }
   ]
 }

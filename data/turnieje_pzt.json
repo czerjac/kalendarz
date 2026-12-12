@@ -1,8 +1,8 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-11T20:57:14+00:00",
-  "liczba_turniejow": 13,
+  "pobrano_utc": "2026-12-12T19:42:01+00:00",
+  "liczba_turniejow": 16,
   "turnieje": [
     {
       "zrodlo": "PZT TOP",
@@ -133,6 +133,36 @@
       "ranga": "2",
       "kategorie": "45+, 60+, Open Amator, Open",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=CCBF736F-8081-4D81-BF00-A7A823BB78D0"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
+      "data_od": "2027-02-13",
+      "data_do": "2027-02-14",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "ranga": "3",
+      "kategorie": "Open",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=EF8CBD3C-E63F-4094-9D34-CE6E6BC75481"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
+      "data_od": "2027-02-20",
+      "data_do": "2027-02-21",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "ranga": "3",
+      "kategorie": "50+, 60+",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=027DFC61-3D9F-4EF1-AADC-92D952BD7734"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
+      "data_od": "2027-03-06",
+      "data_do": "2027-03-07",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "ranga": "3",
+      "kategorie": "Open",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=33397E2F-5A17-48A7-AF46-6788181B369C"
     }
   ]
 }
