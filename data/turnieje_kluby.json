@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-12T19:42:57+00:00",
-  "liczba_turniejow": 48,
+  "pobrano_utc": "2026-12-13T19:08:59+00:00",
+  "liczba_turniejow": 46,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -9,7 +9,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 16
+      "liczba": 17
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -33,36 +33,6 @@
     }
   ],
   "turnieje": [
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Amatorskie Mistrzostwa ASAJA Sport",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-12",
-      "miasto": "Płock",
-      "miejsce": "ASAJA SPORT, Płock",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12603"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "TENES GPM Mikst Cup",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-12",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "DEBEL MIKST",
-      "url": "https://kluby.org/turnieje/12371"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-12",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12372"
-    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "Turniej Świąteczny",
@@ -222,6 +192,16 @@
       "miejsce": "Perun Wesoła, Warszawa",
       "kategorie": "DEBEL (Debel Mężczyzn) DEBEL KOBIETY (Debel Kobiet)",
       "url": "https://kluby.org/turnieje/12527"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Noworoczny Turniej Deblowy Kobiet",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02",
+      "miasto": "Białystok",
+      "miejsce": "Centrum Tenisowe Zwierzyniec, Białystok",
+      "kategorie": "KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12605"
     },
     {
       "zrodlo": "Kluby.org",

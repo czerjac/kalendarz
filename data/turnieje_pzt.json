@@ -1,8 +1,8 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-12T19:42:01+00:00",
-  "liczba_turniejow": 16,
+  "pobrano_utc": "2026-12-13T19:08:05+00:00",
+  "liczba_turniejow": 15,
   "turnieje": [
     {
       "zrodlo": "PZT TOP",
@@ -13,16 +13,6 @@
       "ranga": "3",
       "kategorie": "50+, 60+",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED"
-    },
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "Barbórkowy turniej o puchar prezesa LW Bogdanka",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-13",
-      "miasto": "Łęczna",
-      "ranga": "3",
-      "kategorie": "50+, Open Amator",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738"
     },
     {
       "zrodlo": "PZT TOP",
