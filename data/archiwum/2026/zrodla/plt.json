@@ -1,9 +1,9 @@
 {
   "zrodlo": "PLT",
   "rok": 2026,
-  "aktualizacja_utc": "2026-12-07T17:37:22+00:00",
+  "aktualizacja_utc": "2026-12-14T23:31:31+00:00",
   "liczba_rekordow": 526,
-  "liczba_widzianych_w_tym_odczycie": 525,
+  "liczba_widzianych_w_tym_odczycie": 0,
   "turnieje": [
     {
       "zrodlo": "PLT",
@@ -17,7 +17,7 @@
       "klucz_zrodla": "04131864d934cf32b2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -31,7 +31,7 @@
       "klucz_zrodla": "29f7853375a42f578f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -45,7 +45,7 @@
       "klucz_zrodla": "4e751e7d977e7303ff",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -59,7 +59,7 @@
       "klucz_zrodla": "c9482697746774b862",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -73,7 +73,7 @@
       "klucz_zrodla": "92ccdb21593c0ea286",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -87,7 +87,7 @@
       "klucz_zrodla": "7567e073f6bd672838",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -101,7 +101,7 @@
       "klucz_zrodla": "305ae9162d750860c8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -115,7 +115,7 @@
       "klucz_zrodla": "68e11a2fb145178329",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -129,7 +129,7 @@
       "klucz_zrodla": "7b6bc2f8ad0ccb041b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -143,7 +143,7 @@
       "klucz_zrodla": "9ddf9a1427952a12ed",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -157,7 +157,7 @@
       "klucz_zrodla": "1b5132c8fadb6cfdb4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -171,7 +171,7 @@
       "klucz_zrodla": "72c60046532b9d72c4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -185,7 +185,7 @@
       "klucz_zrodla": "513395d476c303dc17",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -199,7 +199,7 @@
       "klucz_zrodla": "089182a0bd38d17e05",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -213,7 +213,7 @@
       "klucz_zrodla": "2c8553d4f81cefa502",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -227,7 +227,7 @@
       "klucz_zrodla": "f84e6363b9e506fb3a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -241,7 +241,7 @@
       "klucz_zrodla": "507335dc774ef2cfce",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -255,7 +255,7 @@
       "klucz_zrodla": "dae045656757f5c469",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -269,7 +269,7 @@
       "klucz_zrodla": "6d092dd43ea618860c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -283,7 +283,7 @@
       "klucz_zrodla": "527f6ac654c75ba7d0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -297,7 +297,7 @@
       "klucz_zrodla": "bce315dc0ee5909f25",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -311,7 +311,7 @@
       "klucz_zrodla": "0764589576d5dd45a7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -325,7 +325,7 @@
       "klucz_zrodla": "d95a1f2303213c3ce7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -339,7 +339,7 @@
       "klucz_zrodla": "85fbb9596b0e23724f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -353,7 +353,7 @@
       "klucz_zrodla": "8c052a733fc6b8ec38",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -367,7 +367,7 @@
       "klucz_zrodla": "08b63f970039b7e976",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -381,7 +381,7 @@
       "klucz_zrodla": "fdc27761ae584e5b8a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -395,7 +395,7 @@
       "klucz_zrodla": "fe352fed0336c8acce",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -409,7 +409,7 @@
       "klucz_zrodla": "f596185a98d65145d5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -423,7 +423,7 @@
       "klucz_zrodla": "9a8898cf95c6c27edd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -437,7 +437,7 @@
       "klucz_zrodla": "aed390c56653bc3643",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -451,7 +451,7 @@
       "klucz_zrodla": "e17cd734eec67a4ff6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -465,7 +465,7 @@
       "klucz_zrodla": "b57a9b9c5f78fb69a0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -479,7 +479,7 @@
       "klucz_zrodla": "e451635ecb624121f3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -493,7 +493,7 @@
       "klucz_zrodla": "7d31408aedc8c22159",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -507,7 +507,7 @@
       "klucz_zrodla": "c6f8a0e1f5939989c4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -521,7 +521,7 @@
       "klucz_zrodla": "15e5035e411656bd86",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -535,7 +535,7 @@
       "klucz_zrodla": "98e78bf775efe494e5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -549,7 +549,7 @@
       "klucz_zrodla": "6f5b6580dfe8219487",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -563,7 +563,7 @@
       "klucz_zrodla": "35eac8f7ee71d915a8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -577,7 +577,7 @@
       "klucz_zrodla": "2c04dcc4f523576725",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -591,7 +591,7 @@
       "klucz_zrodla": "6124c2ed945925ca00",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -605,7 +605,7 @@
       "klucz_zrodla": "ffa91dde2e163b0bf9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -619,7 +619,7 @@
       "klucz_zrodla": "ce5eb8635992bf20ca",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -633,7 +633,7 @@
       "klucz_zrodla": "daf74bf6445fba461d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -647,7 +647,7 @@
       "klucz_zrodla": "13ae4f633ab4249f0c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -661,7 +661,7 @@
       "klucz_zrodla": "e5d902c06959f7ce77",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -675,7 +675,7 @@
       "klucz_zrodla": "767928dcbf3c1d1bc8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -689,7 +689,7 @@
       "klucz_zrodla": "94dd9e91959f98d83c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -703,7 +703,7 @@
       "klucz_zrodla": "e7ad7fa5e9ee9e0cd8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -717,7 +717,7 @@
       "klucz_zrodla": "21825cecb9a9f1bf72",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -731,7 +731,7 @@
       "klucz_zrodla": "201ee3ed1008c96ade",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -745,7 +745,7 @@
       "klucz_zrodla": "ca71b8596c04e70ef5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -759,7 +759,7 @@
       "klucz_zrodla": "03ffc545e868f0e52a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -773,7 +773,7 @@
       "klucz_zrodla": "6eed1c36e0a9674087",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -787,7 +787,7 @@
       "klucz_zrodla": "ab6e98792316891f3a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -801,7 +801,7 @@
       "klucz_zrodla": "5d5d108b34bb901209",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -815,7 +815,7 @@
       "klucz_zrodla": "6242ff1cdc995aa42c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -829,7 +829,7 @@
       "klucz_zrodla": "4ef48da70815116259",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -843,7 +843,7 @@
       "klucz_zrodla": "7fe38b0766f99abe39",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -857,7 +857,7 @@
       "klucz_zrodla": "be92d700159638a4b8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -871,7 +871,7 @@
       "klucz_zrodla": "7e26f9ca770c302a30",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -885,7 +885,7 @@
       "klucz_zrodla": "043d333c566a452c99",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -899,7 +899,7 @@
       "klucz_zrodla": "255e8fb7438a80b81f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -913,7 +913,7 @@
       "klucz_zrodla": "f7ce35ce8e2e25433a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -927,7 +927,7 @@
       "klucz_zrodla": "cba7f8d7074d576210",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -941,7 +941,7 @@
       "klucz_zrodla": "afe5edd93d4fa3b99d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -955,7 +955,7 @@
       "klucz_zrodla": "78ccfbfcf134fe619e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -969,7 +969,7 @@
       "klucz_zrodla": "db46cd5c6c2e0cf824",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -983,7 +983,7 @@
       "klucz_zrodla": "087478ac891bef00fd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -997,7 +997,7 @@
       "klucz_zrodla": "0aaf103b0e11982158",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1011,7 +1011,7 @@
       "klucz_zrodla": "1c7561fb6103020fb0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1025,7 +1025,7 @@
       "klucz_zrodla": "999c1833a60e361d3a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1039,7 +1039,7 @@
       "klucz_zrodla": "e8bc839ba202b5cbee",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1053,7 +1053,7 @@
       "klucz_zrodla": "15e30a3e0409f61cdf",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1067,7 +1067,7 @@
       "klucz_zrodla": "676372172e0d0515eb",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1081,7 +1081,7 @@
       "klucz_zrodla": "034e1f42a1f92474ff",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1095,7 +1095,7 @@
       "klucz_zrodla": "88d981b405ca4b6d07",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1109,7 +1109,7 @@
       "klucz_zrodla": "0c221c2f88d4ce8237",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1123,7 +1123,7 @@
       "klucz_zrodla": "bde54da765c16a5ff8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1137,7 +1137,7 @@
       "klucz_zrodla": "aa4e7931baff15e704",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1151,7 +1151,7 @@
       "klucz_zrodla": "471f5fdfc822b31268",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1165,7 +1165,7 @@
       "klucz_zrodla": "3f55036ea72e0e1978",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1179,7 +1179,7 @@
       "klucz_zrodla": "a680a0da0fb928fdf9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1193,7 +1193,7 @@
       "klucz_zrodla": "d38e7da73270d57ce5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1207,7 +1207,7 @@
       "klucz_zrodla": "6c9c254632ad1123e6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1221,7 +1221,7 @@
       "klucz_zrodla": "7dbb359daab97eef27",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1235,7 +1235,7 @@
       "klucz_zrodla": "31581ebecacabd54cf",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1249,7 +1249,7 @@
       "klucz_zrodla": "87fec89c982ca3db25",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1263,7 +1263,7 @@
       "klucz_zrodla": "5bd63e9a3ad2b48bc6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1277,7 +1277,7 @@
       "klucz_zrodla": "37e78bf62586287808",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1291,7 +1291,7 @@
       "klucz_zrodla": "4f4c13d1c58c23ef15",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1305,7 +1305,7 @@
       "klucz_zrodla": "664724860bc576110c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1319,7 +1319,7 @@
       "klucz_zrodla": "7c1bcfd61bb2c873aa",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1333,7 +1333,7 @@
       "klucz_zrodla": "4b717affabb4ae02ec",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1347,7 +1347,7 @@
       "klucz_zrodla": "9a3f85efa4b869deb1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1361,7 +1361,7 @@
       "klucz_zrodla": "8f374ed3c176d1db08",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1375,7 +1375,7 @@
       "klucz_zrodla": "0b74d7a5036cd0177b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1389,7 +1389,7 @@
       "klucz_zrodla": "a78e7ca71dafa1273b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1403,7 +1403,7 @@
       "klucz_zrodla": "4a2ed0b8ea1eb23148",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1417,7 +1417,7 @@
       "klucz_zrodla": "f6bb72b54ade6a8e3d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1431,7 +1431,7 @@
       "klucz_zrodla": "d9c716152493686222",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1445,7 +1445,7 @@
       "klucz_zrodla": "778a982a1449e79a78",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1459,7 +1459,7 @@
       "klucz_zrodla": "2720e1e66a72363ca8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1473,7 +1473,7 @@
       "klucz_zrodla": "1a6811ecc244fb9bf0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1487,7 +1487,7 @@
       "klucz_zrodla": "e2ae072727875c10f8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1501,7 +1501,7 @@
       "klucz_zrodla": "002704fe3ad690a7c6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1515,7 +1515,7 @@
       "klucz_zrodla": "4595af6f279caff982",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1529,7 +1529,7 @@
       "klucz_zrodla": "25cd3c96d9a6adf9a6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1543,7 +1543,7 @@
       "klucz_zrodla": "c6fa73a7c3606f6e48",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1557,7 +1557,7 @@
       "klucz_zrodla": "8f61c67709abe0a7fe",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1571,7 +1571,7 @@
       "klucz_zrodla": "3f69b4cb3c6d938148",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1585,7 +1585,7 @@
       "klucz_zrodla": "c58c012f958f65b800",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1599,7 +1599,7 @@
       "klucz_zrodla": "569838aa17f70341c0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1613,7 +1613,7 @@
       "klucz_zrodla": "5ae00e9d128fcac7c9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1627,7 +1627,7 @@
       "klucz_zrodla": "e929c5348659cb4b24",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1641,7 +1641,7 @@
       "klucz_zrodla": "0c4e7bcb506e52eb31",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1655,7 +1655,7 @@
       "klucz_zrodla": "f0cf13953766e2a5e4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1669,7 +1669,7 @@
       "klucz_zrodla": "8d15b780372e38e016",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1683,7 +1683,7 @@
       "klucz_zrodla": "696558e1ef1f47eda1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1697,7 +1697,7 @@
       "klucz_zrodla": "342a3f0f938b47a542",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1711,7 +1711,7 @@
       "klucz_zrodla": "bcaee360eba588a80e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1725,7 +1725,7 @@
       "klucz_zrodla": "357fd0c7f40e5858da",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1739,7 +1739,7 @@
       "klucz_zrodla": "cd2434c313e6c8bc89",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1753,7 +1753,7 @@
       "klucz_zrodla": "ebdf400c18aefd6b21",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1767,7 +1767,7 @@
       "klucz_zrodla": "12f519eb11387d3eab",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1781,7 +1781,7 @@
       "klucz_zrodla": "3aaba3bd67bd8931f8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1795,7 +1795,7 @@
       "klucz_zrodla": "d5624ca05dbd25c3fa",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1809,7 +1809,7 @@
       "klucz_zrodla": "ee087bd765a5985685",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1823,7 +1823,7 @@
       "klucz_zrodla": "5545c2a5fe22882b0a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1837,7 +1837,7 @@
       "klucz_zrodla": "b56938ff9d3828cbcf",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1851,7 +1851,7 @@
       "klucz_zrodla": "7d92a8b64337f3800c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1865,7 +1865,7 @@
       "klucz_zrodla": "c6163110381cfdf49f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1879,7 +1879,7 @@
       "klucz_zrodla": "202ff884a33bebb641",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1893,7 +1893,7 @@
       "klucz_zrodla": "bafbd0416593185265",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1907,7 +1907,7 @@
       "klucz_zrodla": "156b7aac2b6997f801",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1921,7 +1921,7 @@
       "klucz_zrodla": "c5195746e74eebe1d2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1935,7 +1935,7 @@
       "klucz_zrodla": "f476457d5e58f58a15",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1949,7 +1949,7 @@
       "klucz_zrodla": "ad5f3c793156f7a3e3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1963,7 +1963,7 @@
       "klucz_zrodla": "a542ab1ccfdbe7ee8f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1977,7 +1977,7 @@
       "klucz_zrodla": "3b7256c8a69a03fac1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -1991,7 +1991,7 @@
       "klucz_zrodla": "a2ee07843523b9e18c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2005,7 +2005,7 @@
       "klucz_zrodla": "c7f5d8f291ddf7fb72",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2019,7 +2019,7 @@
       "klucz_zrodla": "b6e79d95a676b0e3f0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2033,7 +2033,7 @@
       "klucz_zrodla": "e2025517471e386d3a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2047,7 +2047,7 @@
       "klucz_zrodla": "4dc5d38c371eec9f12",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2061,7 +2061,7 @@
       "klucz_zrodla": "77f3506e5984fe33e2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2075,7 +2075,7 @@
       "klucz_zrodla": "c7678ba3b1385a5ef3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2089,7 +2089,7 @@
       "klucz_zrodla": "159d8430362219c638",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2103,7 +2103,7 @@
       "klucz_zrodla": "f1e149d604b641bb30",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2117,7 +2117,7 @@
       "klucz_zrodla": "8d3ce5ee597b712900",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2131,7 +2131,7 @@
       "klucz_zrodla": "4e3d2de20275dee220",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2145,7 +2145,7 @@
       "klucz_zrodla": "c41e055d2823303837",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2159,7 +2159,7 @@
       "klucz_zrodla": "29f005f52a009c2105",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2173,7 +2173,7 @@
       "klucz_zrodla": "a84dc8235e36805f7b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2187,7 +2187,7 @@
       "klucz_zrodla": "323099f459babbe694",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2201,7 +2201,7 @@
       "klucz_zrodla": "c78b796f632f85cc84",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2215,7 +2215,7 @@
       "klucz_zrodla": "47740358408eeea9af",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2229,7 +2229,7 @@
       "klucz_zrodla": "967b33ff7223731e38",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2243,7 +2243,7 @@
       "klucz_zrodla": "25d9ac801749007dc4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2257,7 +2257,7 @@
       "klucz_zrodla": "9d9d158d9cbeb6b6c0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2271,7 +2271,7 @@
       "klucz_zrodla": "09b0f555f89ef91ca0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2285,7 +2285,7 @@
       "klucz_zrodla": "3bb8f81ba3196c9ea2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2299,7 +2299,7 @@
       "klucz_zrodla": "560d722fda4e84fcb3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2313,7 +2313,7 @@
       "klucz_zrodla": "fdda873ba0903c6162",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2327,7 +2327,7 @@
       "klucz_zrodla": "1a1d168089011d437c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2341,7 +2341,7 @@
       "klucz_zrodla": "8c3789866d6c5c0719",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2355,7 +2355,7 @@
       "klucz_zrodla": "91887ea94255549ed6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2369,7 +2369,7 @@
       "klucz_zrodla": "d67cef21bc99447212",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2383,7 +2383,7 @@
       "klucz_zrodla": "92d9b94a27e165e541",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2397,7 +2397,7 @@
       "klucz_zrodla": "90a2f8b0f1543d43e1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2411,7 +2411,7 @@
       "klucz_zrodla": "cd274c9494d31c4cca",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2425,7 +2425,7 @@
       "klucz_zrodla": "8859058478f38e8ba3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2439,7 +2439,7 @@
       "klucz_zrodla": "67e5cd16dee44ec5cb",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2453,7 +2453,7 @@
       "klucz_zrodla": "b3a2cfcd02ef512bff",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2467,7 +2467,7 @@
       "klucz_zrodla": "efde16fa278e567909",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2481,7 +2481,7 @@
       "klucz_zrodla": "f0d4b2d215d8212902",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2495,7 +2495,7 @@
       "klucz_zrodla": "3bb16ec5a0126a1495",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2509,7 +2509,7 @@
       "klucz_zrodla": "385b021fff855bcb2c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2523,7 +2523,7 @@
       "klucz_zrodla": "633765a319a3fbf57d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2537,7 +2537,7 @@
       "klucz_zrodla": "13481d8f785099fdb4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2551,7 +2551,7 @@
       "klucz_zrodla": "835f1ebfc40dedfd6a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2565,7 +2565,7 @@
       "klucz_zrodla": "262108671f329f7b3b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2579,7 +2579,7 @@
       "klucz_zrodla": "bc3f64b1d5b922162d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2593,7 +2593,7 @@
       "klucz_zrodla": "dff2b3dddb2b9c8f2b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2607,7 +2607,7 @@
       "klucz_zrodla": "351a200a899798e385",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2621,7 +2621,7 @@
       "klucz_zrodla": "d36463f0fe0eba95fa",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2635,7 +2635,7 @@
       "klucz_zrodla": "b5f2b897f9730d7b63",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2649,7 +2649,7 @@
       "klucz_zrodla": "dcaa18489c52eea08a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2663,7 +2663,7 @@
       "klucz_zrodla": "51c0c64267fccd37e9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2677,7 +2677,7 @@
       "klucz_zrodla": "a21a00da1c0d082db9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2691,7 +2691,7 @@
       "klucz_zrodla": "593a5857797ca4e347",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2705,7 +2705,7 @@
       "klucz_zrodla": "02ee6f1be9182f78c7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2719,7 +2719,7 @@
       "klucz_zrodla": "661c5cf265477a49bc",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2733,7 +2733,7 @@
       "klucz_zrodla": "0e9e64a791f8bcebd4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2747,7 +2747,7 @@
       "klucz_zrodla": "b3b0f51999c8bac7bf",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2761,7 +2761,7 @@
       "klucz_zrodla": "7e05b229e8af857e14",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2775,7 +2775,7 @@
       "klucz_zrodla": "b93ff3a499471eab89",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2789,7 +2789,7 @@
       "klucz_zrodla": "f67234716c887331a3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2803,7 +2803,7 @@
       "klucz_zrodla": "b0003dbc2d5a06d2e5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2817,7 +2817,7 @@
       "klucz_zrodla": "af604a39ddc35db017",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2831,7 +2831,7 @@
       "klucz_zrodla": "5fcb21d713705056a2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2845,7 +2845,7 @@
       "klucz_zrodla": "b89809fa628f2821d2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2859,7 +2859,7 @@
       "klucz_zrodla": "1a56d438cecf7d184d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2873,7 +2873,7 @@
       "klucz_zrodla": "c3f1eee49c6cbcecdd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2887,7 +2887,7 @@
       "klucz_zrodla": "5c974f92ab9651560c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2901,7 +2901,7 @@
       "klucz_zrodla": "2ed8fa181521b9db91",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2915,7 +2915,7 @@
       "klucz_zrodla": "d2eed6fa3f815011fb",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2929,7 +2929,7 @@
       "klucz_zrodla": "06d6a383976793fcd7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2943,7 +2943,7 @@
       "klucz_zrodla": "99c60da0e0acfc8b21",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2957,7 +2957,7 @@
       "klucz_zrodla": "f340e4886864f80d53",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2971,7 +2971,7 @@
       "klucz_zrodla": "6aa6f553ac0674581c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2985,7 +2985,7 @@
       "klucz_zrodla": "5849062e881b824f93",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -2999,7 +2999,7 @@
       "klucz_zrodla": "07ac24854e819d021f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3013,7 +3013,7 @@
       "klucz_zrodla": "420da154df95aed8e1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3027,7 +3027,7 @@
       "klucz_zrodla": "fe8b530482e60d49f0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3041,7 +3041,7 @@
       "klucz_zrodla": "5c8310a661578171b7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3055,7 +3055,7 @@
       "klucz_zrodla": "2a2341cd610fad3aac",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3069,7 +3069,7 @@
       "klucz_zrodla": "5e61c79921e2854d4f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3083,7 +3083,7 @@
       "klucz_zrodla": "995ec2b40f0e0f708e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3097,7 +3097,7 @@
       "klucz_zrodla": "059b3111c3894b34d6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3111,7 +3111,7 @@
       "klucz_zrodla": "4b0b6c41661d59eca4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3125,7 +3125,7 @@
       "klucz_zrodla": "67ed2fd48287b9270c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3139,7 +3139,7 @@
       "klucz_zrodla": "737a71aa5cdd0cfca7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3153,7 +3153,7 @@
       "klucz_zrodla": "8affe54a6fe0dfa4af",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3167,7 +3167,7 @@
       "klucz_zrodla": "227fd0f22004c23568",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3181,7 +3181,7 @@
       "klucz_zrodla": "5caf0811359dd7b88e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3195,7 +3195,7 @@
       "klucz_zrodla": "aadfb96655f0dfe95e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3209,7 +3209,7 @@
       "klucz_zrodla": "b731c70c9c13ba9e4a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3223,7 +3223,7 @@
       "klucz_zrodla": "143b53bcd10b081879",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3237,7 +3237,7 @@
       "klucz_zrodla": "56f377f0040f6c8a7f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3251,7 +3251,7 @@
       "klucz_zrodla": "dce5b7434354af8a47",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3265,7 +3265,7 @@
       "klucz_zrodla": "cc1948c0ff40789fd8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3279,7 +3279,7 @@
       "klucz_zrodla": "99c6e39ec32ebd079b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3293,7 +3293,7 @@
       "klucz_zrodla": "063babc1447a429352",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3307,7 +3307,7 @@
       "klucz_zrodla": "fb21edede63b708fb7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3321,7 +3321,7 @@
       "klucz_zrodla": "2e03b2690f02087c68",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3335,7 +3335,7 @@
       "klucz_zrodla": "11d681a9f44fe6c7d5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3349,7 +3349,7 @@
       "klucz_zrodla": "955f5b8829409c1122",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3363,7 +3363,7 @@
       "klucz_zrodla": "8ac8e6e3dd02f82d53",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3377,7 +3377,7 @@
       "klucz_zrodla": "da25cfad3745ef88e8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3391,7 +3391,7 @@
       "klucz_zrodla": "0efcc3d3f48f0502e4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3405,7 +3405,7 @@
       "klucz_zrodla": "75e73cee3ce77f6286",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3419,7 +3419,7 @@
       "klucz_zrodla": "f333244563c9118f2d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3433,7 +3433,7 @@
       "klucz_zrodla": "411464798160be1859",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3447,7 +3447,7 @@
       "klucz_zrodla": "103cf2bf583fc132fb",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3461,7 +3461,7 @@
       "klucz_zrodla": "687bf9f61da405653b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3475,7 +3475,7 @@
       "klucz_zrodla": "e1c682b8c308cf9535",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3489,7 +3489,7 @@
       "klucz_zrodla": "a9f17490666e7c3246",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3503,7 +3503,7 @@
       "klucz_zrodla": "e3873e78ba0f9e167e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3517,7 +3517,7 @@
       "klucz_zrodla": "e4f45d70b85c47ca82",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3531,7 +3531,7 @@
       "klucz_zrodla": "78a1f6fe1c3c5fa594",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3545,7 +3545,7 @@
       "klucz_zrodla": "72cd578e7c02ff8eb9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3559,7 +3559,7 @@
       "klucz_zrodla": "907f9c4d1c4ff27e9f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3573,7 +3573,7 @@
       "klucz_zrodla": "366d41d04edf95ca62",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3587,7 +3587,7 @@
       "klucz_zrodla": "91d9003ee9af740f80",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3601,7 +3601,7 @@
       "klucz_zrodla": "5bf4c0b2f113811040",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3615,7 +3615,7 @@
       "klucz_zrodla": "6c75863d6d29cef039",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3629,7 +3629,7 @@
       "klucz_zrodla": "e6be82a76b87367797",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3643,7 +3643,7 @@
       "klucz_zrodla": "43f159df4f0255f4a6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3657,7 +3657,7 @@
       "klucz_zrodla": "df81a0120fe2813ccc",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3671,7 +3671,7 @@
       "klucz_zrodla": "741b4f9e2b25185e0f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3685,7 +3685,7 @@
       "klucz_zrodla": "9ad4756cb1e5feebb7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3699,7 +3699,7 @@
       "klucz_zrodla": "6bfb31bee4908de115",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3713,7 +3713,7 @@
       "klucz_zrodla": "10c199e5f7a5560468",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3727,7 +3727,7 @@
       "klucz_zrodla": "425abab6b4e1e5ca38",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3741,7 +3741,7 @@
       "klucz_zrodla": "1d3eca4db7d6f2189b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3755,7 +3755,7 @@
       "klucz_zrodla": "176bbba05cd55ee561",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3769,7 +3769,7 @@
       "klucz_zrodla": "14ebb8033aab8dbe3f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3783,7 +3783,7 @@
       "klucz_zrodla": "5fb4f6015b6ab339d3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3797,7 +3797,7 @@
       "klucz_zrodla": "e27fcf27d7537616c9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3811,7 +3811,7 @@
       "klucz_zrodla": "9dd9b9b6b5a90ef4a8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3825,7 +3825,7 @@
       "klucz_zrodla": "bc4f15b9ee39be233c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3839,7 +3839,7 @@
       "klucz_zrodla": "a099759632c54da23f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3853,7 +3853,7 @@
       "klucz_zrodla": "8026ccc22668b0b17b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3867,7 +3867,7 @@
       "klucz_zrodla": "c1dd53a99f9fe8e5b8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3881,7 +3881,7 @@
       "klucz_zrodla": "57acaae1608c373865",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3895,7 +3895,7 @@
       "klucz_zrodla": "2a695d76f028d056b6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3909,7 +3909,7 @@
       "klucz_zrodla": "68438c617aff17fa95",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3923,7 +3923,7 @@
       "klucz_zrodla": "1f62289c87a49733c3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3937,7 +3937,7 @@
       "klucz_zrodla": "b0cccd83fd286252bd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3951,7 +3951,7 @@
       "klucz_zrodla": "a86fc5ae016ed2c282",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3965,7 +3965,7 @@
       "klucz_zrodla": "1c2e00e14540741022",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3979,7 +3979,7 @@
       "klucz_zrodla": "db62369b1d0bc138a1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -3993,7 +3993,7 @@
       "klucz_zrodla": "4bdeed7a5d25f8146c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4007,7 +4007,7 @@
       "klucz_zrodla": "9823e0de365933d7ef",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4021,7 +4021,7 @@
       "klucz_zrodla": "751c0649544c4820df",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4035,7 +4035,7 @@
       "klucz_zrodla": "98f71770de47340638",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4049,7 +4049,7 @@
       "klucz_zrodla": "1e74e723f5b189f222",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4063,7 +4063,7 @@
       "klucz_zrodla": "fa95ccb0e77f133502",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4077,7 +4077,7 @@
       "klucz_zrodla": "dd31169e6bc67582ef",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4091,7 +4091,7 @@
       "klucz_zrodla": "afff987182d8e87c8c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4105,7 +4105,7 @@
       "klucz_zrodla": "98729d9a6298166a91",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4119,7 +4119,7 @@
       "klucz_zrodla": "207cd1a06c8ae5709a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4133,7 +4133,7 @@
       "klucz_zrodla": "035ade0478173ac1a0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4147,7 +4147,7 @@
       "klucz_zrodla": "4deb4bf6db7fa3b37f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4161,7 +4161,7 @@
       "klucz_zrodla": "22b5753b371dd9238f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4175,7 +4175,7 @@
       "klucz_zrodla": "6fd0ab78a14b043cb1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4189,7 +4189,7 @@
       "klucz_zrodla": "1e91cf40160be30143",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4203,7 +4203,7 @@
       "klucz_zrodla": "05dbea58ac7b1dddfd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4217,7 +4217,7 @@
       "klucz_zrodla": "939784ad467fc97c96",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4231,7 +4231,7 @@
       "klucz_zrodla": "56a2ef4efc42c474a0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4245,7 +4245,7 @@
       "klucz_zrodla": "85b47441dc71814abc",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4259,7 +4259,7 @@
       "klucz_zrodla": "7d4d3b543180fed993",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4273,7 +4273,7 @@
       "klucz_zrodla": "88d86dd1ef658eba84",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4287,7 +4287,7 @@
       "klucz_zrodla": "2f8e5c3ecbeb5fdc03",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4301,7 +4301,7 @@
       "klucz_zrodla": "353730763a3bd1138e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4315,7 +4315,7 @@
       "klucz_zrodla": "c809e2f84b9abf04a3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4329,7 +4329,7 @@
       "klucz_zrodla": "c1c7a570d5e022ca81",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4343,7 +4343,7 @@
       "klucz_zrodla": "8e9fd27fe25a30d541",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4357,7 +4357,7 @@
       "klucz_zrodla": "48a776370e0a269fd4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4371,7 +4371,7 @@
       "klucz_zrodla": "274a2154141f93b957",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4385,7 +4385,7 @@
       "klucz_zrodla": "16581c01929a31cf59",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4399,7 +4399,7 @@
       "klucz_zrodla": "2a135422f9b87940e7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4413,7 +4413,7 @@
       "klucz_zrodla": "10905895dd680109e3",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4427,7 +4427,7 @@
       "klucz_zrodla": "a51a0a43662e7d508e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4441,7 +4441,7 @@
       "klucz_zrodla": "c367eb901e47538aed",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4455,7 +4455,7 @@
       "klucz_zrodla": "27a942ecc15dd2e0e0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4469,7 +4469,7 @@
       "klucz_zrodla": "38c802e0060a9feff7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4483,7 +4483,7 @@
       "klucz_zrodla": "64cbfa17cdf12fcb6b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4497,7 +4497,7 @@
       "klucz_zrodla": "0caae0912c803ed7cc",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4511,7 +4511,7 @@
       "klucz_zrodla": "81481789c32783727d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4525,7 +4525,7 @@
       "klucz_zrodla": "71e91d943e5db61f5c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4539,7 +4539,7 @@
       "klucz_zrodla": "f10ebe645203f479dd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4553,7 +4553,7 @@
       "klucz_zrodla": "9c5fb6e44c5e72e30a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4567,7 +4567,7 @@
       "klucz_zrodla": "7360722f2904143f42",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4581,7 +4581,7 @@
       "klucz_zrodla": "3a57ae0fa67607f6e5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4595,7 +4595,7 @@
       "klucz_zrodla": "29717b7ab4c87c872a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4609,7 +4609,7 @@
       "klucz_zrodla": "86f69dd6264d5502e6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4623,7 +4623,7 @@
       "klucz_zrodla": "d8ded86c60159ae936",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4637,7 +4637,7 @@
       "klucz_zrodla": "34eb6b4dafc62ac8f0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4651,7 +4651,7 @@
       "klucz_zrodla": "d922963328d91230ff",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4665,7 +4665,7 @@
       "klucz_zrodla": "5927267da124317eda",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4679,7 +4679,7 @@
       "klucz_zrodla": "70e90529b6b47e25fa",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4693,7 +4693,7 @@
       "klucz_zrodla": "f246f4413eba636107",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4707,7 +4707,7 @@
       "klucz_zrodla": "7a7008ae2fc32dd338",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4721,7 +4721,7 @@
       "klucz_zrodla": "2289d5ac7e3b55602e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4735,7 +4735,7 @@
       "klucz_zrodla": "f64d866d474554df1e",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4749,7 +4749,7 @@
       "klucz_zrodla": "aae3d7fdcf7f609a7c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4763,7 +4763,7 @@
       "klucz_zrodla": "d64231ce5b38b94e98",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4777,7 +4777,7 @@
       "klucz_zrodla": "bbf9193e9cba899234",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4791,7 +4791,7 @@
       "klucz_zrodla": "641be4374c63feacc7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4805,7 +4805,7 @@
       "klucz_zrodla": "48c16beaacee69826f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4819,7 +4819,7 @@
       "klucz_zrodla": "2ddaa5c87ce8818858",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4833,7 +4833,7 @@
       "klucz_zrodla": "fa7e05fc730357a986",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4847,7 +4847,7 @@
       "klucz_zrodla": "cd15835cbba1a357ff",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4861,7 +4861,7 @@
       "klucz_zrodla": "f54406ab78429aa8e1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4875,7 +4875,7 @@
       "klucz_zrodla": "4aea892b37931d7395",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4889,7 +4889,7 @@
       "klucz_zrodla": "6eb030f02d975ea9d7",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4903,7 +4903,7 @@
       "klucz_zrodla": "307272ffef678d2c3f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4917,7 +4917,7 @@
       "klucz_zrodla": "bd38938958c2a21684",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4931,7 +4931,7 @@
       "klucz_zrodla": "5e9ce59f6220b4fcd6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4945,7 +4945,7 @@
       "klucz_zrodla": "6f35b9ab48d90cc43d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4959,7 +4959,7 @@
       "klucz_zrodla": "c93c69e56830ea485b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4973,7 +4973,7 @@
       "klucz_zrodla": "fd5850861f1660870a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -4987,7 +4987,7 @@
       "klucz_zrodla": "1f1899b1081ed82742",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5001,7 +5001,7 @@
       "klucz_zrodla": "ff7ad3775deff969be",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5015,7 +5015,7 @@
       "klucz_zrodla": "9b5847d31baf2b93ff",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5029,7 +5029,7 @@
       "klucz_zrodla": "207d5f91c8018775f0",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5043,7 +5043,7 @@
       "klucz_zrodla": "e53a5af531d37f77b2",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5057,7 +5057,7 @@
       "klucz_zrodla": "8328cc34bf6735aba8",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5071,7 +5071,7 @@
       "klucz_zrodla": "3acc6c0ebfc500fa53",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5085,7 +5085,7 @@
       "klucz_zrodla": "d45ed330a2dea1f179",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5099,7 +5099,7 @@
       "klucz_zrodla": "e05349d2c6e2bb07dc",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5113,7 +5113,7 @@
       "klucz_zrodla": "8ace4794be4bccd895",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5127,7 +5127,7 @@
       "klucz_zrodla": "20694b54740d75c4cd",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5141,7 +5141,7 @@
       "klucz_zrodla": "1fc8445f7c47a9cd3c",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5155,7 +5155,7 @@
       "klucz_zrodla": "1cab4334c92ad5241d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5169,7 +5169,7 @@
       "klucz_zrodla": "036c985428ab2a23fe",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5183,7 +5183,7 @@
       "klucz_zrodla": "b0f58c061232d609f9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5197,7 +5197,7 @@
       "klucz_zrodla": "9c14c85bec14b15ebe",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5211,7 +5211,7 @@
       "klucz_zrodla": "f7ec2920c7d859e568",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5225,7 +5225,7 @@
       "klucz_zrodla": "841ba991dd9f3ebae6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5239,7 +5239,7 @@
       "klucz_zrodla": "d221c7ee37524f35d5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5253,7 +5253,7 @@
       "klucz_zrodla": "59bf62a2c17666706f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5267,7 +5267,7 @@
       "klucz_zrodla": "c3c07caed05390868a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5281,7 +5281,7 @@
       "klucz_zrodla": "704a438197f4129ca9",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5295,7 +5295,7 @@
       "klucz_zrodla": "1c86d456c6afde8381",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5309,7 +5309,7 @@
       "klucz_zrodla": "4986f43e90c5ca63fa",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5323,7 +5323,7 @@
       "klucz_zrodla": "dd4e1775c922485009",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5337,7 +5337,7 @@
       "klucz_zrodla": "4569e98acdba1812f5",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5351,7 +5351,7 @@
       "klucz_zrodla": "4f1d68d13a34d9642b",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5365,7 +5365,7 @@
       "klucz_zrodla": "31ee483f6118bc2568",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5379,7 +5379,7 @@
       "klucz_zrodla": "4dad2891b8dd10d58d",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5393,7 +5393,7 @@
       "klucz_zrodla": "de88a252fda6beb859",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5407,7 +5407,7 @@
       "klucz_zrodla": "b83abea44feb423731",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5421,7 +5421,7 @@
       "klucz_zrodla": "4f5ba8d273709dce34",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5435,7 +5435,7 @@
       "klucz_zrodla": "7dd8b91f7cd61be8bf",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5449,7 +5449,7 @@
       "klucz_zrodla": "ddaeabd788fcd37ae1",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5463,7 +5463,7 @@
       "klucz_zrodla": "38cbfb1ac74893c406",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5477,7 +5477,7 @@
       "klucz_zrodla": "b3cbfce0a5de30c62f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5491,7 +5491,7 @@
       "klucz_zrodla": "4c8f14d8ca2135bb2f",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5505,7 +5505,7 @@
       "klucz_zrodla": "2846351d52423cd670",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5519,7 +5519,7 @@
       "klucz_zrodla": "b2b6a35b45784e3e21",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5533,7 +5533,7 @@
       "klucz_zrodla": "a59a6f8ab8752caacb",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5547,7 +5547,7 @@
       "klucz_zrodla": "5925a98107b5a12585",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5561,7 +5561,7 @@
       "klucz_zrodla": "ae79a43b0e8f17f2b6",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5575,7 +5575,7 @@
       "klucz_zrodla": "90d590401efe374a14",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5589,7 +5589,7 @@
       "klucz_zrodla": "07438f1ca69930a704",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5603,7 +5603,7 @@
       "klucz_zrodla": "f069d8f977914c20b4",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5617,7 +5617,7 @@
       "klucz_zrodla": "9bb79e850fec82802a",
       "pierwsze_wykrycie_utc": "2026-09-08T18:11:48+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5631,7 +5631,7 @@
       "klucz_zrodla": "33effaa7a8798c4c6e",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5645,7 +5645,7 @@
       "klucz_zrodla": "4d517310f2b9ec3d66",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5659,7 +5659,7 @@
       "klucz_zrodla": "39a9c390712d004a52",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5673,7 +5673,7 @@
       "klucz_zrodla": "72cc4beeb1d66da39c",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5687,7 +5687,7 @@
       "klucz_zrodla": "c329883cc91f0c9e51",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5701,7 +5701,7 @@
       "klucz_zrodla": "13dea13b08ecbd862d",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5715,7 +5715,7 @@
       "klucz_zrodla": "89c9f4e96477f0c134",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5729,7 +5729,7 @@
       "klucz_zrodla": "d6c1720c0b22872071",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5743,7 +5743,7 @@
       "klucz_zrodla": "4fe7f2e01a57d3330a",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5757,7 +5757,7 @@
       "klucz_zrodla": "26987ed023b0b9c7e2",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5771,7 +5771,7 @@
       "klucz_zrodla": "4110ec8739ff836cd5",
       "pierwsze_wykrycie_utc": "2026-09-14T11:01:16+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5785,7 +5785,7 @@
       "klucz_zrodla": "a21cedc5e33bee2e12",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5799,7 +5799,7 @@
       "klucz_zrodla": "03fde9b1a244cd78bd",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5813,7 +5813,7 @@
       "klucz_zrodla": "1cf4b764c112b40b4e",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5827,7 +5827,7 @@
       "klucz_zrodla": "e7346cfe2369665f9a",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5841,7 +5841,7 @@
       "klucz_zrodla": "53cd16f61901417abc",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5855,7 +5855,7 @@
       "klucz_zrodla": "e646e3b71c89260d2c",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5869,7 +5869,7 @@
       "klucz_zrodla": "75dac2a343b262cac8",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5883,7 +5883,7 @@
       "klucz_zrodla": "69a2fa1119bc5e5eac",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5897,7 +5897,7 @@
       "klucz_zrodla": "a6841503554036c158",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5911,7 +5911,7 @@
       "klucz_zrodla": "138397890a6aa962ac",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5925,7 +5925,7 @@
       "klucz_zrodla": "64fe0c33381f00b2fc",
       "pierwsze_wykrycie_utc": "2026-09-21T11:09:54+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5939,7 +5939,7 @@
       "klucz_zrodla": "cfd2b8e4535d59b2cf",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5953,7 +5953,7 @@
       "klucz_zrodla": "536ac7982f34c12d5a",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5967,7 +5967,7 @@
       "klucz_zrodla": "d0147357fcee6b6a13",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5981,7 +5981,7 @@
       "klucz_zrodla": "fe7a4b89ea355c0e54",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -5995,7 +5995,7 @@
       "klucz_zrodla": "af53ccd19857c0a01f",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6009,7 +6009,7 @@
       "klucz_zrodla": "224aaa5e4d79f16ef0",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6023,7 +6023,7 @@
       "klucz_zrodla": "a70485dfcde92c0fdf",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6037,7 +6037,7 @@
       "klucz_zrodla": "26aed39324b0dead9c",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6051,7 +6051,7 @@
       "klucz_zrodla": "67c58909814d41b70a",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6065,7 +6065,7 @@
       "klucz_zrodla": "e8e99b1a938c110bbd",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6079,7 +6079,7 @@
       "klucz_zrodla": "8429a14502a52aee35",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6093,7 +6093,7 @@
       "klucz_zrodla": "1d47af4d9b90ff6b2f",
       "pierwsze_wykrycie_utc": "2026-09-28T12:03:18+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6107,7 +6107,7 @@
       "klucz_zrodla": "71014ed6c25f662bd1",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6121,7 +6121,7 @@
       "klucz_zrodla": "ab9d90bfc00835a1c7",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6149,7 +6149,7 @@
       "klucz_zrodla": "b9d942c011c221e8ea",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6163,7 +6163,7 @@
       "klucz_zrodla": "7fdd906890d4228dac",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6177,7 +6177,7 @@
       "klucz_zrodla": "01c9167de97d8300fd",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6191,7 +6191,7 @@
       "klucz_zrodla": "e377f28b6b58689ff1",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6205,7 +6205,7 @@
       "klucz_zrodla": "7c49455388d6b6e7db",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6219,7 +6219,7 @@
       "klucz_zrodla": "e50c8c70b58f14e12b",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6233,7 +6233,7 @@
       "klucz_zrodla": "da1eae15afd34429cf",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6247,7 +6247,7 @@
       "klucz_zrodla": "df774842948c5662dd",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6261,7 +6261,7 @@
       "klucz_zrodla": "fc458e55c0079834e4",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6275,7 +6275,7 @@
       "klucz_zrodla": "c31b54feef9c5cd46b",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6289,7 +6289,7 @@
       "klucz_zrodla": "3cfae707af87757680",
       "pierwsze_wykrycie_utc": "2026-10-05T12:43:15+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6303,7 +6303,7 @@
       "klucz_zrodla": "d7b3a49ccdbdd84de9",
       "pierwsze_wykrycie_utc": "2026-10-12T13:35:33+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6317,7 +6317,7 @@
       "klucz_zrodla": "0dc47a27b1c0099c8f",
       "pierwsze_wykrycie_utc": "2026-10-12T13:35:33+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6331,7 +6331,7 @@
       "klucz_zrodla": "8b63ead799044a3380",
       "pierwsze_wykrycie_utc": "2026-10-12T13:35:33+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6345,7 +6345,7 @@
       "klucz_zrodla": "e586002263c0663eb9",
       "pierwsze_wykrycie_utc": "2026-10-12T13:35:33+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6359,7 +6359,7 @@
       "klucz_zrodla": "2c97aa1c5080a5e5b8",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6373,7 +6373,7 @@
       "klucz_zrodla": "db2635931d561430b3",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6387,7 +6387,7 @@
       "klucz_zrodla": "6fba92ec249358cc25",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6401,7 +6401,7 @@
       "klucz_zrodla": "dc1512f141640e413e",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6415,7 +6415,7 @@
       "klucz_zrodla": "e666fc08eb814a81ab",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6429,7 +6429,7 @@
       "klucz_zrodla": "add679663f7acacfbd",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6443,7 +6443,7 @@
       "klucz_zrodla": "518cc0793b51d49e0f",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6457,7 +6457,7 @@
       "klucz_zrodla": "e36da61d6c3b585c20",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6471,7 +6471,7 @@
       "klucz_zrodla": "933d7272810a31fe7b",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6485,7 +6485,7 @@
       "klucz_zrodla": "4e89d831a8bbb3bf3a",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6499,7 +6499,7 @@
       "klucz_zrodla": "3932abd297cf8cd56f",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6513,7 +6513,7 @@
       "klucz_zrodla": "4d4bbdc0afe9151b3f",
       "pierwsze_wykrycie_utc": "2026-10-19T11:19:56+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6527,7 +6527,7 @@
       "klucz_zrodla": "f59971aac8bc280223",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6541,7 +6541,7 @@
       "klucz_zrodla": "faabb0046a1b1033f7",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6555,7 +6555,7 @@
       "klucz_zrodla": "a3137fbfaa22ba9fed",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6569,7 +6569,7 @@
       "klucz_zrodla": "1f2644a8fae350835a",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6583,7 +6583,7 @@
       "klucz_zrodla": "b65715efa2577e36a9",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6597,7 +6597,7 @@
       "klucz_zrodla": "35ca11768dcbc1867b",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6611,7 +6611,7 @@
       "klucz_zrodla": "c6a15bc28479075dda",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6625,7 +6625,7 @@
       "klucz_zrodla": "d7dbc1ea897787e6ae",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6639,7 +6639,7 @@
       "klucz_zrodla": "33b5113d6812197a62",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6653,7 +6653,7 @@
       "klucz_zrodla": "533ed19255fcad7973",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6667,7 +6667,7 @@
       "klucz_zrodla": "736c6952cec3195050",
       "pierwsze_wykrycie_utc": "2026-10-26T11:35:42+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6681,7 +6681,7 @@
       "klucz_zrodla": "fcbada9532d6692b06",
       "pierwsze_wykrycie_utc": "2026-11-02T13:53:24+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6695,7 +6695,7 @@
       "klucz_zrodla": "5ff15f2d61caf12e47",
       "pierwsze_wykrycie_utc": "2026-11-02T13:53:24+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6709,7 +6709,7 @@
       "klucz_zrodla": "d96dd49d3d26a60005",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6723,7 +6723,7 @@
       "klucz_zrodla": "b01f652d5f97df4598",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6737,7 +6737,7 @@
       "klucz_zrodla": "f28f19c8780e11b161",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6751,7 +6751,7 @@
       "klucz_zrodla": "e23de67c5858841a20",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6765,7 +6765,7 @@
       "klucz_zrodla": "e2cd01b56769374e15",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6779,7 +6779,7 @@
       "klucz_zrodla": "410d1260689c760a98",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6793,7 +6793,7 @@
       "klucz_zrodla": "a24bf576f4a23cd22d",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6807,7 +6807,7 @@
       "klucz_zrodla": "bee0007c564440606d",
       "pierwsze_wykrycie_utc": "2026-11-09T14:25:10+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6821,7 +6821,7 @@
       "klucz_zrodla": "e24f302871b479f37a",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6835,7 +6835,7 @@
       "klucz_zrodla": "342db789c2c042ebfd",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6849,7 +6849,7 @@
       "klucz_zrodla": "f2e0b6009e0c5f7343",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6863,7 +6863,7 @@
       "klucz_zrodla": "6bd65956af06f0e619",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6877,7 +6877,7 @@
       "klucz_zrodla": "9e4a88e545701274de",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6891,7 +6891,7 @@
       "klucz_zrodla": "0c0154c9ba5e9ed62d",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6905,7 +6905,7 @@
       "klucz_zrodla": "a5f70b544a3f42d2d9",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6919,7 +6919,7 @@
       "klucz_zrodla": "9580d9517b8f7f6289",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6933,7 +6933,7 @@
       "klucz_zrodla": "09c788c8435bfc4136",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6947,7 +6947,7 @@
       "klucz_zrodla": "06631ade9dc703ec9f",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6961,7 +6961,7 @@
       "klucz_zrodla": "d9eeb3ca10163aebb0",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6975,7 +6975,7 @@
       "klucz_zrodla": "04bf59c8be94962ec3",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -6989,7 +6989,7 @@
       "klucz_zrodla": "3f2d0f1575648bd6ea",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7003,7 +7003,7 @@
       "klucz_zrodla": "a5ba4c4995a053eff7",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7017,7 +7017,7 @@
       "klucz_zrodla": "93ef06a2b8b6174927",
       "pierwsze_wykrycie_utc": "2026-11-16T14:03:11+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7031,7 +7031,7 @@
       "klucz_zrodla": "fbf91429dd1850f3b7",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7045,7 +7045,7 @@
       "klucz_zrodla": "e85cc9e777b01ca581",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7059,7 +7059,7 @@
       "klucz_zrodla": "27a6eff4267e18bacc",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7073,7 +7073,7 @@
       "klucz_zrodla": "3fd6e218cd02e52960",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7087,7 +7087,7 @@
       "klucz_zrodla": "f4e4486e078b4e91fa",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7101,7 +7101,7 @@
       "klucz_zrodla": "4c66214714f0bbbf18",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7115,7 +7115,7 @@
       "klucz_zrodla": "c9e27e4fa4caf2c58b",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7129,7 +7129,7 @@
       "klucz_zrodla": "bb8a6b6f25ecfa8cbc",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7143,7 +7143,7 @@
       "klucz_zrodla": "8069259597bd26e75d",
       "pierwsze_wykrycie_utc": "2026-11-23T16:32:23+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7157,7 +7157,7 @@
       "klucz_zrodla": "acd0bf0b84b66dadca",
       "pierwsze_wykrycie_utc": "2026-11-30T17:30:01+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7171,7 +7171,7 @@
       "klucz_zrodla": "69e350e661820babd6",
       "pierwsze_wykrycie_utc": "2026-11-30T17:30:01+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7185,7 +7185,7 @@
       "klucz_zrodla": "ff16e1476fc1e9f1b3",
       "pierwsze_wykrycie_utc": "2026-11-30T17:30:01+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7199,7 +7199,7 @@
       "klucz_zrodla": "e63973c4ad13a5251e",
       "pierwsze_wykrycie_utc": "2026-11-30T17:30:01+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7213,7 +7213,7 @@
       "klucz_zrodla": "7f6eea8e48e4c848c8",
       "pierwsze_wykrycie_utc": "2026-11-30T17:30:01+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7227,7 +7227,7 @@
       "klucz_zrodla": "90f1f59aa20e11e625",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7241,7 +7241,7 @@
       "klucz_zrodla": "8ae051a8e437c07398",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7255,7 +7255,7 @@
       "klucz_zrodla": "89537ff2f93d3aac38",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7269,7 +7269,7 @@
       "klucz_zrodla": "9f0bab4bf38ed7d629",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7283,7 +7283,7 @@
       "klucz_zrodla": "f78a6360852c979260",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7297,7 +7297,7 @@
       "klucz_zrodla": "5b99b7748fc0cbbbe9",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7311,7 +7311,7 @@
       "klucz_zrodla": "76b0edaa0f5977f06a",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7325,7 +7325,7 @@
       "klucz_zrodla": "ff0c13447f7eed6675",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7339,7 +7339,7 @@
       "klucz_zrodla": "07da182b2f7842acce",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7353,7 +7353,7 @@
       "klucz_zrodla": "4dafd3ec25c950e53e",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     },
     {
       "zrodlo": "PLT",
@@ -7367,44 +7367,44 @@
       "klucz_zrodla": "5f131d79e15b1f8289",
       "pierwsze_wykrycie_utc": "2026-12-07T17:37:22+00:00",
       "ostatnio_widziany_utc": "2026-12-07T17:37:22+00:00",
-      "aktywny_w_zrodle_przy_ostatnim_odczycie": true
+      "aktywny_w_zrodle_przy_ostatnim_odczycie": false
     }
   ],
   "kategorie_sprawdzone": [
     {
       "kategoria": "Puchar PLT",
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund?finished=true",
-      "liczba": 28,
+      "liczba": 0,
       "strony": 2
     },
     {
       "kategoria": "1. Liga",
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/lista-rund?finished=true",
-      "liczba": 246,
-      "strony": 13
+      "liczba": 0,
+      "strony": 2
     },
     {
       "kategoria": "2. Liga",
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/lista-rund?finished=true",
-      "liczba": 188,
-      "strony": 10
+      "liczba": 0,
+      "strony": 2
     },
     {
       "kategoria": "PLT Kobiet",
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/lista-rund?finished=true",
-      "liczba": 23,
+      "liczba": 0,
       "strony": 2
     },
     {
       "kategoria": "Deble i Miksty",
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/lista-rund?finished=true",
-      "liczba": 39,
+      "liczba": 0,
       "strony": 2
     },
     {
       "kategoria": "Kategorie wiekowe",
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/lista-rund?finished=true",
-      "liczba": 1,
+      "liczba": 0,
       "strony": 1
     }
   ]
