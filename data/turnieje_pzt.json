@@ -1,29 +1,9 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-13T19:08:05+00:00",
+  "pobrano_utc": "2026-12-14T20:56:40+00:00",
   "liczba_turniejow": 15,
   "turnieje": [
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
-      "data_od": "2026-12-12",
-      "data_do": "2026-12-13",
-      "miasto": "KEDZIERZYN-KOZLE",
-      "ranga": "3",
-      "kategorie": "50+, 60+",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED"
-    },
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "SMECZ PIASECZNO",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "PIASECZNO",
-      "ranga": "3",
-      "kategorie": "60+, 70+, 80+",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB"
-    },
     {
       "zrodlo": "PZT TOP",
       "nazwa": "SMESCZ PIASECZNO",
@@ -146,6 +126,16 @@
     },
     {
       "zrodlo": "PZT TOP",
+      "nazwa": "VII Halowe Mistrzostwa Podkarpacia Amatorów 2027",
+      "data_od": "2027-02-27",
+      "data_do": "2027-02-28",
+      "miasto": "Stalowa Wola",
+      "ranga": "2",
+      "kategorie": "45+, 60+, Open Amator, Open",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=BE74FA22-14D4-4A00-990B-BAD6098EBDA0"
+    },
+    {
+      "zrodlo": "PZT TOP",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-03-06",
       "data_do": "2027-03-07",
@@ -153,6 +143,16 @@
       "ranga": "3",
       "kategorie": "Open",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=33397E2F-5A17-48A7-AF46-6788181B369C"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
+      "data_od": "2027-03-13",
+      "data_do": "2027-03-14",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "ranga": "3",
+      "kategorie": "50+, 60+",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=BD6F999F-32E8-4933-917E-22417F3609BD"
     }
   ]
 }

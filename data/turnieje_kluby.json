@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-13T19:08:59+00:00",
-  "liczba_turniejow": 46,
+  "pobrano_utc": "2026-12-14T20:57:36+00:00",
+  "liczba_turniejow": 42,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -33,46 +33,6 @@
     }
   ],
   "turnieje": [
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Turniej Świąteczny",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Kielce",
-      "miejsce": "KT Wschodnia Kielce, Kielce",
-      "kategorie": "OPEN KOBIETY OPEN",
-      "url": "https://kluby.org/turnieje/12604"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Mińsk Mazowiecki",
-      "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12548"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Debel Kobiet 35+ Zima z WARS-em 2026/27",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Warszawa",
-      "miejsce": "TKKF Wars, Warszawa",
-      "kategorie": "DEBEL KOBIETY",
-      "url": "https://kluby.org/turnieje/12095"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "MIKOŁAJKI WWTC",
-      "data_od": "2026-12-13",
-      "data_do": "2026-12-13",
-      "miasto": "Warszawa",
-      "miejsce": "Warsaw West Tennis Club, Warszawa",
-      "kategorie": "JUNIORZY U12 JUNIORZY U14 JUNIORZY U18 JUNIORKI U12 JUNIORKI U14 JUNIORKI U18",
-      "url": "https://kluby.org/turnieje/12444"
-    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "Świąteczny Turniej Mikstowy Ino-Cup 2026",
@@ -200,7 +160,7 @@
       "data_do": "2027-01-02",
       "miasto": "Białystok",
       "miejsce": "Centrum Tenisowe Zwierzyniec, Białystok",
-      "kategorie": "KOBIETY OPEN",
+      "kategorie": "DEBEL KOBIETY",
       "url": "https://kluby.org/turnieje/12605"
     },
     {
