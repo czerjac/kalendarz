@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T20:34:03.490906+00:00",
-  "run_date": "2026-12-07",
+  "generated_at": "2026-12-14T21:02:30.249097+00:00",
+  "run_date": "2026-12-14",
   "cutoff_exclusive": "2026-07-01",
-  "weekend_start": "2026-12-04",
-  "weekend_end": "2026-12-07",
+  "weekend_start": "2026-12-11",
+  "weekend_end": "2026-12-14",
   "supported_sources": [
     "PLT",
     "Cuply",
@@ -9439,9 +9439,9 @@
     },
     {
       "id": "pzt:332F445A-6CD5-4D60-A429-0D9F56986E4E",
-      "title": "SMESCZ PIASECZNO — wyniki (2026-12-04)",
-      "content": "<p>W dniu 4 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMESCZ PIASECZNO”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>70+. Gra podwójna. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Szczepkowski Tadeusz, Wetesko Andrzej</strong> – Urbankowski Jerzy, Kopczyński Andrzej 6:1<br>\n<strong>Szczepkowski Tadeusz, Wetesko Andrzej</strong> – Przywara Zbigniew, Han Tadeusz 6:0<br>\n<strong>Przywara Zbigniew, Han Tadeusz</strong> – Urbankowski Jerzy, Kopczyński Andrzej 6:0<br>\n<strong>Szczepkowski Tadeusz, Wetesko Andrzej</strong> – Mocoń Marian, Witkowski Waldemar 7:5<br>\n<strong>Urbankowski Jerzy, Kopczyński Andrzej</strong> – Mocoń Marian, Witkowski Waldemar 6:4<br>\n<strong>Przywara Zbigniew, Han Tadeusz</strong> – Mocoń Marian, Witkowski Waldemar 6:2<br>\n<strong>Zieliński Witold, Jesionek Henryk</strong> – Szczepkowski Tadeusz, Wetesko Andrzej 7:6<br>\n<strong>Urbankowski Jerzy, Kopczyński Andrzej</strong> – Zieliński Witold, Jesionek Henryk 6:2<br>\n<strong>Przywara Zbigniew, Han Tadeusz</strong> – Zieliński Witold, Jesionek Henryk 6:1<br>\n<strong>Mocoń Marian, Witkowski Waldemar</strong> – Zieliński Witold, Jesionek Henryk 6:3</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E",
+      "title": "SMESCZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-12-04)",
+      "content": "<p>W dniu 4 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMESCZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>70+. Gra podwójna. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Szczepkowski Tadeusz, Wetesko Andrzej</strong> – Urbankowski Jerzy, Kopczyński Andrzej 6:1<br>\n<strong>Szczepkowski Tadeusz, Wetesko Andrzej</strong> – Przywara Zbigniew, Han Tadeusz 6:0<br>\n<strong>Przywara Zbigniew, Han Tadeusz</strong> – Urbankowski Jerzy, Kopczyński Andrzej 6:0<br>\n<strong>Szczepkowski Tadeusz, Wetesko Andrzej</strong> – Mocoń Marian, Witkowski Waldemar 7:5<br>\n<strong>Urbankowski Jerzy, Kopczyński Andrzej</strong> – Mocoń Marian, Witkowski Waldemar 6:4<br>\n<strong>Przywara Zbigniew, Han Tadeusz</strong> – Mocoń Marian, Witkowski Waldemar 6:2<br>\n<strong>Zieliński Witold, Jesionek Henryk</strong> – Szczepkowski Tadeusz, Wetesko Andrzej 7:6<br>\n<strong>Urbankowski Jerzy, Kopczyński Andrzej</strong> – Zieliński Witold, Jesionek Henryk 6:2<br>\n<strong>Przywara Zbigniew, Han Tadeusz</strong> – Zieliński Witold, Jesionek Henryk 6:1<br>\n<strong>Mocoń Marian, Witkowski Waldemar</strong> – Zieliński Witold, Jesionek Henryk 6:3</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E",
       "source": "PZT TOP",
       "date_start": "2026-12-04",
       "date_end": "2026-12-04",
@@ -9449,12 +9449,12 @@
       "issues": [
         "Turniej grupowy bez pojedynczego finału — news wymaga kontroli redakcyjnej"
       ],
-      "voivodeship": "mazowieckie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "af3506983d7d9c26a0050d05c5dd07f546900fdccf60eb8d92dfeaccbd966f12"
+      "fingerprint": "b4df66d7de5042aeda46b09041e3f2698ae2613dd1e2c37bbf278c617d7ebe4a"
     },
     {
       "id": "cuply:113",
@@ -9845,29 +9845,28 @@
     },
     {
       "id": "pzt:7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
-      "title": "SMECZ PIASECZNO — wyniki (2026-12-06)",
-      "content": "<p>W dniu 6 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Dąbrowski Mirosław</strong> – Mocoń Marian 6:1<br>\n<strong>Mocoń Marian</strong> – Maranda Piotr 6:3<br>\n<strong>Maranda Piotr</strong> – Dąbrowski Mirosław 6:4<br>\n<strong>Mocoń Marian</strong> – Bąk Wiesław 7:5<br>\n<strong>Bąk Wiesław</strong> – Dąbrowski Mirosław 6:3<br>\n<strong>Maranda Piotr</strong> – Bąk Wiesław 7:6<br>\n<strong>Mocoń Marian</strong> – Witkowski Waldemar 6:2<br>\n<strong>Witkowski Waldemar</strong> – Dąbrowski Mirosław 7:5<br>\n<strong>Maranda Piotr</strong> – Witkowski Waldemar 6:2<br>\n<strong>Bąk Wiesław</strong> – Witkowski Waldemar 6:2</p>\n<h3>80+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Szafrański Zygmunt</strong> – Wróblewski Ksawery 6:2 6:1<br>\n<strong>Szafrański Zygmunt</strong> – Podobas Jan 6:0 6:1<br>\n<strong>Podobas Jan</strong> – Wróblewski Ksawery 6:2 6:3</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
+      "title": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-12-06)",
+      "content": "<p>W dniu 6 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>70+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Dąbrowski Mirosław</strong> – Mocoń Marian 6:1<br>\n<strong>Mocoń Marian</strong> – Maranda Piotr 6:3<br>\n<strong>Maranda Piotr</strong> – Dąbrowski Mirosław 6:4<br>\n<strong>Mocoń Marian</strong> – Bąk Wiesław 7:5<br>\n<strong>Bąk Wiesław</strong> – Dąbrowski Mirosław 6:3<br>\n<strong>Maranda Piotr</strong> – Bąk Wiesław 7:6<br>\n<strong>Mocoń Marian</strong> – Witkowski Waldemar 6:2<br>\n<strong>Witkowski Waldemar</strong> – Dąbrowski Mirosław 7:5<br>\n<strong>Maranda Piotr</strong> – Witkowski Waldemar 6:2<br>\n<strong>Bąk Wiesław</strong> – Witkowski Waldemar 6:2</p>\n<h3>80+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Szafrański Zygmunt</strong> – Wróblewski Ksawery 6:2 6:1<br>\n<strong>Szafrański Zygmunt</strong> – Podobas Jan 6:0 6:1<br>\n<strong>Podobas Jan</strong> – Wróblewski Ksawery 6:2 6:3</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
       "source": "PZT TOP",
       "date_start": "2026-12-06",
       "date_end": "2026-12-06",
       "ready": false,
       "issues": [
-        "1D112C29-4017-4CDF-8020-6AB7DEB4F3F0: Nie znaleziono tabeli meczów",
         "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ],
-      "voivodeship": "mazowieckie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "99023d1eeccdc069081d6cea2413e96201095b37ef5d3363e8933734fb422566"
+      "fingerprint": "d566d88939a14ea02c51463ccb41319f6cc094ffc8244f6481dfc82feb9992d1"
     },
     {
       "id": "pzt:966F0076-E046-4D35-83DC-86FAB7AD4C8B",
-      "title": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\" — wyniki (2026-12-05)",
-      "content": "<p>W dniach 5–6 grudnia 2026 w miejscowości KEDZIERZYN-KOZLE rozegrano turniej <em>„&quot;Quaglia Cup&quot; TENIS CLUB KK &quot;ZIMA 2026/27&quot;”</em> w kategorii Open. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>Open. Gra pojedyncza. Mężczyźni</h3>\n<h4>Runda: 1</h4>\n<p><strong>Bara Adam</strong> – Madej Marcin 7:6 6:4</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Zapotoczny Dawid</strong> – Wójcik Tomasz 6:2 6:2<br>\n<strong>Borys Jacek</strong> – Kucharski Grzegorz 6:2 6:4<br>\n<strong>Bara Adam</strong> – Rybiński Grzegorz 6:2 6:3<br>\n<strong>Antosiak Tomasz</strong> – Dyrbuś Zbigniew 6:3 3:6 10:3</p>\n<h4>Półfinał</h4>\n<p><strong>Zapotoczny Dawid</strong> – Borys Jacek 3:6 6:2 10:4<br>\n<strong>Bara Adam</strong> – Antosiak Tomasz 6:3 6:2</p>\n<h4>Finał</h4>\n<p><strong>Zapotoczny Dawid</strong> – Bara Adam 6:3 6:2</p>\n<h2>Turniej pocieszenia — wyniki dodatkowe</h2>\n<p>Mecze pocieszenia nie są zaliczane do punktacji GP Tour.</p>\n<h3>Open. Gra pojedyncza. Mężczyźni</h3>\n<h4>Ćwierćfinał</h4>\n<p><strong>Madej Marcin</strong> – Rybiński Grzegorz 6:4 6:4</p>\n<h4>Półfinał</h4>\n<p><strong>Kucharski Grzegorz</strong> – Wójcik Tomasz 7:6 6:4 10:1<br>\n<strong>Dyrbuś Zbigniew</strong> – Madej Marcin 6:2 6:3</p>\n<h4>Finał</h4>\n<p><strong>Dyrbuś Zbigniew</strong> – Kucharski Grzegorz 6:3 6:2</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B",
+      "title": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\", Kędzierzyński Klub Tenisowy — wyniki (2026-12-05)",
+      "content": "<p>W dniach 5–6 grudnia 2026 w miejscowości KEDZIERZYN-KOZLE rozegrano turniej <em>„&quot;Quaglia Cup&quot; TENIS CLUB KK &quot;ZIMA 2026/27&quot;, Kędzierzyński Klub Tenisowy”</em> w kategorii Open. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>Open. Gra pojedyncza. Mężczyźni</h3>\n<h4>Runda: 1</h4>\n<p><strong>Bara Adam</strong> – Madej Marcin 7:6 6:4</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Zapotoczny Dawid</strong> – Wójcik Tomasz 6:2 6:2<br>\n<strong>Borys Jacek</strong> – Kucharski Grzegorz 6:2 6:4<br>\n<strong>Bara Adam</strong> – Rybiński Grzegorz 6:2 6:3<br>\n<strong>Antosiak Tomasz</strong> – Dyrbuś Zbigniew 6:3 3:6 10:3</p>\n<h4>Półfinał</h4>\n<p><strong>Zapotoczny Dawid</strong> – Borys Jacek 3:6 6:2 10:4<br>\n<strong>Bara Adam</strong> – Antosiak Tomasz 6:3 6:2</p>\n<h4>Finał</h4>\n<p><strong>Zapotoczny Dawid</strong> – Bara Adam 6:3 6:2</p>\n<h2>Turniej pocieszenia — wyniki dodatkowe</h2>\n<p>Mecze pocieszenia nie są zaliczane do punktacji GP Tour.</p>\n<h3>Open. Gra pojedyncza. Mężczyźni</h3>\n<h4>Ćwierćfinał</h4>\n<p><strong>Madej Marcin</strong> – Rybiński Grzegorz 6:4 6:4</p>\n<h4>Półfinał</h4>\n<p><strong>Kucharski Grzegorz</strong> – Wójcik Tomasz 7:6 6:4 10:1<br>\n<strong>Dyrbuś Zbigniew</strong> – Madej Marcin 6:2 6:3</p>\n<h4>Finał</h4>\n<p><strong>Dyrbuś Zbigniew</strong> – Kucharski Grzegorz 6:3 6:2</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B",
       "source": "PZT TOP",
       "date_start": "2026-12-05",
       "date_end": "2026-12-06",
@@ -9876,12 +9875,259 @@
         "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
         "Brak potwierdzonego pojedynczego finału"
       ],
+      "voivodeship": "",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "b35e48ac53cf6b83d142ecae367554f33975b60e09e6bbe681eca27703d0d294"
+    },
+    {
+      "id": "cuply:118",
+      "title": "Gryfino: Jakub Krakiewicz triumfuje w turnieju Challenger Gryfino dla średniozaawansowanych do 4.0 NTRP",
+      "content": "<p>W dniu 12 grudnia 2026 na obiekcie Korty tenisowe naprzeciwko Laguny, Gryfino (Gryfino) rozegrano turniej <em>„Challenger Gryfino dla średniozaawansowanych do 4.0 NTRP”</em> w kategorii Singiel; Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP). Zawody były częścią cyklu Cuply. W turnieju triumfuje <strong>Jakub Krakiewicz</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Jakub Krakiewicz</strong> – Bartosz Piotrowski 4:2, 4:1<br>\n<strong>Jarek Wisniewski</strong> – Edgar Koniecki 4:3, 4:1<br>\n<strong>Jarek Wisniewski</strong> – Bartosz Piotrowski 1:4, 4:3, 10:6<br>\n<strong>Jakub Krakiewicz</strong> – Edgar Koniecki 4:2, 4:3<br>\nJarek Wisniewski – <strong>Jakub Krakiewicz</strong> 2:4, 3:4<br>\n<strong>Bartosz Piotrowski</strong> – Edgar Koniecki 3:4, 4:2, 10:6</p>\n<h2>Grupa B</h2>\n<p>Krzysztof Koczan – <strong>Michał Dobrowolski</strong> 3:4, 1:4<br>\n<strong>Damian Retzlaf</strong> – Roman Raczyński 4:3, 4:1<br>\n<strong>Damian Retzlaf</strong> – Michał Dobrowolski 1:4, 4:3, 10:2<br>\n<strong>Roman Raczyński</strong> – Krzysztof Koczan 4:3, 4:3<br>\n<strong>Damian Retzlaf</strong> – Krzysztof Koczan 4:1, 4:0<br>\nRoman Raczyński – <strong>Michał Dobrowolski</strong> 3:4, 3:4</p>\n<h2>Grupa C</h2>\n<p><strong>Wojciech Duda</strong> – Arkadiusz Margula 4:1, 4:1<br>\nDominik Mikołajko – <strong>Damian Hyży</strong> 2:4, 2:4<br>\n<strong>Wojciech Duda</strong> – Damian Hyży 3:4, 4:0, 10:4<br>\n<strong>Dominik Mikołajko</strong> – Arkadiusz Margula 4:2, 4:3<br>\nWojciech Duda – <strong>Dominik Mikołajko</strong> 4:3, 0:4, 9:11<br>\n<strong>Damian Hyży</strong> – Arkadiusz Margula 4:2, 4:3</p>\n<h2>Półfinały</h2>\n<p><strong>Jakub Krakiewicz</strong> – Michał Dobrowolski 4:2, 4:2<br>\n<strong>Damian Retzlaf</strong> – Damian Hyży 4:3, 4:1</p>\n<h2>Finał</h2>\n<p><strong>Jakub Krakiewicz</strong> – Damian Retzlaf 2:4, 4:2, 10:4</p>\n<p>Źródło: <a href=\"https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp\">Cuply — wyniki turnieju</a>.</p>",
+      "source_url": "https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp",
+      "source": "Cuply",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "zachodniopomorskie",
+      "cycle": "Cuply",
+      "tags": [
+        "Cuply"
+      ],
+      "fingerprint": "334b2e7a4221be05ea341dcb60f1ace0134a145f3b1153f2ee803a7e63e08d01"
+    },
+    {
+      "id": "kluby:12371",
+      "title": "Warszawa: Janiak Łukasz, Boguszewicz Monika triumfują w turnieju TENES GPM Mikst Cup",
+      "content": "<p>W dniu 12 grudnia 2026 na obiekcie TENES KLUB SPORTOWY (Warszawa) rozegrano turniej <em>„TENES GPM Mikst Cup”</em> w kategorii DEBEL MIKST. Zawody były częścią cyklu Grand Prix Mazowsza. W turnieju triumfuje para <strong>Janiak Łukasz, Boguszewicz Monika</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Janiak Łukasz, Boguszewicz Monika</strong> – Bytniewska Beata, Bytniewski Kacper 6/1<br>\nBrzukowski Norbert, Matysiak Agnieszka – <strong>Bytniewska Beata, Bytniewski Kacper</strong> 2/6<br>\n<strong>Janiak Łukasz, Boguszewicz Monika</strong> – Brzukowski Norbert, Matysiak Agnieszka 6/1</p>\n<h2>Grupa B</h2>\n<p><strong>Kot Agnieszka, Mróz Sławomir</strong> – Kustosz Łukasz, Trybusińska Klaudia 6/3<br>\n<strong>Zięba Maciej, Glegoła Aleksandra</strong> – Kustosz Łukasz, Trybusińska Klaudia 6/0<br>\n<strong>Kot Agnieszka, Mróz Sławomir</strong> – Zięba Maciej, Glegoła Aleksandra 6/1</p>\n<h2>Grupa C</h2>\n<p>Karcz Beata, Fabisiak Adam – <strong>Szczerkowska Paulina, Staśkiewicz Emil</strong> 4/6<br>\n<strong>Dymkowska Daria, Wolniewicz Konrad</strong> – Szczerkowska Paulina, Staśkiewicz Emil 7/6<br>\n<strong>Karcz Beata, Fabisiak Adam</strong> – Dymkowska Daria, Wolniewicz Konrad 6/2</p>\n<h2>Grupa D</h2>\n<p><strong>Walczak Anna, Godlewski Piotr</strong> – Żórawska Małgorzata, Hickiewicz #1 Adam 6/0<br>\n<strong>Oliver Chęckiewicz, Marysia Nycz</strong> – Żórawska Małgorzata, Hickiewicz #1 Adam 6/1<br>\n<strong>Walczak Anna, Godlewski Piotr</strong> – Oliver Chęckiewicz, Marysia Nycz 6/3</p>\n<h2>1/2 finału</h2>\n<p><strong>Janiak Łukasz, Boguszewicz Monika</strong> – Walczak Anna, Godlewski Piotr 6/2<br>\nKarcz Beata, Fabisiak Adam – <strong>Kot Agnieszka, Mróz Sławomir</strong> 3/6</p>\n<h2>finał</h2>\n<p><strong>Janiak Łukasz, Boguszewicz Monika</strong> – Kot Agnieszka, Mróz Sławomir 6/3</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12371\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12371",
+      "source": "Kluby.org",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "b5791e31cdeedfa83e837ad992274991a89a3782cac50b85537d8c8d3d2ee47d"
+    },
+    {
+      "id": "kluby:12372",
+      "title": "Warszawa: Piechocki Piotr triumfuje w turnieju TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
+      "content": "<p>W dniu 12 grudnia 2026 na obiekcie TENES KLUB SPORTOWY (Warszawa) rozegrano turniej <em>„TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów”</em> w kategorii OPEN. W turnieju triumfuje <strong>Piechocki Piotr</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Piechocki Piotr</strong> – Sowinski Jakub 6/3<br>\nMilewski Wojciech – <strong>Sowinski Jakub</strong> 0/6<br>\n<strong>Piechocki Piotr</strong> – Milewski Wojciech 6/0</p>\n<h2>Grupa B</h2>\n<p><strong>Łukasik Grzegorz</strong> – Ogonowski Maciej 6/2<br>\nZiółkowski Adrian – <strong>Masiarz Tomasz</strong> 5/7<br>\n<strong>Łukasik Grzegorz</strong> – Masiarz Tomasz 6/2<br>\n<strong>Ziółkowski Adrian</strong> – Ogonowski Maciej 7/5<br>\nŁukasik Grzegorz – <strong>Ziółkowski Adrian</strong> 3/6<br>\n<strong>Masiarz Tomasz</strong> – Ogonowski Maciej 6/2</p>\n<h2>1/2 finału</h2>\n<p><strong>Piechocki Piotr</strong> – Ziółkowski Adrian 6/1<br>\nSowinski Jakub – <strong>Łukasik Grzegorz</strong> 5/7</p>\n<h2>finał</h2>\n<p><strong>Piechocki Piotr</strong> – Łukasik Grzegorz 7/5</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12372\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12372",
+      "source": "Kluby.org",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "c6511b70fd6ff0e146687a3b97310b8367632ae21c36cd42b5644dc5b5df4ae5"
+    },
+    {
+      "id": "kluby:12578",
+      "title": "WKT Mera Cup — wyniki (2026-12-12)",
+      "content": "<p>W dniu 12 grudnia 2026 na obiekcie WKT MERA (Warszawa) rozegrano turniej <em>„WKT Mera Cup”</em> w kategorii OPEN. Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12578\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12578",
+      "source": "Kluby.org",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": false,
+      "issues": [
+        "Brak wyników meczów",
+        "OPEN: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "5e61dad46047d158677ae2d2ed57b0210235f9c9dc7fe139311895d1d6727175"
+    },
+    {
+      "id": "kluby:12581",
+      "title": "Amatorskie Mistrzostwa ASAJA Sport — wyniki (2026-12-12)",
+      "content": "<p>W dniu 12 grudnia 2026 na obiekcie ASAJA SPORT (Płock) rozegrano turniej <em>„Amatorskie Mistrzostwa ASAJA Sport”</em> w kategorii KOBIETY OPEN. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12581\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12581",
+      "source": "Kluby.org",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": false,
+      "issues": [
+        "Brak wyników meczów",
+        "KOBIETY OPEN: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "081ff9438583cfdc8eee3aef601b2d5f9c9d9a373ca3d4977d7f7de711885fce"
+    },
+    {
+      "id": "kluby:12584",
+      "title": "Turniej Przedświąteczny — wyniki (2026-12-12)",
+      "content": "<p>W dniu 12 grudnia 2026 na obiekcie KORTY MACIEJA (Warszawa) rozegrano turniej <em>„Turniej Przedświąteczny”</em> w kategorii OPEN. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12584\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12584",
+      "source": "Kluby.org",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": false,
+      "issues": [
+        "Badminton: Nie znaleziono tabeli meczów",
+        "Beach Tennis: Nie znaleziono tabeli meczów",
+        "Bilard/Snooker: Nie znaleziono tabeli meczów",
+        "Boiska: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "Fitness: Nie znaleziono tabeli meczów",
+        "Golf: Nie znaleziono tabeli meczów",
+        "Inne: Nie znaleziono tabeli meczów",
+        "Padel: Nie znaleziono tabeli meczów",
+        "Pickleball: Nie znaleziono tabeli meczów",
+        "Sporty walki: Nie znaleziono tabeli meczów",
+        "Squash: Nie znaleziono tabeli meczów",
+        "Tenis stołowy: Nie znaleziono tabeli meczów",
+        "Tenis: Nie znaleziono tabeli meczów",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "789071d76a74734bb01f842cbf328c8f04f5fca7ed2c4850b3805b5aec2f2f28"
+    },
+    {
+      "id": "kluby:12095",
+      "title": "Warszawa: Jabłońska Joanna, Szwarc Anita triumfują w turnieju Debel Kobiet 35+ Zima z WARS-em 2026/27",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie TKKF WARS (Warszawa) rozegrano turniej <em>„Debel Kobiet 35+ Zima z WARS-em 2026/27”</em> w kategorii DEBEL KOBIETY. W turnieju triumfuje para <strong>Jabłońska Joanna, Szwarc Anita</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Katarzyna Wardyńska, Fabjaniak Katarzyna</strong> – Korzeluch Agnieszka, Zawadzka Aneta 6/0<br>\n<strong>Jabłońska Joanna, Szwarc Anita</strong> – Kozłowska Anna, Agata Krzemien 6/2<br>\nKatarzyna Wardyńska, Fabjaniak Katarzyna – <strong>Kozłowska Anna, Agata Krzemien</strong> 2/6<br>\n<strong>Jabłońska Joanna, Szwarc Anita</strong> – Korzeluch Agnieszka, Zawadzka Aneta 6/0<br>\nKatarzyna Wardyńska, Fabjaniak Katarzyna – <strong>Jabłońska Joanna, Szwarc Anita</strong> 3/6<br>\n<strong>Kozłowska Anna, Agata Krzemien</strong> – Korzeluch Agnieszka, Zawadzka Aneta 6/2</p>\n<h2>Grupa B</h2>\n<p><strong>Zachwiej Paulina, Kot Agnieszka</strong> – Witka-Dzierżko Patrycja, Załęcka Paulina 6/2<br>\nMelanie Di Marco, Gruszczyńska Magdalena – <strong>Zdanowicz Iwona, Kabulska Agnieszka</strong> 0/6<br>\n<strong>Zachwiej Paulina, Kot Agnieszka</strong> – Zdanowicz Iwona, Kabulska Agnieszka 7/6<br>\nMelanie Di Marco, Gruszczyńska Magdalena – <strong>Witka-Dzierżko Patrycja, Załęcka Paulina</strong> 3/6<br>\n<strong>Zachwiej Paulina, Kot Agnieszka</strong> – Melanie Di Marco, Gruszczyńska Magdalena 6/0<br>\n<strong>Zdanowicz Iwona, Kabulska Agnieszka</strong> – Witka-Dzierżko Patrycja, Załęcka Paulina 6/3</p>\n<h2>Grupa C</h2>\n<p><strong>Krzyżanowska Kasia, Plecińska Katarzyna</strong> – Kosakowska Izabela, Mąkosa Martyna 6/2 6/2</p>\n<h2>1/4 finału</h2>\n<p><strong>Jabłońska Joanna, Szwarc Anita</strong> – Witka-Dzierżko Patrycja, Załęcka Paulina 6/2<br>\nKorzeluch Agnieszka, Zawadzka Aneta – <strong>Zdanowicz Iwona, Kabulska Agnieszka</strong> 1/6<br>\n<strong>Kozłowska Anna, Agata Krzemien</strong> – Melanie Di Marco, Gruszczyńska Magdalena 6/0<br>\n<strong>Katarzyna Wardyńska, Fabjaniak Katarzyna</strong> – Zachwiej Paulina, Kot Agnieszka 7/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Jabłońska Joanna, Szwarc Anita</strong> – Zdanowicz Iwona, Kabulska Agnieszka 7/5<br>\nKozłowska Anna, Agata Krzemien – <strong>Katarzyna Wardyńska, Fabjaniak Katarzyna</strong> 3/6</p>\n<h2>finał</h2>\n<p><strong>Jabłońska Joanna, Szwarc Anita</strong> – Katarzyna Wardyńska, Fabjaniak Katarzyna 6/3</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12095\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12095",
+      "source": "Kluby.org",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "4ccacff02ad9feb77297cb67ddf1cfe8938f2bbdc2406950c3daa955ce6a7c95"
+    },
+    {
+      "id": "kluby:12548",
+      "title": "Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka — wyniki (2026-12-13)",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie KLUB SPORTOWY MASTERS (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka”</em> w kategorii OPEN. Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12548\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12548",
+      "source": "Kluby.org",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": false,
+      "issues": [
+        "Brak wyników meczów",
+        "OPEN: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "96b5b24045b4172e53b8523883c7734179b3b290558133e6de546034458d0bf2"
+    },
+    {
+      "id": "kluby:12585",
+      "title": "Turniej Przedświąteczny — wyniki (2026-12-13)",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie KORTY MACIEJA (Warszawa) rozegrano turniej <em>„Turniej Przedświąteczny”</em> w kategorii KOBIETY OPEN. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12585\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12585",
+      "source": "Kluby.org",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": false,
+      "issues": [
+        "Badminton: Nie znaleziono tabeli meczów",
+        "Beach Tennis: Nie znaleziono tabeli meczów",
+        "Bilard/Snooker: Nie znaleziono tabeli meczów",
+        "Boiska: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "Fitness: Nie znaleziono tabeli meczów",
+        "Golf: Nie znaleziono tabeli meczów",
+        "Inne: Nie znaleziono tabeli meczów",
+        "Padel: Nie znaleziono tabeli meczów",
+        "Pickleball: Nie znaleziono tabeli meczów",
+        "Sporty walki: Nie znaleziono tabeli meczów",
+        "Squash: Nie znaleziono tabeli meczów",
+        "Tenis stołowy: Nie znaleziono tabeli meczów",
+        "Tenis: Nie znaleziono tabeli meczów",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "d9001cecd46403e24a10510bc609a7e7a58b0e49940b0c8e0135e83fc137ce7f"
+    },
+    {
+      "id": "pzt:0F436F14-D292-4686-AF9F-C82BC5690CFB",
+      "title": "SMECZ PIASECZNO — wyniki (2026-12-13)",
+      "content": "<p>W dniu 13 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
+      "source": "PZT TOP",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": false,
+      "issues": [
+        "07CAF813-B8C0-488C-A54F-F32AEB83A335: Nie znaleziono tabeli meczów",
+        "5E04ABAE-025A-459E-8DD6-E33015EE35C4: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "E614B8EE-DFDB-4202-A759-C2D2A31C2194: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "39ac79ea58584c21927c999fe3dd5a1dc0e090a72f1f765f59de3eaa14259857"
+    },
+    {
+      "id": "pzt:4665E584-85BE-4DD2-87B8-EC4376625AED",
+      "title": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\" — wyniki (2026-12-12)",
+      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości KEDZIERZYN-KOZLE rozegrano turniej <em>„&quot;Quaglia Cup&quot; TENIS CLUB KK &quot;ZIMA 2026/27&quot;”</em> w kategorii 50+, 60+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
+      "source": "PZT TOP",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-13",
+      "ready": false,
+      "issues": [
+        "5BC3B968-951D-4215-BC68-BFABBBC20055: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB: Nie znaleziono tabeli meczów"
+      ],
       "voivodeship": "opolskie",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "6eacfc9aca0d28e7b81626e694685743661fb17d631f8157a1e0f1224b3322f6"
+      "fingerprint": "6c69d3cd73f96400400c1e82a7a516a5f0f6a8578a42d7949d592de4ceffabdb"
+    },
+    {
+      "id": "pzt:ED76549F-1330-42C6-AA6F-0CB08728D738",
+      "title": "Barbórkowy turniej o puchar prezesa LW Bogdanka — wyniki (2026-12-12)",
+      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości Łęczna rozegrano turniej <em>„Barbórkowy turniej o puchar prezesa LW Bogdanka”</em> w kategorii 50+, Open Amator. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Ozga Jarosław</strong> – Konowałek Sebastian 7:5 6:4<br>\n<strong>Konowałek Sebastian</strong> – Marciniewicz Piotr 6:3 6:1<br>\n<strong>Ozga Jarosław</strong> – Marciniewicz Piotr 6:3 6:3</p>\n<h4>Grupa B</h4>\n<p><strong>Jagiełło Andrzej</strong> – Ziemichód Leszek 6:2 6:2<br>\n<strong>Jagiełło Andrzej</strong> – Gregorczyk Artur 6:3 6:1<br>\n<strong>Ziemichód Leszek</strong> – Gregorczyk Artur 6:3 7:5</p>\n<h3>Open Amator. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Jurasik Bartosz</strong> – Siek Patryk 6:3 6:3<br>\n<strong>Siek Patryk</strong> – Stachorzecki Paweł 6:4 6:4<br>\n<strong>Stachorzecki Paweł</strong> – Jurasik Bartosz 6:4 6:3<br>\n<strong>Siek Patryk</strong> – Popielecki Robert 6:4 7:5<br>\n<strong>Popielecki Robert</strong> – Jurasik Bartosz 6:2 5:7 10:2<br>\n<strong>Stachorzecki Paweł</strong> – Popielecki Robert 6:2 7:5</p>\n<h4>Grupa B</h4>\n<p><strong>Bucior Grzegorz</strong> – Bachta Marcin 6:2 6:2<br>\n<strong>Chabrowski Damian</strong> – Bucior Grzegorz 6:4 6:2<br>\n<strong>Chabrowski Damian</strong> – Bachta Marcin 6:2 6:2<br>\n<strong>Bucior Grzegorz</strong> – Misiaszek Kacper 7:6 6:3<br>\n<strong>Bachta Marcin</strong> – Misiaszek Kacper 6:3 6:2<br>\n<strong>Chabrowski Damian</strong> – Misiaszek Kacper 6:2 6:2</p>\n<h4>Grupa C</h4>\n<p><strong>Nadulski Grzegorz</strong> – Kowalczuk Paweł 6:4 5:7 10:8<br>\n<strong>Głowacki Damian</strong> – Kowalczuk Paweł 7:6 6:7 10:5<br>\n<strong>Nadulski Grzegorz</strong> – Głowacki Damian 7:5 4:6 10:8<br>\n<strong>Czyżewski Tomasz</strong> – Kowalczuk Paweł 7:6 6:3<br>\n<strong>Czyżewski Tomasz</strong> – Nadulski Grzegorz 6:3 7:5<br>\n<strong>Czyżewski Tomasz</strong> – Głowacki Damian 6:2 6:2</p>\n<h4>Grupa D</h4>\n<p><strong>Leszkiewicz Marek</strong> – Demczuk Andrzej 6:3 6:4<br>\n<strong>Bodio Mateusz</strong> – Demczuk Andrzej 6:4 6:4<br>\n<strong>Leszkiewicz Marek</strong> – Bodio Mateusz 6:4 6:3<br>\n<strong>Wójcik Marcin</strong> – Demczuk Andrzej 6:3 4:6 10:8<br>\n<strong>Leszkiewicz Marek</strong> – Wójcik Marcin 4:6 7:5 10:7<br>\n<strong>Wójcik Marcin</strong> – Bodio Mateusz 6:3 6:4</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Siek Patryk</strong> – Nadulski Grzegorz 6:2 6:3<br>\n<strong>Leszkiewicz Marek</strong> – Stachorzecki Paweł 6:4 6:3<br>\n<strong>Czyżewski Tomasz</strong> – Bucior Grzegorz 6:2 6:2<br>\n<strong>Chabrowski Damian</strong> – Wójcik Marcin 6:2 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Leszkiewicz Marek</strong> – Siek Patryk 6:3 7:5<br>\n<strong>Chabrowski Damian</strong> – Czyżewski Tomasz 6:4 3:6 10:4</p>\n<h4>Finał</h4>\n<p><strong>Chabrowski Damian</strong> – Leszkiewicz Marek 6:3 6:4</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Ozga Jarosław</strong> – Jagiełło Andrzej 4:6 6:4 10:6</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Konowałek Sebastian</strong> – Ziemichód Leszek 6:1 7:6</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Gregorczyk Artur</strong> – Marciniewicz Piotr 6:0 6:0</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
+      "source": "PZT TOP",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-13",
+      "ready": false,
+      "issues": [
+        "50+. Gra pojedyncza. Mężczyźni: Nieustalony rodzaj drabinki PZT; wymagana kontrola (nie traktować jako głównej)",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "lubelskie",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "36acd1ce41f5fb0f2a0e9cbce5dd0107147235816d015e07946b87a73160e78d"
     }
   ]
 }
