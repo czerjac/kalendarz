@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-16T00:25:13+00:00",
+  "pobrano_utc": "2026-12-16T15:25:41+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "SLT Mexicano Challenger (2 i 1 liga) - 1 kolejka 18.12",
-      "data_od": "2026-12-18",
-      "data_do": "2026-12-18",
-      "miasto": "Szczecin",
-      "miejsce": "Tennis Arena, Szczecin",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Świąteczny Challenger Stargard - dla średniozaawansowanych do 4.0 NTRP",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-1701-dla-zaawansowanych"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Masters Stargard 23.01 dla zaawansowanych",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-23",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych"
     }
   ]
 }

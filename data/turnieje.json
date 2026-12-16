@@ -1,11 +1,11 @@
 {
-  "wygenerowano_utc": "2026-12-16T00:26:09+00:00",
-  "liczba_turniejow": 74,
+  "wygenerowano_utc": "2026-12-16T15:26:36+00:00",
+  "liczba_turniejow": 76,
   "liczba_wg_zrodla": {
     "PZT TOP": 16,
-    "Cuply": 10,
     "PLT": 9,
-    "Kluby.org": 39
+    "Kluby.org": 41,
+    "Cuply": 10
   },
   "odfiltrowano_turnieje_mlodziezowe": 4,
   "liczba_potencjalnych_par_duplikatow": 0,
@@ -60,48 +60,6 @@
         "debel"
       ],
       "grupy_uczestnikow": [
-        "mężczyźni"
-      ]
-    },
-    {
-      "id": "453779c77b4e2d",
-      "zrodlo": "Cuply",
-      "cykl": "Cuply",
-      "nazwa": "SLT Mexicano Challenger (2 i 1 liga) - 1 kolejka 18.12",
-      "data_od": "2026-12-18",
-      "data_do": "2026-12-18",
-      "miasto": "Szczecin",
-      "miejsce": "Tennis Arena, Szczecin",
-      "kategorie": "",
-      "typ_gry": "Singiel",
-      "poziom": "Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP)",
-      "plec": "Wszyscy",
-      "wpisowe": "",
-      "ranga": "",
-      "url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812",
-      "status": "nadchodzacy",
-      "wojewodztwo": "zachodniopomorskie",
-      "szczegoly": {
-        "system_gier": "Grupowy + pucharowy",
-        "limit_uczestnikow": "13",
-        "typ_gry": "Singiel",
-        "poziom": "Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP)",
-        "plec": "Wszyscy",
-        "zapisy_url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812",
-        "szczegoly_url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812",
-        "adres": "Tennis Arena, Aleja Wojska Polskiego 246, Szczecin"
-      },
-      "adres": "Tennis Arena, Aleja Wojska Polskiego 246, Szczecin",
-      "system_gier": "Grupowy + pucharowy",
-      "limit_uczestnikow": "13",
-      "zapisy_url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812",
-      "organizacja": "Cuply",
-      "kategoria_zrodla": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
-      "grupy_uczestnikow": [
-        "kobiety",
         "mężczyźni"
       ]
     },
@@ -1336,6 +1294,74 @@
       ]
     },
     {
+      "id": "0c43fb616388f1",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "Play Off Zima 2027",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02",
+      "miasto": "Rzeszów",
+      "miejsce": "STREFA SPORTU",
+      "kategorie": "OPEN",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12611",
+      "status": "nadchodzacy",
+      "wojewodztwo": "podkarpackie",
+      "szczegoly": {
+        "miejsce": "STREFA SPORTU",
+        "adres": "STREFA SPORTU, Rzeszów",
+        "kategorie": "OPEN",
+        "zapisy_url": "https://kluby.org/turnieje/12611/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12611"
+      },
+      "adres": "STREFA SPORTU, Rzeszów",
+      "zapisy_url": "https://kluby.org/turnieje/12611/zapisy",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": []
+    },
+    {
+      "id": "ab47228e02478b",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "Play Off Zima 2027 - Silver Cup",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02",
+      "miasto": "Rzeszów",
+      "miejsce": "STREFA SPORTU",
+      "kategorie": "OPEN",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12610",
+      "status": "nadchodzacy",
+      "wojewodztwo": "podkarpackie",
+      "szczegoly": {
+        "miejsce": "STREFA SPORTU",
+        "adres": "STREFA SPORTU, Rzeszów",
+        "kategorie": "OPEN",
+        "zapisy_url": "https://kluby.org/turnieje/12610/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12610"
+      },
+      "adres": "STREFA SPORTU, Rzeszów",
+      "zapisy_url": "https://kluby.org/turnieje/12610/zapisy",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": []
+    },
+    {
       "id": "b1f121000d520b",
       "zrodlo": "Cuply",
       "cykl": "Cuply",
@@ -2203,6 +2229,44 @@
       "grupy_uczestnikow": [
         "mężczyźni"
       ]
+    },
+    {
+      "id": "27169df3605539",
+      "zrodlo": "Cuply",
+      "cykl": "Cuply",
+      "nazwa": "Cuply Masters Stargard 23.01 dla zaawansowanych",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-23",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
+      "kategorie": "",
+      "typ_gry": "Singiel",
+      "poziom": "Cuply Masters (dla zaawansowanych amatorów)",
+      "plec": "",
+      "wpisowe": "",
+      "ranga": "",
+      "url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych",
+      "status": "nadchodzacy",
+      "wojewodztwo": "zachodniopomorskie",
+      "szczegoly": {
+        "system_gier": "Grupowy + pucharowy",
+        "limit_uczestnikow": "16",
+        "typ_gry": "Singiel",
+        "poziom": "Cuply Masters (dla zaawansowanych amatorów)",
+        "zapisy_url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych",
+        "szczegoly_url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych",
+        "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard"
+      },
+      "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard",
+      "system_gier": "Grupowy + pucharowy",
+      "limit_uczestnikow": "16",
+      "zapisy_url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych",
+      "organizacja": "Cuply",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": []
     },
     {
       "id": "8eff9fb5b1d9c4",
@@ -3528,14 +3592,14 @@
       ]
     }
   ],
-  "regiony_aktualizacja_utc": "2026-12-16T00:26:14+00:00",
+  "regiony_aktualizacja_utc": "2026-12-16T15:26:42+00:00",
   "liczba_turniejow_bez_wojewodztwa": 4,
-  "szczegoly_aktualizacja_utc": "2026-12-16T00:27:16+00:00",
-  "szczegoly_pobrano_w_tym_przebiegu": 45,
+  "szczegoly_aktualizacja_utc": "2026-12-16T15:26:48+00:00",
+  "szczegoly_pobrano_w_tym_przebiegu": 3,
   "szczegoly_bledy_w_tym_przebiegu": 0,
   "liczba_wg_organizacji": {
     "Cuply": 10,
-    "Kluby.org": 39,
+    "Kluby.org": 41,
     "Polska Liga Tenisa": 9,
     "TOP PZT": 16
   },
@@ -3584,13 +3648,13 @@
   },
   "jakosc_normalizacji": {
     "liczba_bez_rodzaju_gry": 0,
-    "liczba_bez_grupy_uczestnikow": 27,
+    "liczba_bez_grupy_uczestnikow": 30,
     "przyklady_bez_rodzaju_gry": []
   },
   "kontrola_jakosci": {
-    "sprawdzono_utc": "2026-12-16T00:27:17+00:00",
-    "liczba_przed": 74,
-    "liczba_po": 74,
+    "sprawdzono_utc": "2026-12-16T15:26:48+00:00",
+    "liczba_przed": 76,
+    "liczba_po": 76,
     "odrzucono": 0,
     "zasada": "PZT: odrzucamy wielotygodniowe ligi/challenge oraz trwające rekordy bez drabinki i meczów co najmniej 7 dni po starcie"
   }
