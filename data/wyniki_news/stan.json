@@ -12225,15 +12225,10 @@
       "url": "https://kluby.org/turnieje/12095",
       "zrodlo": "Kluby.org",
       "nazwa": "Debel Kobiet 35+ Zima z WARS-em 2026/27",
-      "kategoria_zrodla": "",
       "kategorie": "DEBEL KOBIETY",
       "miasto": "Warszawa",
-      "miejsce": "TKKF WARS",
-      "wojewodztwo": "mazowieckie",
+      "miejsce": "TKKF Wars, Warszawa",
       "cykl": "",
-      "rodzaje_gry": [
-        "debel"
-      ],
       "data_od": "2026-12-13",
       "data_do": "2026-12-13"
     },
@@ -16573,16 +16568,10 @@
       "url": "https://kluby.org/turnieje/12371",
       "zrodlo": "Kluby.org",
       "nazwa": "TENES GPM Mikst Cup",
-      "kategoria_zrodla": "",
       "kategorie": "DEBEL MIKST",
       "miasto": "Warszawa",
-      "miejsce": "TENES KLUB SPORTOWY",
-      "wojewodztwo": "mazowieckie",
-      "cykl": "Grand Prix Mazowsza",
-      "rodzaje_gry": [
-        "debel",
-        "mikst"
-      ],
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "cykl": "",
       "data_od": "2026-12-12",
       "data_do": "2026-12-12"
     },
@@ -16590,15 +16579,10 @@
       "url": "https://kluby.org/turnieje/12372",
       "zrodlo": "Kluby.org",
       "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN",
       "miasto": "Warszawa",
-      "miejsce": "TENES KLUB SPORTOWY",
-      "wojewodztwo": "mazowieckie",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
       "cykl": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
       "data_od": "2026-12-12",
       "data_do": "2026-12-12"
     },
@@ -18225,15 +18209,9 @@
       "url": "https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp",
       "zrodlo": "Cuply",
       "nazwa": "Challenger Gryfino dla średniozaawansowanych do 4.0 NTRP",
-      "kategoria_zrodla": "",
-      "kategorie": "",
       "miasto": "Gryfino",
       "miejsce": "Korty tenisowe naprzeciwko Laguny, Gryfino",
-      "wojewodztwo": "zachodniopomorskie",
       "cykl": "Cuply",
-      "rodzaje_gry": [
-        "singiel"
-      ],
       "data_od": "2026-12-12",
       "data_do": "2026-12-12"
     },
@@ -18436,7 +18414,7 @@
       "kategoria_zrodla": "2. Liga",
       "kategorie": "",
       "miasto": "Elbląg",
-      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
+      "miejsce": "",
       "wojewodztwo": "warmińsko-mazurskie",
       "cykl": "PLT",
       "rodzaje_gry": [
@@ -18728,7 +18706,7 @@
       "kategoria_zrodla": "Puchar PLT",
       "kategorie": "",
       "miasto": "Ożarów Mazowiecki",
-      "miejsce": "Warsaw West Tennis Club",
+      "miejsce": "",
       "wojewodztwo": "mazowieckie",
       "cykl": "PLT",
       "rodzaje_gry": [
@@ -19030,7 +19008,7 @@
       "kategorie": "",
       "miasto": "Smolec k. Wrocławia",
       "miejsce": "Omega Sport",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "cykl": "PLT",
       "rodzaje_gry": [
         "singiel"
@@ -19232,16 +19210,10 @@
     "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112": {
       "url": "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112",
       "zrodlo": "Cuply",
-      "nazwa": "SLT Mexicano Pearls dla Kobiet (2 liga, rookie) - 1 kolejka 11.12",
-      "kategoria_zrodla": "",
-      "kategorie": "",
+      "nazwa": "SLT Mexicano Pearls i Diamonds dla Kobiet (2 liga, rookie) - 1 kolejka 11.12",
       "miasto": "Szczecin",
       "miejsce": "Tennis Arena, Szczecin",
-      "wojewodztwo": "zachodniopomorskie",
       "cykl": "Cuply",
-      "rodzaje_gry": [
-        "singiel"
-      ],
       "data_od": "2026-12-11",
       "data_do": "2026-12-11"
     },
@@ -19249,15 +19221,10 @@
       "url": "https://kluby.org/turnieje/12548",
       "zrodlo": "Kluby.org",
       "nazwa": "Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN",
       "miasto": "Mińsk Mazowiecki",
-      "miejsce": "KLUB SPORTOWY MASTERS",
-      "wojewodztwo": "mazowieckie",
-      "cykl": "Grand Prix Mazowsza",
-      "rodzaje_gry": [
-        "singiel"
-      ],
+      "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
+      "cykl": "",
       "data_od": "2026-12-13",
       "data_do": "2026-12-13"
     },
@@ -19349,7 +19316,7 @@
       "kategorie": "",
       "miasto": "Smolec k. Wrocławia",
       "miejsce": "Omega Sport",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "cykl": "PLT",
       "rodzaje_gry": [
         "singiel"
@@ -19789,7 +19756,7 @@
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
       "zrodlo": "PZT TOP",
       "nazwa": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
-      "kategorie": "60+, 70+, 80+",
+      "kategorie": "70+, 80+",
       "miasto": "PIASECZNO",
       "cykl": "TOP PZT",
       "data_od": "2026-12-06",
@@ -19954,7 +19921,7 @@
       "zrodlo": "Kluby.org",
       "nazwa": "Noworoczny Turniej Deblowy Kobiet",
       "kategoria_zrodla": "",
-      "kategorie": "KOBIETY OPEN",
+      "kategorie": "DEBEL KOBIETY",
       "miasto": "Białystok",
       "miejsce": "CENTRUM TENISOWE ZWIERZYNIEC",
       "wojewodztwo": "podlaskie",
@@ -20092,6 +20059,100 @@
       ],
       "data_od": "2027-03-13",
       "data_do": "2027-03-14"
+    },
+    "https://cuply.pl/turnieje/cuply-debel-open-stargard-3101": {
+      "url": "https://cuply.pl/turnieje/cuply-debel-open-stargard-3101",
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Debel Open Stargard 31.01",
+      "miasto": "Szczecin",
+      "miejsce": "Tennis Arena Szczecin, Szczecin",
+      "cykl": "Cuply",
+      "data_od": "2026-01-31",
+      "data_do": "2026-01-31"
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
+      "zrodlo": "PZT TOP",
+      "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\", Kędzierzyński Klub Tenisowy",
+      "kategorie": "50+, 60+",
+      "miasto": "KEDZIERZYN-KOZLE",
+      "cykl": "TOP PZT",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-13"
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
+      "zrodlo": "PZT TOP",
+      "nazwa": "Barbórkowy turniej o puchar prezesa LW Bogdanka, GKS Górnik Łęczna",
+      "kategorie": "50+, Open Amator",
+      "miasto": "Łęczna",
+      "cykl": "TOP PZT",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-13"
+    },
+    "https://kluby.org/turnieje/12603": {
+      "url": "https://kluby.org/turnieje/12603",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Amatorskie Mistrzostwa ASAJA Sport",
+      "kategorie": "OPEN",
+      "miasto": "Płock",
+      "miejsce": "ASAJA SPORT, Płock",
+      "cykl": "",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-12"
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
+      "zrodlo": "PZT TOP",
+      "nazwa": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+      "kategorie": "60+, 70+, 80+",
+      "miasto": "PIASECZNO",
+      "cykl": "TOP PZT",
+      "data_od": "2026-12-13",
+      "data_do": "2026-12-13"
+    },
+    "https://kluby.org/turnieje/12604": {
+      "url": "https://kluby.org/turnieje/12604",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej Świąteczny",
+      "kategorie": "OPEN KOBIETY OPEN",
+      "miasto": "Kielce",
+      "miejsce": "KT Wschodnia Kielce, Kielce",
+      "cykl": "",
+      "data_od": "2026-12-13",
+      "data_do": "2026-12-13"
+    },
+    "https://kluby.org/turnieje/12609": {
+      "url": "https://kluby.org/turnieje/12609",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Tady Cup - 13. edycja",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL",
+      "miasto": "Białystok",
+      "miejsce": "CENTRUM TENISOWE ZWIERZYNIEC",
+      "wojewodztwo": "podlaskie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "data_od": "2027-01-30",
+      "data_do": "2027-01-31"
+    },
+    "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=77DC49F5-7930-406C-982F-FFF6D326778C": {
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=77DC49F5-7930-406C-982F-FFF6D326778C",
+      "zrodlo": "PZT TOP",
+      "nazwa": "TENISOWY DZIEŃ KOBIET",
+      "kategoria_zrodla": "",
+      "kategorie": "Open",
+      "miasto": "Stalowa Wola",
+      "miejsce": "",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "TOP PZT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-03-07",
+      "data_do": "2027-03-07"
     }
   },
   "attempts": {
@@ -23054,27 +23115,27 @@
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=90BEF6A3-95D9-4EDC-8F2B-F026D634350F": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=90BEF6A3-95D9-4EDC-8F2B-F026D634350F": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-stargard-masters-open": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12300": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12370": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12369": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12425": {
@@ -23082,19 +23143,19 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12522": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-wieczorny-turniej-w-arenie-tenisa-2026-5687": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iii-2026-5682": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-w-rakietmanii-2026-5709": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-w-rakietmanii-2026-5709/wyniki": {
@@ -23106,15 +23167,15 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=EB0A88D5-D047-49B4-B9C2-6D9830751765": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=EB0A88D5-D047-49B4-B9C2-6D9830751765": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-szczecin-2911-do-40-ntrp": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12085": {
@@ -23126,39 +23187,39 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-v-2026-5645": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5667": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-start-lodz-cup-2026-5697": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-baltic-tennis-club-kolobrzeg-sunday-tour-2026-5726": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-start-lodz-cup-2026-5696": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5759": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5666": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-start-lodz-cup-2026-5695": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-v-2026-5645/wyniki": {
@@ -23174,19 +23235,19 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=EDDE49D4-949E-4CCC-AA6B-9B033647BEB5": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=EDDE49D4-949E-4CCC-AA6B-9B033647BEB5": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp": {
@@ -23194,7 +23255,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12479": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12497": {
@@ -23202,7 +23263,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12480": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12494": {
@@ -23210,11 +23271,11 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12550": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-ladies-kolobrzeg-turniej-dla-kobiet": {
@@ -23226,75 +23287,75 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12481": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12525": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-grand-prix-spin-u-iii-2026-5634": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-grand-prix-spin-u-iii-2026-5635": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-jesienne-mistrzostwa-omega-sport-2026-5654": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-klubu-perla-2026-5724": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienne-mistrzostwa-omega-sport-2026-5653": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-o-puchar-klubu-perla-2026-5723": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5767": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-mistrzostwa-prestige-court-2026-5765": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-mistrzostwa-prestige-court-2026-5766": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5768": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5769": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-omega-sport-2026-5764": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5773": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12579": {
@@ -23306,7 +23367,7 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5773/wyniki": {
@@ -23354,123 +23415,143 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": true
     },
     "https://kluby.org/turnieje/12371": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": true
     },
     "https://kluby.org/turnieje/12372": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": true
     },
     "https://kluby.org/turnieje/12581": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12584": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12578": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-v-2026-5679": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-turniej-o-puchar-zakonczenia-sezonu-2026-5775": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-gorzow-1312-do-40-ntrp": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12095": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": true
     },
     "https://kluby.org/turnieje/12548": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://kluby.org/turnieje/12585": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5737": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5738": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienne-mistrzostwa-warszawy-2026-5755": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-lodzi-2026-5699": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-silesia-bytom-cup-ii-2026-5770": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12603": {
+      "date": "2026-12-16",
+      "ready": true
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
+      "date": "2026-12-16",
+      "ready": false
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
+      "date": "2026-12-16",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12604": {
+      "date": "2026-12-16",
+      "ready": false
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
+      "date": "2026-12-16",
       "ready": false
     }
   },
@@ -585774,17 +585855,981 @@
       "zrodlo": "PZT TOP",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
-      "kategoria": "",
+      "kategoria": "50+. Gra pojedyncza. Mężczyźni; 60+. Gra pojedyncza. Mężczyźni",
       "data_od": "2026-12-12",
       "data_do": "2026-12-13",
       "miasto": "KEDZIERZYN-KOZLE",
-      "mecze": [],
+      "mecze": [
+        {
+          "id": "pzt-mecz:9008efcb1aabfa40c3c8",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:cwiercfinal",
+          "drabinka": "glowna",
+          "faza": "Ćwierćfinał",
+          "runda": "Ćwierćfinał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:269e9a120272a494b4",
+            "id_zrodlowe": "pzt-nazwa:269e9a120272a494b4",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:269e9a120272a494b4",
+                "nazwa": "Pielka Adam"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:fcfd873508dc3ba832",
+            "id_zrodlowe": "pzt-nazwa:fcfd873508dc3ba832",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:fcfd873508dc3ba832",
+                "nazwa": "Bandurowski Andrzej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6:3 6:4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:0f7e872a4d68062e717d",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:cwiercfinal",
+          "drabinka": "glowna",
+          "faza": "Ćwierćfinał",
+          "runda": "Ćwierćfinał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:ba1b4fe4bdcf49f23a",
+            "id_zrodlowe": "pzt-nazwa:ba1b4fe4bdcf49f23a",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:ba1b4fe4bdcf49f23a",
+                "nazwa": "Rogowski Tadeusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:81a76d4bc3ba3e2cc6",
+            "id_zrodlowe": "pzt-nazwa:81a76d4bc3ba3e2cc6",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:81a76d4bc3ba3e2cc6",
+                "nazwa": "Szewczyk Adam"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            },
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6:4 6:4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:b08f8083eff40e267d0d",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:cwiercfinal",
+          "drabinka": "glowna",
+          "faza": "Ćwierćfinał",
+          "runda": "Ćwierćfinał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:53b9bfcf64f0cc0b04",
+            "id_zrodlowe": "pzt-nazwa:53b9bfcf64f0cc0b04",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:53b9bfcf64f0cc0b04",
+                "nazwa": "Kerner Adam"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:cf6fe0fb1796685378",
+            "id_zrodlowe": "pzt-nazwa:cf6fe0fb1796685378",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:cf6fe0fb1796685378",
+                "nazwa": "Szostecki Roman"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:2 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:0e73a6e6f27f6e0845f6",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:cwiercfinal",
+          "drabinka": "glowna",
+          "faza": "Ćwierćfinał",
+          "runda": "Ćwierćfinał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:79afc5841f75c6c400",
+            "id_zrodlowe": "pzt-nazwa:79afc5841f75c6c400",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:79afc5841f75c6c400",
+                "nazwa": "Jaros Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:86edbbd3d31dcaa88b",
+            "id_zrodlowe": "pzt-nazwa:86edbbd3d31dcaa88b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:86edbbd3d31dcaa88b",
+                "nazwa": "Stochaj Marek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:3 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:f48032e85bda8b15f84f",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:polfinal",
+          "drabinka": "glowna",
+          "faza": "Półfinał",
+          "runda": "Półfinał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:269e9a120272a494b4",
+            "id_zrodlowe": "pzt-nazwa:269e9a120272a494b4",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:269e9a120272a494b4",
+                "nazwa": "Pielka Adam"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:ba1b4fe4bdcf49f23a",
+            "id_zrodlowe": "pzt-nazwa:ba1b4fe4bdcf49f23a",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:ba1b4fe4bdcf49f23a",
+                "nazwa": "Rogowski Tadeusz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:4 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:4ebe1c54bda42b08766c",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:polfinal",
+          "drabinka": "glowna",
+          "faza": "Półfinał",
+          "runda": "Półfinał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:79afc5841f75c6c400",
+            "id_zrodlowe": "pzt-nazwa:79afc5841f75c6c400",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:79afc5841f75c6c400",
+                "nazwa": "Jaros Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:53b9bfcf64f0cc0b04",
+            "id_zrodlowe": "pzt-nazwa:53b9bfcf64f0cc0b04",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:53b9bfcf64f0cc0b04",
+                "nazwa": "Kerner Adam"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6:3 6:2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:f6ee1bb8a95872cece9c",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:final",
+          "drabinka": "glowna",
+          "faza": "Finał",
+          "runda": "Finał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:79afc5841f75c6c400",
+            "id_zrodlowe": "pzt-nazwa:79afc5841f75c6c400",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:79afc5841f75c6c400",
+                "nazwa": "Jaros Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:269e9a120272a494b4",
+            "id_zrodlowe": "pzt-nazwa:269e9a120272a494b4",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:269e9a120272a494b4",
+                "nazwa": "Pielka Adam"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            },
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6:4 6:4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:f28bd86e1d90c455500c",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:32c22a4442da620019",
+            "id_zrodlowe": "pzt-nazwa:32c22a4442da620019",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:32c22a4442da620019",
+                "nazwa": "Musiorski Tomasz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:4aa8465ac66e7d841b",
+            "id_zrodlowe": "pzt-nazwa:4aa8465ac66e7d841b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:4aa8465ac66e7d841b",
+                "nazwa": "Kotuchna Dariusz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 7,
+              "b": 5
+            },
+            {
+              "a": 7,
+              "b": 5
+            }
+          ],
+          "wynik": "7:5 7:5",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:baad83d2d595e1721e38",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:4aa8465ac66e7d841b",
+            "id_zrodlowe": "pzt-nazwa:4aa8465ac66e7d841b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:4aa8465ac66e7d841b",
+                "nazwa": "Kotuchna Dariusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:098d6e83a119999ff2",
+            "id_zrodlowe": "pzt-nazwa:098d6e83a119999ff2",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:098d6e83a119999ff2",
+                "nazwa": "Stępień Marcin"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            },
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6:4 6:2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:729b120fe3e3aa1881b1",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:32c22a4442da620019",
+            "id_zrodlowe": "pzt-nazwa:32c22a4442da620019",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:32c22a4442da620019",
+                "nazwa": "Musiorski Tomasz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:098d6e83a119999ff2",
+            "id_zrodlowe": "pzt-nazwa:098d6e83a119999ff2",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:098d6e83a119999ff2",
+                "nazwa": "Stępień Marcin"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:2 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:8a289a788d4dfe25acc4",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:174365e4cf9769c433",
+            "id_zrodlowe": "pzt-nazwa:174365e4cf9769c433",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:174365e4cf9769c433",
+                "nazwa": "Janiszak Jan"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:4aa8465ac66e7d841b",
+            "id_zrodlowe": "pzt-nazwa:4aa8465ac66e7d841b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:4aa8465ac66e7d841b",
+                "nazwa": "Kotuchna Dariusz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 7,
+              "b": 5
+            },
+            {
+              "a": 7,
+              "b": 6
+            }
+          ],
+          "wynik": "7:5 7:6",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:587dcd0aa19097cc3853",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:32c22a4442da620019",
+            "id_zrodlowe": "pzt-nazwa:32c22a4442da620019",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:32c22a4442da620019",
+                "nazwa": "Musiorski Tomasz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:174365e4cf9769c433",
+            "id_zrodlowe": "pzt-nazwa:174365e4cf9769c433",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:174365e4cf9769c433",
+                "nazwa": "Janiszak Jan"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 7
+            },
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 11,
+              "b": 9
+            }
+          ],
+          "wynik": "6:7 6:2 11:9",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:273a8bd72280293a3455",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:174365e4cf9769c433",
+            "id_zrodlowe": "pzt-nazwa:174365e4cf9769c433",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:174365e4cf9769c433",
+                "nazwa": "Janiszak Jan"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:098d6e83a119999ff2",
+            "id_zrodlowe": "pzt-nazwa:098d6e83a119999ff2",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:098d6e83a119999ff2",
+                "nazwa": "Stępień Marcin"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6:3 6:2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:58746c64928e422511d6",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:4aa8465ac66e7d841b",
+            "id_zrodlowe": "pzt-nazwa:4aa8465ac66e7d841b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:4aa8465ac66e7d841b",
+                "nazwa": "Kotuchna Dariusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:7c97815ec7fd73bdf8",
+            "id_zrodlowe": "pzt-nazwa:7c97815ec7fd73bdf8",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:7c97815ec7fd73bdf8",
+                "nazwa": "Kowalski Hieronim"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6:3 6:2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:45dc42659a3ea3923729",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:32c22a4442da620019",
+            "id_zrodlowe": "pzt-nazwa:32c22a4442da620019",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:32c22a4442da620019",
+                "nazwa": "Musiorski Tomasz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:7c97815ec7fd73bdf8",
+            "id_zrodlowe": "pzt-nazwa:7c97815ec7fd73bdf8",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:7c97815ec7fd73bdf8",
+                "nazwa": "Kowalski Hieronim"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 7,
+              "b": 5
+            }
+          ],
+          "wynik": "6:2 7:5",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:a1df45a619d7c122724b",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:7c97815ec7fd73bdf8",
+            "id_zrodlowe": "pzt-nazwa:7c97815ec7fd73bdf8",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:7c97815ec7fd73bdf8",
+                "nazwa": "Kowalski Hieronim"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:098d6e83a119999ff2",
+            "id_zrodlowe": "pzt-nazwa:098d6e83a119999ff2",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:098d6e83a119999ff2",
+                "nazwa": "Stępień Marcin"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            },
+            {
+              "a": 7,
+              "b": 6
+            }
+          ],
+          "wynik": "6:4 7:6",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:2de039a124ff867e89b6",
+          "grupa_id": "pzt:5BC3B968-951D-4215-BC68-BFABBBC20055:grupa a",
+          "drabinka": "glowna",
+          "faza": "Grupa A",
+          "runda": "Grupa A",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:174365e4cf9769c433",
+            "id_zrodlowe": "pzt-nazwa:174365e4cf9769c433",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:174365e4cf9769c433",
+                "nazwa": "Janiszak Jan"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:7c97815ec7fd73bdf8",
+            "id_zrodlowe": "pzt-nazwa:7c97815ec7fd73bdf8",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:7c97815ec7fd73bdf8",
+                "nazwa": "Kowalski Hieronim"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6:2 6:2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "60+. Gra pojedyncza. Mężczyźni",
+          "event_id": "5BC3B968-951D-4215-BC68-BFABBBC20055",
+          "event_key": "60+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:dba646d2786732a28abf",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:final:pocieszenia",
+          "drabinka": "pocieszenia",
+          "faza": "Finał",
+          "runda": "Finał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:81a76d4bc3ba3e2cc6",
+            "id_zrodlowe": "pzt-nazwa:81a76d4bc3ba3e2cc6",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:81a76d4bc3ba3e2cc6",
+                "nazwa": "Szewczyk Adam"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:cf6fe0fb1796685378",
+            "id_zrodlowe": "pzt-nazwa:cf6fe0fb1796685378",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:cf6fe0fb1796685378",
+                "nazwa": "Szostecki Roman"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:2 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:34efbacf1831d1f5d387",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:final:pocieszenia",
+          "drabinka": "pocieszenia",
+          "faza": "Finał",
+          "runda": "Finał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:86edbbd3d31dcaa88b",
+            "id_zrodlowe": "pzt-nazwa:86edbbd3d31dcaa88b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:86edbbd3d31dcaa88b",
+                "nazwa": "Stochaj Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:cf6fe0fb1796685378",
+            "id_zrodlowe": "pzt-nazwa:cf6fe0fb1796685378",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:cf6fe0fb1796685378",
+                "nazwa": "Szostecki Roman"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:3 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        },
+        {
+          "id": "pzt-mecz:ca82ed913aca32fcc0bf",
+          "grupa_id": "pzt:E1196535-9EBB-40EF-8B25-DF22E1C5CFBB:final:pocieszenia",
+          "drabinka": "pocieszenia",
+          "faza": "Finał",
+          "runda": "Finał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:pzt-nazwa:86edbbd3d31dcaa88b",
+            "id_zrodlowe": "pzt-nazwa:86edbbd3d31dcaa88b",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:86edbbd3d31dcaa88b",
+                "nazwa": "Stochaj Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:pzt-nazwa:81a76d4bc3ba3e2cc6",
+            "id_zrodlowe": "pzt-nazwa:81a76d4bc3ba3e2cc6",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "pzt-nazwa:81a76d4bc3ba3e2cc6",
+                "nazwa": "Szewczyk Adam"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6:3 6:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "50+. Gra pojedyncza. Mężczyźni",
+          "event_id": "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB",
+          "event_key": "50+|gra pojedyncza|mezczyzni"
+        }
+      ],
       "final_id": null,
       "gotowy": false,
       "uwagi": [
-        "5BC3B968-951D-4215-BC68-BFABBBC20055: Nie znaleziono tabeli meczów",
-        "Brak wyników meczów",
-        "E1196535-9EBB-40EF-8B25-DF22E1C5CFBB: Nie znaleziono tabeli meczów"
+        "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ]
     },
     "pzt:ED76549F-1330-42C6-AA6F-0CB08728D738": {
@@ -588820,6 +589865,3211 @@
         "5E04ABAE-025A-459E-8DD6-E33015EE35C4: Nie znaleziono tabeli meczów",
         "Brak wyników meczów",
         "E614B8EE-DFDB-4202-A759-C2D2A31C2194: Nie znaleziono tabeli meczów"
+      ]
+    },
+    "kluby:12603": {
+      "id": "kluby:12603",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12603",
+      "nazwa": "Amatorskie Mistrzostwa ASAJA Sport",
+      "kategoria": "OPEN",
+      "data_od": "2026-12-12",
+      "data_do": "2026-12-12",
+      "miasto": "Płock",
+      "mecze": [
+        {
+          "id": "kluby-mecz:af8406b12fc8d6e9be0c",
+          "grupa_id": "kluby:12603:16378:grupa a (eliminacje)",
+          "faza": "Grupa A (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/27048",
+            "id_zrodlowe": "/gracze/27048",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27048",
+                "nazwa": "Dul Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/55970",
+            "id_zrodlowe": "/gracze/55970",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/55970",
+                "nazwa": "Ejman Paweł"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/0 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:3b78f3d86c1c7867f8d6",
+          "grupa_id": "kluby:12603:16378:grupa a (eliminacje)",
+          "faza": "Grupa A (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/1013",
+            "id_zrodlowe": "/gracze/1013",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1013",
+                "nazwa": "Piechowicz Aleksander"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/55970",
+            "id_zrodlowe": "/gracze/55970",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/55970",
+                "nazwa": "Ejman Paweł"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/0 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:e67fa665e3c49e841513",
+          "grupa_id": "kluby:12603:16378:grupa a (eliminacje)",
+          "faza": "Grupa A (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/27048",
+            "id_zrodlowe": "/gracze/27048",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27048",
+                "nazwa": "Dul Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1013",
+            "id_zrodlowe": "/gracze/1013",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1013",
+                "nazwa": "Piechowicz Aleksander"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 10,
+              "b": 7
+            }
+          ],
+          "wynik": "3/4 4/2 10:7",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:35d310bafc569ac80fdd",
+          "grupa_id": "kluby:12603:16378:grupa b (eliminacje)",
+          "faza": "Grupa B (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/10219",
+            "id_zrodlowe": "/gracze/10219",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/10219",
+                "nazwa": "Flakiewicz Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1033",
+            "id_zrodlowe": "/gracze/1033",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1033",
+                "nazwa": "Mirski Michał"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/3 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:1bad509344efd210f0d1",
+          "grupa_id": "kluby:12603:16378:grupa b (eliminacje)",
+          "faza": "Grupa B (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/62466",
+            "id_zrodlowe": "/gracze/62466",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62466",
+                "nazwa": "Bartosiak Karol"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1033",
+            "id_zrodlowe": "/gracze/1033",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1033",
+                "nazwa": "Mirski Michał"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 10,
+              "b": 5
+            }
+          ],
+          "wynik": "4/1 3/4 10:5",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:e4dddb5d8b048238ffa5",
+          "grupa_id": "kluby:12603:16378:grupa b (eliminacje)",
+          "faza": "Grupa B (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/10219",
+            "id_zrodlowe": "/gracze/10219",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/10219",
+                "nazwa": "Flakiewicz Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62466",
+            "id_zrodlowe": "/gracze/62466",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62466",
+                "nazwa": "Bartosiak Karol"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/1 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:33adf3df8f8c13c3ba09",
+          "grupa_id": "kluby:12603:16378:grupa c (eliminacje)",
+          "faza": "Grupa C (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/1681",
+            "id_zrodlowe": "/gracze/1681",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1681",
+                "nazwa": "Sulej Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/2076",
+            "id_zrodlowe": "/gracze/2076",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/2076",
+                "nazwa": "Łobodziński Andrzej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/0 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:ffe2907d314789df6982",
+          "grupa_id": "kluby:12603:16378:grupa c (eliminacje)",
+          "faza": "Grupa C (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/27468",
+            "id_zrodlowe": "/gracze/27468",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27468",
+                "nazwa": "Wilk Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/2076",
+            "id_zrodlowe": "/gracze/2076",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/2076",
+                "nazwa": "Łobodziński Andrzej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/2 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:5b9bc2c642e0e6b373ed",
+          "grupa_id": "kluby:12603:16378:grupa c (eliminacje)",
+          "faza": "Grupa C (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/1681",
+            "id_zrodlowe": "/gracze/1681",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1681",
+                "nazwa": "Sulej Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/27468",
+            "id_zrodlowe": "/gracze/27468",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27468",
+                "nazwa": "Wilk Marek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 10,
+              "b": 7
+            }
+          ],
+          "wynik": "3/4 4/3 10/7",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:ea94ccafb82c17f6d717",
+          "grupa_id": "kluby:12603:16378:grupa d (eliminacje)",
+          "faza": "Grupa D (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/36133",
+            "id_zrodlowe": "/gracze/36133",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/36133",
+                "nazwa": "Chmielewski Marcel"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/17864",
+            "id_zrodlowe": "/gracze/17864",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/17864",
+                "nazwa": "Musiał Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 1/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:eea4bbf8e982b5b6565a",
+          "grupa_id": "kluby:12603:16378:grupa d (eliminacje)",
+          "faza": "Grupa D (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/35484",
+            "id_zrodlowe": "/gracze/35484",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35484",
+                "nazwa": "Rutkowski Daniel"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/17864",
+            "id_zrodlowe": "/gracze/17864",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/17864",
+                "nazwa": "Musiał Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/0 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:887367a988586f3e6f8b",
+          "grupa_id": "kluby:12603:16378:grupa d (eliminacje)",
+          "faza": "Grupa D (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/36133",
+            "id_zrodlowe": "/gracze/36133",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/36133",
+                "nazwa": "Chmielewski Marcel"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/35484",
+            "id_zrodlowe": "/gracze/35484",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35484",
+                "nazwa": "Rutkowski Daniel"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 1/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:4ba440ce6f88a96f1bbd",
+          "grupa_id": "kluby:12603:16378:grupa e (eliminacje)",
+          "faza": "Grupa E (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/36866",
+            "id_zrodlowe": "/gracze/36866",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/36866",
+                "nazwa": "Rutkowski Jakub"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/17415",
+            "id_zrodlowe": "/gracze/17415",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/17415",
+                "nazwa": "Ciski Andrzej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/1 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:840a50bdbfaeb4952113",
+          "grupa_id": "kluby:12603:16378:grupa e (eliminacje)",
+          "faza": "Grupa E (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/31391",
+            "id_zrodlowe": "/gracze/31391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/31391",
+                "nazwa": "Doliasz Franek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/17415",
+            "id_zrodlowe": "/gracze/17415",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/17415",
+                "nazwa": "Ciski Andrzej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/3 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:437c40900e23336f15f1",
+          "grupa_id": "kluby:12603:16378:grupa e (eliminacje)",
+          "faza": "Grupa E (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/36866",
+            "id_zrodlowe": "/gracze/36866",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/36866",
+                "nazwa": "Rutkowski Jakub"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/31391",
+            "id_zrodlowe": "/gracze/31391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/31391",
+                "nazwa": "Doliasz Franek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/2 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:86fb281ce5e8221b6f8e",
+          "grupa_id": "kluby:12603:16378:grupa f (eliminacje)",
+          "faza": "Grupa F (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60210",
+            "id_zrodlowe": "/gracze/60210",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60210",
+                "nazwa": "Dąbrówka Gabriel"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/55969",
+            "id_zrodlowe": "/gracze/55969",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/55969",
+                "nazwa": "Błaszczak Michał"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 2/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:07ff9e76a11cbcf99b25",
+          "grupa_id": "kluby:12603:16378:grupa f (eliminacje)",
+          "faza": "Grupa F (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/1035",
+            "id_zrodlowe": "/gracze/1035",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1035",
+                "nazwa": "Połeć Jarosław"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/55969",
+            "id_zrodlowe": "/gracze/55969",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/55969",
+                "nazwa": "Błaszczak Michał"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/1 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:9d9f808a1d4351fd0e57",
+          "grupa_id": "kluby:12603:16378:grupa f (eliminacje)",
+          "faza": "Grupa F (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60210",
+            "id_zrodlowe": "/gracze/60210",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60210",
+                "nazwa": "Dąbrówka Gabriel"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1035",
+            "id_zrodlowe": "/gracze/1035",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1035",
+                "nazwa": "Połeć Jarosław"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:7416d1dd56c3cb624524",
+          "grupa_id": "kluby:12603:16378:grupa g (eliminacje)",
+          "faza": "Grupa G (eliminacje)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/18889",
+            "id_zrodlowe": "/gracze/18889",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18889",
+                "nazwa": "Olęcki Bartosz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/37544",
+            "id_zrodlowe": "/gracze/37544",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37544",
+                "nazwa": "Zwierzchowski Adrian"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 3,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 3/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:23ff5fa39805e718525f",
+          "grupa_id": "kluby:12603:16378:grupa g (eliminacje)",
+          "faza": "Grupa G (eliminacje)",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/12447",
+            "id_zrodlowe": "/gracze/12447",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/12447",
+                "nazwa": "Moryc Jakub"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/37544",
+            "id_zrodlowe": "/gracze/37544",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37544",
+                "nazwa": "Zwierzchowski Adrian"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "wynik": "1/4 2/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:b1bc6571aa83a4c4c73c",
+          "grupa_id": "kluby:12603:16378:grupa g (eliminacje)",
+          "faza": "Grupa G (eliminacje)",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/18889",
+            "id_zrodlowe": "/gracze/18889",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18889",
+                "nazwa": "Olęcki Bartosz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/12447",
+            "id_zrodlowe": "/gracze/12447",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/12447",
+                "nazwa": "Moryc Jakub"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "wynik": "1/4 2/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:f9da9043b8f1f0376614",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/8566",
+            "id_zrodlowe": "/gracze/8566",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8566",
+                "nazwa": "Laskowski Dominik"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/12447",
+            "id_zrodlowe": "/gracze/12447",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/12447",
+                "nazwa": "Moryc Jakub"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/2 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:654dca87fa41e701d17a",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/1681",
+            "id_zrodlowe": "/gracze/1681",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1681",
+                "nazwa": "Sulej Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/35484",
+            "id_zrodlowe": "/gracze/35484",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35484",
+                "nazwa": "Rutkowski Daniel"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/2 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:b25b69e8e97ee7bbc59b",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27048",
+            "id_zrodlowe": "/gracze/27048",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27048",
+                "nazwa": "Dul Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1035",
+            "id_zrodlowe": "/gracze/1035",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1035",
+                "nazwa": "Połeć Jarosław"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/1 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:c1500d8aa81fd01e9547",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27468",
+            "id_zrodlowe": "/gracze/27468",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27468",
+                "nazwa": "Wilk Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/8723",
+            "id_zrodlowe": "/gracze/8723",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8723",
+                "nazwa": "Olejniczak Kamil"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 1/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:e0ef7052c079a747abfd",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/23623",
+            "id_zrodlowe": "/gracze/23623",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/23623",
+                "nazwa": "Petera Radosław"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1013",
+            "id_zrodlowe": "/gracze/1013",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1013",
+                "nazwa": "Piechowicz Aleksander"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/3 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:d791183ef2f8da2a2934",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/48880",
+            "id_zrodlowe": "/gracze/48880",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/48880",
+                "nazwa": "Pośpieszyński Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/37544",
+            "id_zrodlowe": "/gracze/37544",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37544",
+                "nazwa": "Zwierzchowski Adrian"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 2
+            }
+          ],
+          "wynik": "4/1 4/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:187b9e4b34bbfc9ac50d",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/10219",
+            "id_zrodlowe": "/gracze/10219",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/10219",
+                "nazwa": "Flakiewicz Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/36866",
+            "id_zrodlowe": "/gracze/36866",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/36866",
+                "nazwa": "Rutkowski Jakub"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/2 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:0075b2b4f2f0234d4686",
+          "grupa_id": "kluby:12603:16378:1/8 finalu",
+          "faza": "1/8 finału",
+          "runda": "1/8 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/31391",
+            "id_zrodlowe": "/gracze/31391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/31391",
+                "nazwa": "Doliasz Franek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/15364",
+            "id_zrodlowe": "/gracze/15364",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15364",
+                "nazwa": "Dombrowski Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/3 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:e0979b60128cfad10dc5",
+          "grupa_id": "kluby:12603:16378:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/8566",
+            "id_zrodlowe": "/gracze/8566",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8566",
+                "nazwa": "Laskowski Dominik"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/1681",
+            "id_zrodlowe": "/gracze/1681",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1681",
+                "nazwa": "Sulej Michał"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 2
+            }
+          ],
+          "wynik": "4/1 4/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:d8bb0d23eff02f7bb72e",
+          "grupa_id": "kluby:12603:16378:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27048",
+            "id_zrodlowe": "/gracze/27048",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27048",
+                "nazwa": "Dul Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/8723",
+            "id_zrodlowe": "/gracze/8723",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8723",
+                "nazwa": "Olejniczak Kamil"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:1bfd4a292fb1b888c3ee",
+          "grupa_id": "kluby:12603:16378:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/23623",
+            "id_zrodlowe": "/gracze/23623",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/23623",
+                "nazwa": "Petera Radosław"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/48880",
+            "id_zrodlowe": "/gracze/48880",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/48880",
+                "nazwa": "Pośpieszyński Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 6,
+              "b": 10
+            }
+          ],
+          "wynik": "4/2 2/4 6:10",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:d6fbe50ab0d18458f6f3",
+          "grupa_id": "kluby:12603:16378:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/10219",
+            "id_zrodlowe": "/gracze/10219",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/10219",
+                "nazwa": "Flakiewicz Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/31391",
+            "id_zrodlowe": "/gracze/31391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/31391",
+                "nazwa": "Doliasz Franek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 10,
+              "b": 3
+            }
+          ],
+          "wynik": "4/2 3/4 10:3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:47e0a6023a82b1aabe3b",
+          "grupa_id": "kluby:12603:16378:1/2 finalu",
+          "faza": "1/2 finału",
+          "runda": "1/2 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/8566",
+            "id_zrodlowe": "/gracze/8566",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8566",
+                "nazwa": "Laskowski Dominik"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/8723",
+            "id_zrodlowe": "/gracze/8723",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8723",
+                "nazwa": "Olejniczak Kamil"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 10,
+              "b": 8
+            }
+          ],
+          "wynik": "4/0 3/4 10/8",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:9bb0493be3fa021e0256",
+          "grupa_id": "kluby:12603:16378:1/2 finalu",
+          "faza": "1/2 finału",
+          "runda": "1/2 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/48880",
+            "id_zrodlowe": "/gracze/48880",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/48880",
+                "nazwa": "Pośpieszyński Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/10219",
+            "id_zrodlowe": "/gracze/10219",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/10219",
+                "nazwa": "Flakiewicz Marek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/3 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:9411653045540ec9f8f5",
+          "grupa_id": "kluby:12603:16378:final",
+          "faza": "finał",
+          "runda": "finał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/8566",
+            "id_zrodlowe": "/gracze/8566",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8566",
+                "nazwa": "Laskowski Dominik"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/48880",
+            "id_zrodlowe": "/gracze/48880",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/48880",
+                "nazwa": "Pośpieszyński Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 10,
+              "b": 8
+            }
+          ],
+          "wynik": "0/4 4/1 10/8",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        }
+      ],
+      "final_id": "kluby-mecz:9411653045540ec9f8f5",
+      "gotowy": true,
+      "uwagi": []
+    },
+    "kluby:12604": {
+      "id": "kluby:12604",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12604",
+      "nazwa": "Turniej Świąteczny",
+      "kategoria": "OPEN, KOBIETY OPEN",
+      "data_od": "2026-12-13",
+      "data_do": "2026-12-13",
+      "miasto": "Kielce",
+      "mecze": [
+        {
+          "id": "kluby-mecz:9d4d8936436a8830fb59",
+          "grupa_id": "kluby:12604:16379:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/5208",
+            "id_zrodlowe": "/gracze/5208",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5208",
+                "nazwa": "Garnuszek Paweł"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21427",
+            "id_zrodlowe": "/gracze/21427",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21427",
+                "nazwa": "Postrach Roman"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 2
+            }
+          ],
+          "wynik": "4/2 4/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:b2b52289a807a21aad59",
+          "grupa_id": "kluby:12604:16379:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/38748",
+            "id_zrodlowe": "/gracze/38748",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/38748",
+                "nazwa": "Niemczuk Filip"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21396",
+            "id_zrodlowe": "/gracze/21396",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21396",
+                "nazwa": "Pindral Szymon"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "1/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:9ba2c044beb65c8d4812",
+          "grupa_id": "kluby:12604:16379:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/5208",
+            "id_zrodlowe": "/gracze/5208",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5208",
+                "nazwa": "Garnuszek Paweł"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21396",
+            "id_zrodlowe": "/gracze/21396",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21396",
+                "nazwa": "Pindral Szymon"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:14d5fb84f24254b8137a",
+          "grupa_id": "kluby:12604:16379:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/38748",
+            "id_zrodlowe": "/gracze/38748",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/38748",
+                "nazwa": "Niemczuk Filip"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21427",
+            "id_zrodlowe": "/gracze/21427",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21427",
+                "nazwa": "Postrach Roman"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4 1/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:c5adc524646047158e06",
+          "grupa_id": "kluby:12604:16379:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/5208",
+            "id_zrodlowe": "/gracze/5208",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5208",
+                "nazwa": "Garnuszek Paweł"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/38748",
+            "id_zrodlowe": "/gracze/38748",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/38748",
+                "nazwa": "Niemczuk Filip"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/1 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:78c610fe085a8f61819c",
+          "grupa_id": "kluby:12604:16379:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21396",
+            "id_zrodlowe": "/gracze/21396",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21396",
+                "nazwa": "Pindral Szymon"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21427",
+            "id_zrodlowe": "/gracze/21427",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21427",
+                "nazwa": "Postrach Roman"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/1 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:06a49d0f1e070c0f9f20",
+          "grupa_id": "kluby:12604:16379:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21052",
+            "id_zrodlowe": "/gracze/21052",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21052",
+                "nazwa": "Grzyb Andrzej"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21389",
+            "id_zrodlowe": "/gracze/21389",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21389",
+                "nazwa": "Krześniak Grzegorz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/1 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:2f8a8f7034bf661dd214",
+          "grupa_id": "kluby:12604:16379:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21417",
+            "id_zrodlowe": "/gracze/21417",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21417",
+                "nazwa": "Szałas Arkadiusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21419",
+            "id_zrodlowe": "/gracze/21419",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21419",
+                "nazwa": "Wojtyniak Marek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 0
+            }
+          ],
+          "wynik": "4/1 2/4 1/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:6f5782056e4bbbade8db",
+          "grupa_id": "kluby:12604:16379:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21052",
+            "id_zrodlowe": "/gracze/21052",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21052",
+                "nazwa": "Grzyb Andrzej"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21419",
+            "id_zrodlowe": "/gracze/21419",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21419",
+                "nazwa": "Wojtyniak Marek"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/1 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:707696ce9c5ee306778b",
+          "grupa_id": "kluby:12604:16379:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21417",
+            "id_zrodlowe": "/gracze/21417",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21417",
+                "nazwa": "Szałas Arkadiusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21389",
+            "id_zrodlowe": "/gracze/21389",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21389",
+                "nazwa": "Krześniak Grzegorz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/2 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:b0f64fe7704a327e6cb7",
+          "grupa_id": "kluby:12604:16379:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21052",
+            "id_zrodlowe": "/gracze/21052",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21052",
+                "nazwa": "Grzyb Andrzej"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21417",
+            "id_zrodlowe": "/gracze/21417",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21417",
+                "nazwa": "Szałas Arkadiusz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/3 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:2c804f8d3e8aa2b4d289",
+          "grupa_id": "kluby:12604:16379:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21419",
+            "id_zrodlowe": "/gracze/21419",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21419",
+                "nazwa": "Wojtyniak Marek"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21389",
+            "id_zrodlowe": "/gracze/21389",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21389",
+                "nazwa": "Krześniak Grzegorz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 1
+            },
+            {
+              "a": 4,
+              "b": 3
+            }
+          ],
+          "wynik": "4/1 4/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:7e9e59a53c0b457daaaa",
+          "grupa_id": "kluby:12604:16379:grupa c",
+          "faza": "Grupa C",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21429",
+            "id_zrodlowe": "/gracze/21429",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21429",
+                "nazwa": "Kot Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/38319",
+            "id_zrodlowe": "/gracze/38319",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/38319",
+                "nazwa": "Garnuszek Karol"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "wynik": "3/4 2/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:f4d0e6b64d28094da360",
+          "grupa_id": "kluby:12604:16379:grupa c",
+          "faza": "Grupa C",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/26304",
+            "id_zrodlowe": "/gracze/26304",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/26304",
+                "nazwa": "Olejarz Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/38319",
+            "id_zrodlowe": "/gracze/38319",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/38319",
+                "nazwa": "Garnuszek Karol"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:06405d3fc3a4fe2d444e",
+          "grupa_id": "kluby:12604:16379:grupa c",
+          "faza": "Grupa C",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21429",
+            "id_zrodlowe": "/gracze/21429",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21429",
+                "nazwa": "Kot Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/26304",
+            "id_zrodlowe": "/gracze/26304",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/26304",
+                "nazwa": "Olejarz Michał"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4 2/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:c6cabd8b32059e243269",
+          "grupa_id": "kluby:12604:16379:grupa d",
+          "faza": "Grupa D",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/27182",
+            "id_zrodlowe": "/gracze/27182",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27182",
+                "nazwa": "Kukla Karol"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21420",
+            "id_zrodlowe": "/gracze/21420",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21420",
+                "nazwa": "Wolak Maciej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 4,
+              "b": 0
+            }
+          ],
+          "wynik": "4/3 4/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:f40791bf5e0ecd217281",
+          "grupa_id": "kluby:12604:16379:grupa d",
+          "faza": "Grupa D",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/21036",
+            "id_zrodlowe": "/gracze/21036",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21036",
+                "nazwa": "Gołębiowski Daniel"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21420",
+            "id_zrodlowe": "/gracze/21420",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21420",
+                "nazwa": "Wolak Maciej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 2
+            }
+          ],
+          "wynik": "4/0 4/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:5b2d5fb5f8e98c7eb499",
+          "grupa_id": "kluby:12604:16379:grupa d",
+          "faza": "Grupa D",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/27182",
+            "id_zrodlowe": "/gracze/27182",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27182",
+                "nazwa": "Kukla Karol"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21036",
+            "id_zrodlowe": "/gracze/21036",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21036",
+                "nazwa": "Gołębiowski Daniel"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            },
+            {
+              "a": 4,
+              "b": 2
+            },
+            {
+              "a": 0,
+              "b": 1
+            }
+          ],
+          "wynik": "3/4 4/2 0/1",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:47515e4b8a8a998f6d64",
+          "grupa_id": "kluby:12604:16379:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/38319",
+            "id_zrodlowe": "/gracze/38319",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/38319",
+                "nazwa": "Garnuszek Karol"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/27182",
+            "id_zrodlowe": "/gracze/27182",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27182",
+                "nazwa": "Kukla Karol"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 4
+            },
+            {
+              "a": 4,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 10
+            }
+          ],
+          "wynik": "1/4 4/3 6/10",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:42f3512f3c9df67b721b",
+          "grupa_id": "kluby:12604:16379:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/26304",
+            "id_zrodlowe": "/gracze/26304",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/26304",
+                "nazwa": "Olejarz Michał"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21052",
+            "id_zrodlowe": "/gracze/21052",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21052",
+                "nazwa": "Grzyb Andrzej"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4 1/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:71bca30486a5aedb11d6",
+          "grupa_id": "kluby:12604:16379:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/21396",
+            "id_zrodlowe": "/gracze/21396",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21396",
+                "nazwa": "Pindral Szymon"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21417",
+            "id_zrodlowe": "/gracze/21417",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21417",
+                "nazwa": "Szałas Arkadiusz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 2
+            }
+          ],
+          "wynik": "4/0 4/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:f52ac7276c50b1f4bddb",
+          "grupa_id": "kluby:12604:16379:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/5208",
+            "id_zrodlowe": "/gracze/5208",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5208",
+                "nazwa": "Garnuszek Paweł"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21036",
+            "id_zrodlowe": "/gracze/21036",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21036",
+                "nazwa": "Gołębiowski Daniel"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:b14eee2a3990221602fc",
+          "grupa_id": "kluby:12604:16379:1/2 finalu",
+          "faza": "1/2 finału",
+          "runda": "1/2 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27182",
+            "id_zrodlowe": "/gracze/27182",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27182",
+                "nazwa": "Kukla Karol"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21052",
+            "id_zrodlowe": "/gracze/21052",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21052",
+                "nazwa": "Grzyb Andrzej"
+              }
+            ]
+          },
+          "sety": [],
+          "wynik": "",
+          "walkower": false,
+          "zwyciezca": null,
+          "zakonczony": false,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:4928628285672246efa5",
+          "grupa_id": "kluby:12604:16379:1/2 finalu",
+          "faza": "1/2 finału",
+          "runda": "1/2 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/21396",
+            "id_zrodlowe": "/gracze/21396",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21396",
+                "nazwa": "Pindral Szymon"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/21036",
+            "id_zrodlowe": "/gracze/21036",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21036",
+                "nazwa": "Gołębiowski Daniel"
+              }
+            ]
+          },
+          "sety": [],
+          "wynik": "",
+          "walkower": false,
+          "zwyciezca": null,
+          "zakonczony": false,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN"
+        },
+        {
+          "id": "kluby-mecz:bef6a2298b23339b6eb6",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/34612",
+            "id_zrodlowe": "/gracze/34612",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/34612",
+                "nazwa": "Agnieszka Jedlikowska"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60800",
+            "id_zrodlowe": "/gracze/60800",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60800",
+                "nazwa": "Katarzyna Pindral"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:aa2c831c853691cf84e6",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60883",
+            "id_zrodlowe": "/gracze/60883",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60883",
+                "nazwa": "Dorota Ciołak"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60834",
+            "id_zrodlowe": "/gracze/60834",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60834",
+                "nazwa": "Grabowska Małgorzata"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:e2bb1ad4b44c63052918",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/34612",
+            "id_zrodlowe": "/gracze/34612",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/34612",
+                "nazwa": "Agnieszka Jedlikowska"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60834",
+            "id_zrodlowe": "/gracze/60834",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60834",
+                "nazwa": "Grabowska Małgorzata"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:0fba4b9d717eb112b3dd",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60883",
+            "id_zrodlowe": "/gracze/60883",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60883",
+                "nazwa": "Dorota Ciołak"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/5639",
+            "id_zrodlowe": "/gracze/5639",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5639",
+                "nazwa": "Gałuszka-Garnuszek Joanna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:73e1ad4f529e21a6d6b4",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/34612",
+            "id_zrodlowe": "/gracze/34612",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/34612",
+                "nazwa": "Agnieszka Jedlikowska"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/5639",
+            "id_zrodlowe": "/gracze/5639",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5639",
+                "nazwa": "Gałuszka-Garnuszek Joanna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:5623289daabc61440a77",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60834",
+            "id_zrodlowe": "/gracze/60834",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60834",
+                "nazwa": "Grabowska Małgorzata"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60800",
+            "id_zrodlowe": "/gracze/60800",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60800",
+                "nazwa": "Katarzyna Pindral"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/0 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:52150243650b44eee2fa",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 4",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60883",
+            "id_zrodlowe": "/gracze/60883",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60883",
+                "nazwa": "Dorota Ciołak"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60800",
+            "id_zrodlowe": "/gracze/60800",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60800",
+                "nazwa": "Katarzyna Pindral"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "1/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:211703d8756584232f09",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 4",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/5639",
+            "id_zrodlowe": "/gracze/5639",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5639",
+                "nazwa": "Gałuszka-Garnuszek Joanna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60834",
+            "id_zrodlowe": "/gracze/60834",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60834",
+                "nazwa": "Grabowska Małgorzata"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            },
+            {
+              "a": 1,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4 1/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:e54c0e8e781c6b918626",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 5",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/34612",
+            "id_zrodlowe": "/gracze/34612",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/34612",
+                "nazwa": "Agnieszka Jedlikowska"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60883",
+            "id_zrodlowe": "/gracze/60883",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60883",
+                "nazwa": "Dorota Ciołak"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 4
+            },
+            {
+              "a": 0,
+              "b": 4
+            }
+          ],
+          "wynik": "0/4 0/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:91818a9d0d1453c1eab2",
+          "grupa_id": "kluby:12604:16380:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 5",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/5639",
+            "id_zrodlowe": "/gracze/5639",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/5639",
+                "nazwa": "Gałuszka-Garnuszek Joanna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/60800",
+            "id_zrodlowe": "/gracze/60800",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60800",
+                "nazwa": "Katarzyna Pindral"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 0
+            },
+            {
+              "a": 4,
+              "b": 1
+            }
+          ],
+          "wynik": "4/0 4/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        }
+      ],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "OPEN: Brak części rozegranych meczów lub wyników",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ]
     }
   }
