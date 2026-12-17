@@ -1,66 +1,48 @@
 {
-  "generated_at": "2026-12-16T03:47:25.827840+00:00",
+  "generated_at": "2026-12-17T19:38:26.472044+00:00",
   "attempted": 84,
   "errors": [
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-wieczorny-turniej-w-arenie-tenisa-2026-5687",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iii-2026-5682",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-w-rakietmanii-2026-5709",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-v-2026-5645",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5667",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-start-lodz-cup-2026-5697",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-baltic-tennis-club-kolobrzeg-sunday-tour-2026-5726",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-start-lodz-cup-2026-5696",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5759",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-o-puchar-olszynki-grochowskiej-2026-5666",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-start-lodz-cup-2026-5695",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801",
@@ -68,74 +50,22 @@
       "error": "HTTPError"
     },
     {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-grand-prix-spin-u-iii-2026-5634",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-grand-prix-spin-u-iii-2026-5635",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-jesienne-mistrzostwa-omega-sport-2026-5654",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-klubu-perla-2026-5724",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienne-mistrzostwa-omega-sport-2026-5653",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-o-puchar-klubu-perla-2026-5723",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5767",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-mistrzostwa-prestige-court-2026-5765",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-mistrzostwa-prestige-court-2026-5766",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5768",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5769",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-omega-sport-2026-5764",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5773",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112",
@@ -143,29 +73,21 @@
       "error": "RuntimeError"
     },
     {
+      "url": "https://kluby.org/turnieje/12371",
+      "source": "Kluby.org",
+      "error": "ConnectionError"
+    },
+    {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-v-2026-5679",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-turniej-o-puchar-zakonczenia-sezonu-2026-5775",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://cuply.pl/turnieje/cuply-challenger-gorzow-1312-do-40-ntrp",
@@ -175,56 +97,24 @@
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631",
       "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5737",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5738",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienne-mistrzostwa-warszawy-2026-5755",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-lodzi-2026-5699",
       "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771",
-      "source": "PLT",
-      "error": "ValueError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-silesia-bytom-cup-ii-2026-5770",
-      "source": "PLT",
-      "error": "ValueError"
+      "error": "ValueError",
+      "message": "Nieprawidłowa odpowiedź PLT"
     }
   ],
-  "ready": 366,
-  "needs_review": 209,
+  "ready": 377,
+  "needs_review": 208,
   "awaiting_adapter": {
     "TKKF Skanda": 1
   },

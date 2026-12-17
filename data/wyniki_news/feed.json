@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T03:47:25.827840+00:00",
+  "generated_at": "2026-12-17T19:38:26.472044+00:00",
   "run_date": "2026-12-14",
   "cutoff_exclusive": "2026-07-01",
   "weekend_start": "2026-12-11",
@@ -9244,23 +9244,6 @@
       "fingerprint": "caf1f8dc9530c7d9503dce2b46cd08b1b3186469992a14549fa95fbf5f2ba69b"
     },
     {
-      "id": "plt:5678",
-      "title": "Trzebownisko: Mateusz Łach triumfuje w turnieju Teho Cup IV 2026",
-      "content": "<p>W dniu 28 listopada 2026 w miejscowości Trzebownisko rozegrano turniej <em>„Teho Cup IV 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Mateusz Łach</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Różycki 4:2, 4:1<br>\n<strong>Mateusz Łach</strong> – Maciej Wójcik 4:0, 4:0 (walkower)<br>\n<strong>Mateusz Różycki</strong> – Maciej Wójcik 4:0, 4:0 (walkower)</p>\n<h2>Grupa B</h2>\n<p><strong>Damian Gumieniak</strong> – Dominik Bolka 4:0, 4:0<br>\n<strong>Damian Gumieniak</strong> – Mateusz Żak 4:1, 4:1<br>\nDominik Bolka – <strong>Mateusz Żak</strong> 1:4, 1:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Żak 4:1, 4:0<br>\nDamian Gumieniak – <strong>Mateusz Różycki</strong> 0:4, 2:4</p>\n<h2>FINAŁ</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Różycki 4:2, 4:3</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678/wyniki\">PLT — wyniki turnieju</a>.</p>",
-      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678/wyniki",
-      "source": "PLT",
-      "date_start": "2026-11-28",
-      "date_end": "2026-11-28",
-      "ready": true,
-      "issues": [],
-      "voivodeship": "",
-      "cycle": "PLT",
-      "tags": [
-        "Polska Liga Tenisa"
-      ],
-      "fingerprint": "6d8e3c327df93a6e103e68ad669f9de3ffa26b159dde340380345faa5df0992a"
-    },
-    {
       "id": "plt:5709",
       "title": "Jesienny Turniej w Rakietmanii 2026 — wyniki (2026-11-28)",
       "content": "<p>W dniu 28 listopada 2026 w miejscowości Lublin rozegrano turniej <em>„Jesienny Turniej w Rakietmanii 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Paweł Rozwadowski – <strong>Karol Marosz</strong> 2:4, 4:2, 8:10<br>\nPatryk Sadowski – <strong>Damian Chabrowski</strong> 1:4, 1:4<br>\n<strong>Paweł Rozwadowski</strong> – Nikodem Janus 4:0, 4:0<br>\n<strong>Karol Marosz</strong> – Patryk Sadowski 4:3, 4:1<br>\n<strong>Damian Chabrowski</strong> – Nikodem Janus 4:0, 4:1<br>\n<strong>Paweł Rozwadowski</strong> – Patryk Sadowski 4:2, 4:3<br>\n<strong>Karol Marosz</strong> – Nikodem Janus 4:0, 4:0<br>\n<strong>Paweł Rozwadowski</strong> – Damian Chabrowski 0:4, 4:3, 10:5<br>\n<strong>Patryk Sadowski</strong> – Nikodem Janus 4:0, 4:1<br>\n<strong>Karol Marosz</strong> – Damian Chabrowski 4:3, 4:0</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienny-turniej-w-rakietmanii-2026-5709/wyniki\">PLT — wyniki turnieju</a>.</p>",
@@ -9377,6 +9360,23 @@
         "Polska Liga Tenisa"
       ],
       "fingerprint": "0aec853f64e4e27b3861d8cb3a21826a24be40a0575e7b080d9bb7d065767775"
+    },
+    {
+      "id": "plt:5678",
+      "title": "Trzebownisko: Mateusz Łach triumfuje w turnieju Teho Cup IV 2026",
+      "content": "<p>W dniu 29 listopada 2026 w miejscowości Trzebownisko rozegrano turniej <em>„Teho Cup IV 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Mateusz Łach</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Różycki 4:2, 4:1<br>\n<strong>Mateusz Łach</strong> – Maciej Wójcik 4:0, 4:0 (walkower)<br>\n<strong>Mateusz Różycki</strong> – Maciej Wójcik 4:0, 4:0 (walkower)</p>\n<h2>Grupa B</h2>\n<p><strong>Damian Gumieniak</strong> – Dominik Bolka 4:0, 4:0<br>\n<strong>Damian Gumieniak</strong> – Mateusz Żak 4:1, 4:1<br>\nDominik Bolka – <strong>Mateusz Żak</strong> 1:4, 1:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Żak 4:1, 4:0<br>\nDamian Gumieniak – <strong>Mateusz Różycki</strong> 0:4, 2:4</p>\n<h2>FINAŁ</h2>\n<p><strong>Mateusz Łach</strong> – Mateusz Różycki 4:2, 4:3</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-iv-2026-5678/wyniki",
+      "source": "PLT",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "b6af297d11ccbeddf960c0bb78d41377d91eeb50bde3422d876a5a417ce9e8dc"
     },
     {
       "id": "pzt:90BEF6A3-95D9-4EDC-8F2B-F026D634350F",
@@ -9744,7 +9744,7 @@
     {
       "id": "plt:5751",
       "title": "Sobota k. Poznania: Dawid Piróg triumfuje w turnieju PUCHAR PLT. Otwarte Jesienne Mistrzostwa Soboty 2026",
-      "content": "<p>W dniu 6 grudnia 2026 w miejscowości Sobota k. Poznania rozegrano turniej <em>„PUCHAR PLT. Otwarte Jesienne Mistrzostwa Soboty 2026”</em> w kategorii Puchar PLT. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Dawid Piróg</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Marcin Żak</strong> – Ksenia Gwizdowska 4:0, 4:1<br>\nDawid Oszmałek – <strong>Piotr Kowalczyk</strong> 2:4, 4:1, 4:10<br>\n<strong>Marcin Żak</strong> – Dawid Oszmałek 4:0, 4:0<br>\nKsenia Gwizdowska – <strong>Piotr Kowalczyk</strong> 1:4, 1:4<br>\n<strong>Marcin Żak</strong> – Piotr Kowalczyk 4:1, 4:2<br>\n<strong>Ksenia Gwizdowska</strong> – Dawid Oszmałek 4:3, 4:2</p>\n<h2>Grupa B</h2>\n<p><strong>Maciej Troszczyński</strong> – Bartosz Dziubański 4:1, 4:0<br>\n<strong>Adrian Wiśniewski</strong> – Konstanty Nowicki 4:2, 4:2<br>\n<strong>Maciej Troszczyński</strong> – Adrian Wiśniewski 4:1, 4:1<br>\n<strong>Bartosz Dziubański</strong> – Konstanty Nowicki 4:2, 4:0<br>\n<strong>Maciej Troszczyński</strong> – Konstanty Nowicki 4:0, 4:0<br>\n<strong>Bartosz Dziubański</strong> – Adrian Wiśniewski 4:1, 4:1</p>\n<h2>Grupa C</h2>\n<p><strong>Grzegorz Huber</strong> – Sławomir Wrzeszcz 4:1, 4:0<br>\n<strong>Kamil Rola</strong> – Antoni Kiernikowski 4:1, 4:3<br>\n<strong>Grzegorz Huber</strong> – Kamil Rola 4:1, 4:1<br>\n<strong>Sławomir Wrzeszcz</strong> – Antoni Kiernikowski 4:2, 4:2<br>\n<strong>Grzegorz Huber</strong> – Antoni Kiernikowski 4:0, 4:0<br>\n<strong>Sławomir Wrzeszcz</strong> – Kamil Rola 4:2, 4:1</p>\n<h2>Grupa D</h2>\n<p><strong>Dawid Piróg</strong> – Paweł Jasiński 4:0, 4:1<br>\nMarcel Misiak – <strong>Dariusz Dembiński</strong> 2:4, 2:4<br>\n<strong>Dawid Piróg</strong> – Marcel Misiak 4:0, 4:0<br>\nPaweł Jasiński – <strong>Dariusz Dembiński</strong> 2:4, 2:4<br>\n<strong>Dawid Piróg</strong> – Dariusz Dembiński 4:3, 4:0<br>\n<strong>Paweł Jasiński</strong> – Marcel Misiak 2:4, 4:1, 10:5</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Marcin Żak</strong> – Bartosz Dziubański 4:2, 4:1<br>\n<strong>Grzegorz Huber</strong> – Dariusz Dembiński 4:2, 4:1<br>\n<strong>Maciej Troszczyński</strong> – Piotr Kowalczyk 4:2, 3:4, 10:5<br>\n<strong>Dawid Piróg</strong> – Sławomir Wrzeszcz 4:1, 4:3</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Marcin Żak</strong> – Grzegorz Huber 4:3, 2:4, 10:6<br>\nMaciej Troszczyński – <strong>Dawid Piróg</strong> 1:4, 4:1, 6:10</p>\n<h2>FINAŁ</h2>\n<p>Marcin Żak – <strong>Dawid Piróg</strong> 3:4, 0:4</p>\n<h2>Mecz o 3. miejsce</h2>\n<p>Grzegorz Huber – <strong>Maciej Troszczyński</strong> 0:4, 4:0, 6:10</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "content": "<p>W dniu 6 grudnia 2026 w miejscowości Sobota k. Poznania rozegrano turniej <em>„PUCHAR PLT. Otwarte Jesienne Mistrzostwa Soboty 2026”</em> w kategorii Puchar PLT. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Dawid Piróg</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Marcin Żak</strong> – Ksenia Gwizdowska 4:0, 4:1<br>\nDawid Oszmałek – <strong>Piotr Kowalczyk</strong> 2:4, 4:1, 4:10<br>\n<strong>Marcin Żak</strong> – Dawid Oszmałek 4:0, 4:0<br>\nKsenia Gwizdowska – <strong>Piotr Kowalczyk</strong> 1:4, 1:4<br>\n<strong>Marcin Żak</strong> – Piotr Kowalczyk 4:1, 4:2<br>\n<strong>Ksenia Gwizdowska</strong> – Dawid Oszmałek 4:3, 4:2</p>\n<h2>Grupa B</h2>\n<p><strong>Maciej Troszczyński</strong> – Bartosz Dziubański 4:1, 4:0<br>\n<strong>Adrian Wiśniewski</strong> – Konstanty Nowicki 4:2, 0:4, 10:4<br>\n<strong>Maciej Troszczyński</strong> – Adrian Wiśniewski 4:1, 4:1<br>\n<strong>Bartosz Dziubański</strong> – Konstanty Nowicki 4:2, 4:0<br>\n<strong>Maciej Troszczyński</strong> – Konstanty Nowicki 4:0, 4:0<br>\n<strong>Bartosz Dziubański</strong> – Adrian Wiśniewski 4:1, 4:1</p>\n<h2>Grupa C</h2>\n<p><strong>Grzegorz Huber</strong> – Sławomir Wrzeszcz 4:1, 4:0<br>\n<strong>Kamil Rola</strong> – Antoni Kiernikowski 4:1, 4:3<br>\n<strong>Grzegorz Huber</strong> – Kamil Rola 4:1, 4:1<br>\n<strong>Sławomir Wrzeszcz</strong> – Antoni Kiernikowski 4:2, 4:2<br>\n<strong>Grzegorz Huber</strong> – Antoni Kiernikowski 4:0, 4:0<br>\n<strong>Sławomir Wrzeszcz</strong> – Kamil Rola 4:2, 4:1</p>\n<h2>Grupa D</h2>\n<p><strong>Dawid Piróg</strong> – Paweł Jasiński 4:0, 4:1<br>\nMarcel Misiak – <strong>Dariusz Dembiński</strong> 2:4, 2:4<br>\n<strong>Dawid Piróg</strong> – Marcel Misiak 4:0, 4:0<br>\nPaweł Jasiński – <strong>Dariusz Dembiński</strong> 2:4, 2:4<br>\n<strong>Dawid Piróg</strong> – Dariusz Dembiński 4:3, 4:0<br>\n<strong>Paweł Jasiński</strong> – Marcel Misiak 2:4, 4:1, 10:5</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Marcin Żak</strong> – Bartosz Dziubański 4:2, 4:1<br>\n<strong>Grzegorz Huber</strong> – Dariusz Dembiński 4:2, 4:1<br>\n<strong>Maciej Troszczyński</strong> – Piotr Kowalczyk 4:2, 3:4, 10:5<br>\n<strong>Dawid Piróg</strong> – Sławomir Wrzeszcz 4:1, 4:3</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Marcin Żak</strong> – Grzegorz Huber 4:3, 2:4, 10:6<br>\nMaciej Troszczyński – <strong>Dawid Piróg</strong> 1:4, 4:1, 6:10</p>\n<h2>FINAŁ</h2>\n<p>Marcin Żak – <strong>Dawid Piróg</strong> 3:4, 0:4</p>\n<h2>Mecz o 3. miejsce</h2>\n<p>Grzegorz Huber – <strong>Maciej Troszczyński</strong> 0:4, 4:0, 6:10</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751/wyniki\">PLT — wyniki turnieju</a>.</p>",
       "source_url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751/wyniki",
       "source": "PLT",
       "date_start": "2026-12-06",
@@ -9756,7 +9756,7 @@
       "tags": [
         "Polska Liga Tenisa"
       ],
-      "fingerprint": "5192d3984b6896e2f3dbc2e91cc18680abfa7c3334b586eefd009fac0a32a0cf"
+      "fingerprint": "7bafb82108c0b1187f78b850588cd7c735b45d780628d168a681813e876081ef"
     },
     {
       "id": "plt:5764",
@@ -10014,6 +10014,23 @@
       "fingerprint": "e22e914b9a59d9322f59490be734025afe9b6a7cdb1a6555fa0fb17f577753ba"
     },
     {
+      "id": "plt:5722",
+      "title": "Otwarte Jesienne Mistrzostwa Opolszczyzny 2026 — wyniki (2026-12-12)",
+      "content": "<p>W dniu 12 grudnia 2026 w miejscowości Zawada k. Opola rozegrano turniej <em>„Otwarte Jesienne Mistrzostwa Opolszczyzny 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Jakub Kania</strong> – Sławomir Głuszek 4:2, 4:2<br>\nIgor Gośko – <strong>Kamil Gmyrek</strong> 1:4, 1:4<br>\nJakub Kania – <strong>Marcin Wilk</strong> 0:4, 4:0, 6:10<br>\nSławomir Głuszek – <strong>Igor Gośko</strong> 1:4, 0:4<br>\nKamil Gmyrek – <strong>Marcin Wilk</strong> 1:4, 1:4<br>\nJakub Kania – <strong>Igor Gośko</strong> 0:4, 4:0, 11:13<br>\nSławomir Głuszek – <strong>Marcin Wilk</strong> 3:4, 4:1, 7:10<br>\nJakub Kania – <strong>Kamil Gmyrek</strong> 1:4, 0:4<br>\n<strong>Igor Gośko</strong> – Marcin Wilk 3:4, 4:2, 10:5<br>\nSławomir Głuszek – <strong>Kamil Gmyrek</strong> 1:4, 1:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-12",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "opolskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "9bb37d988fe071822be8f5bbb175901ad641b6bbf0ff06935f9666aaa73d8aef"
+    },
+    {
       "id": "kluby:12095",
       "title": "Warszawa: Jabłońska Joanna, Szwarc Anita triumfują w turnieju Debel Kobiet 35+ Zima z WARS-em 2026/27",
       "content": "<p>W dniu 13 grudnia 2026 na obiekcie TKKF Wars, Warszawa (Warszawa) rozegrano turniej <em>„Debel Kobiet 35+ Zima z WARS-em 2026/27”</em> w kategorii DEBEL KOBIETY. W turnieju triumfuje para <strong>Jabłońska Joanna, Szwarc Anita</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Katarzyna Wardyńska, Fabjaniak Katarzyna</strong> – Korzeluch Agnieszka, Zawadzka Aneta 6/0<br>\n<strong>Jabłońska Joanna, Szwarc Anita</strong> – Kozłowska Anna, Agata Krzemien 6/2<br>\nKatarzyna Wardyńska, Fabjaniak Katarzyna – <strong>Kozłowska Anna, Agata Krzemien</strong> 2/6<br>\n<strong>Jabłońska Joanna, Szwarc Anita</strong> – Korzeluch Agnieszka, Zawadzka Aneta 6/0<br>\nKatarzyna Wardyńska, Fabjaniak Katarzyna – <strong>Jabłońska Joanna, Szwarc Anita</strong> 3/6<br>\n<strong>Kozłowska Anna, Agata Krzemien</strong> – Korzeluch Agnieszka, Zawadzka Aneta 6/2</p>\n<h2>Grupa B</h2>\n<p><strong>Zachwiej Paulina, Kot Agnieszka</strong> – Witka-Dzierżko Patrycja, Załęcka Paulina 6/2<br>\nMelanie Di Marco, Gruszczyńska Magdalena – <strong>Zdanowicz Iwona, Kabulska Agnieszka</strong> 0/6<br>\n<strong>Zachwiej Paulina, Kot Agnieszka</strong> – Zdanowicz Iwona, Kabulska Agnieszka 7/6<br>\nMelanie Di Marco, Gruszczyńska Magdalena – <strong>Witka-Dzierżko Patrycja, Załęcka Paulina</strong> 3/6<br>\n<strong>Zachwiej Paulina, Kot Agnieszka</strong> – Melanie Di Marco, Gruszczyńska Magdalena 6/0<br>\n<strong>Zdanowicz Iwona, Kabulska Agnieszka</strong> – Witka-Dzierżko Patrycja, Załęcka Paulina 6/3</p>\n<h2>Grupa C</h2>\n<p><strong>Krzyżanowska Kasia, Plecińska Katarzyna</strong> – Kosakowska Izabela, Mąkosa Martyna 6/2 6/2</p>\n<h2>1/4 finału</h2>\n<p><strong>Jabłońska Joanna, Szwarc Anita</strong> – Witka-Dzierżko Patrycja, Załęcka Paulina 6/2<br>\nKorzeluch Agnieszka, Zawadzka Aneta – <strong>Zdanowicz Iwona, Kabulska Agnieszka</strong> 1/6<br>\n<strong>Kozłowska Anna, Agata Krzemien</strong> – Melanie Di Marco, Gruszczyńska Magdalena 6/0<br>\n<strong>Katarzyna Wardyńska, Fabjaniak Katarzyna</strong> – Zachwiej Paulina, Kot Agnieszka 7/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Jabłońska Joanna, Szwarc Anita</strong> – Zdanowicz Iwona, Kabulska Agnieszka 7/5<br>\nKozłowska Anna, Agata Krzemien – <strong>Katarzyna Wardyńska, Fabjaniak Katarzyna</strong> 3/6</p>\n<h2>finał</h2>\n<p><strong>Jabłońska Joanna, Szwarc Anita</strong> – Katarzyna Wardyńska, Fabjaniak Katarzyna 6/3</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12095\">Kluby.org — wyniki turnieju</a>.</p>",
@@ -10030,21 +10047,18 @@
     },
     {
       "id": "kluby:12548",
-      "title": "Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka — wyniki (2026-12-13)",
-      "content": "<p>W dniu 13 grudnia 2026 na obiekcie Klub Sportowy Masters, Mińsk Mazowiecki (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka”</em> w kategorii OPEN. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12548\">Kluby.org — wyniki turnieju</a>.</p>",
+      "title": "Mińsk Mazowiecki: Paczkowski Jakub triumfuje w turnieju Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie Klub Sportowy Masters, Mińsk Mazowiecki (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Tenisa o Puchar RDF Ostrołęka”</em> w kategorii OPEN. W turnieju triumfuje <strong>Paczkowski Jakub</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Wiśniewski Rafał</strong> – Kalinowski Dariusz 9/2<br>\nPopis Patryk – <strong>Kalinowski Dariusz</strong> 4/9<br>\n<strong>Wiśniewski Rafał</strong> – Popis Patryk 9/3</p>\n<h2>Grupa B</h2>\n<p><strong>Kielak Jan</strong> – Pańkowski Staś 6/0<br>\nKrólak Oskar – <strong>Barwikowski Marcin</strong> 1/6<br>\nKielak Jan – <strong>Barwikowski Marcin</strong> 3/6<br>\n<strong>Królak Oskar</strong> – Pańkowski Staś 6/2<br>\n<strong>Kielak Jan</strong> – Królak Oskar 7/5<br>\n<strong>Barwikowski Marcin</strong> – Pańkowski Staś 6/1</p>\n<h2>Grupa C</h2>\n<p>Olędzka Gabriela – <strong>Shafran Oleksandr</strong> 3/9<br>\n<strong>Nawrocki-Woźniak Ryszard</strong> – Shafran Oleksandr 9/3<br>\nOlędzka Gabriela – <strong>Nawrocki-Woźniak Ryszard</strong> 4/9</p>\n<h2>Grupa D</h2>\n<p>Gajda Ksawery – <strong>Paczkowski Jakub</strong> 3/9<br>\nHys Bartek – <strong>Paczkowski Jakub</strong> 3/9<br>\n<strong>Gajda Ksawery</strong> – Hys Bartek 9/8</p>\n<h2>1/4 finału</h2>\n<p><strong>Paczkowski Jakub</strong> – Shafran Oleksandr 6/1<br>\n<strong>Kielak Jan</strong> – Wiśniewski Rafał 6/3<br>\n<strong>Nawrocki-Woźniak Ryszard</strong> – Gajda Ksawery 6/1<br>\nKalinowski Dariusz – <strong>Barwikowski Marcin</strong> 3/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Paczkowski Jakub</strong> – Kielak Jan 6/4<br>\n<strong>Nawrocki-Woźniak Ryszard</strong> – Barwikowski Marcin 6/3</p>\n<h2>finał</h2>\n<p><strong>Paczkowski Jakub</strong> – Nawrocki-Woźniak Ryszard 6/3</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12548\">Kluby.org — wyniki turnieju</a>.</p>",
       "source_url": "https://kluby.org/turnieje/12548",
       "source": "Kluby.org",
       "date_start": "2026-12-13",
       "date_end": "2026-12-13",
-      "ready": false,
-      "issues": [
-        "Brak wyników meczów",
-        "OPEN: Nie znaleziono tabeli meczów"
-      ],
+      "ready": true,
+      "issues": [],
       "voivodeship": "",
       "cycle": "",
       "tags": [],
-      "fingerprint": "9f7a42ebc2b8d1b5fb823d6a1df4d8f9025ea217feb08f54edb402fbe512717d"
+      "fingerprint": "ec1fcbdb31b48d99552c85db9c7aa9b603700f5758f76228d7ed33ae84615034"
     },
     {
       "id": "kluby:12585",
@@ -10096,10 +10110,163 @@
       "fingerprint": "fc75727c9371ff6dd06de2e4ebb0de60a79a0a70fe6724fe59516554c52d7768"
     },
     {
+      "id": "plt:5679",
+      "title": "Trzebownisko: Mateusz Łach triumfuje w turnieju Teho Final Cup 2026",
+      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości Trzebownisko rozegrano turniej <em>„Teho Final Cup 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Mateusz Łach</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Mateusz Łach</strong> – Wojciech Daniel 4:1, 4:2<br>\nŁukasz Cyrnek – <strong>Dominik Woźniak</strong> 2:4, 4:2, 3:10<br>\n<strong>Mateusz Łach</strong> – Łukasz Cyrnek 4:1, 4:3<br>\n<strong>Wojciech Daniel</strong> – Dominik Woźniak 4:2, 4:0<br>\n<strong>Mateusz Łach</strong> – Dominik Woźniak 4:0, 4:1<br>\nWojciech Daniel – <strong>Łukasz Cyrnek</strong> 0:4, 3:4</p>\n<h2>Grupa B</h2>\n<p>Przemysław Panasiewicz – <strong>Mateusz Różycki</strong> 0:4, 3:4<br>\nJakub Miazga – <strong>Krzysztof Dziura</strong> 0:4, 0:4<br>\n<strong>Przemysław Panasiewicz</strong> – Jakub Miazga 4:0, 4:3<br>\nMateusz Różycki – <strong>Krzysztof Dziura</strong> 0:4, 0:4<br>\nPrzemysław Panasiewicz – <strong>Krzysztof Dziura</strong> 0:4, 0:4<br>\n<strong>Mateusz Różycki</strong> – Jakub Miazga 4:1, 1:4, 10:7</p>\n<h2>Grupa C</h2>\n<p><strong>Michał Holko</strong> – Damian Gumieniak 4:0, 4:0<br>\n<strong>Michał Holko</strong> – Bartłomiej Noga 3:4, 4:0, 10:7<br>\nDamian Gumieniak – <strong>Bartłomiej Noga</strong> 0:4, 0:4</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Krzysztof Dziura</strong> – Przemysław Panasiewicz 4:0, 4:2<br>\nBartłomiej Noga – <strong>Łukasz Cyrnek</strong> 3:4, 1:4<br>\n<strong>Michał Holko</strong> – Mateusz Różycki 3:4, 4:3, 10:7<br>\n<strong>Mateusz Łach</strong> – Wojciech Daniel 4:2, 4:3</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Krzysztof Dziura</strong> – Łukasz Cyrnek 4:1, 4:2<br>\nMichał Holko – <strong>Mateusz Łach</strong> 0:4, 1:4</p>\n<h2>FINAŁ</h2>\n<p>Krzysztof Dziura – <strong>Mateusz Łach</strong> 4:3, 3:4, 9:11</p>\n<h2>Mecz o 3. miejsce</h2>\n<p><strong>Łukasz Cyrnek</strong> – Michał Holko 3:4, 4:0, 10:7</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-v-2026-5679/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-teho-cup-v-2026-5679/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "podkarpackie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "2ed3b260b53c921893ab8aa6f243b46a8cf4498666373cb5e794fce07e02bb4a"
+    },
+    {
+      "id": "plt:5737",
+      "title": "Sopot: Mateusz Koberda triumfuje w turnieju Otwarte Jesienne Mistrzostwa Sopotu 2026",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie Sopot Tenis Klub (Sopot) rozegrano turniej <em>„Otwarte Jesienne Mistrzostwa Sopotu 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Mateusz Koberda</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Kacper Jakusz</strong> – Michał Malinowski 4:1, 4:3<br>\n<strong>Kacper Jakusz</strong> – Tomasz Pić 3:4, 4:1, 10:7<br>\nMichał Malinowski – <strong>Tomasz Pić</strong> 3:4, 3:4</p>\n<h2>Grupa B</h2>\n<p><strong>Mateusz Koberda</strong> – Ewa Matejak 4:0, 4:0<br>\n<strong>Mateusz Koberda</strong> – Grzegorz Malinowski 4:1, 4:1<br>\nEwa Matejak – <strong>Grzegorz Malinowski</strong> 0:4, 2:4</p>\n<h2>Grupa C</h2>\n<p><strong>Radosław Kołakowski</strong> – Paweł Chałupa 4:2, 4:0<br>\n<strong>Radosław Kołakowski</strong> – Rafał Leyk 2:4, 4:3, 10:3<br>\nPaweł Chałupa – <strong>Rafał Leyk</strong> 1:4, 0:4</p>\n<h2>Grupa D</h2>\n<p><strong>Marek Gutjar</strong> – Filip Wojtas 4:2, 4:3<br>\n<strong>Marek Gutjar</strong> – Piotr Becla 4:3, 4:2<br>\n<strong>Filip Wojtas</strong> – Piotr Becla 4:1, 3:4, 10:6</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Kacper Jakusz</strong> – Grzegorz Malinowski 4:0, 4:0<br>\nRadosław Kołakowski – <strong>Filip Wojtas</strong> 0:4, 4:2, 10:12<br>\n<strong>Mateusz Koberda</strong> – Tomasz Pić 4:3, 4:2<br>\n<strong>Marek Gutjar</strong> – Rafał Leyk 4:0, 4:0 (walkower)</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Kacper Jakusz</strong> – Filip Wojtas 4:3, 4:1<br>\n<strong>Mateusz Koberda</strong> – Marek Gutjar 4:2, 4:3</p>\n<h2>FINAŁ</h2>\n<p>Kacper Jakusz – <strong>Mateusz Koberda</strong> 1:4, 1:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5737/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5737/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "pomorskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "e3edf0585a1cd06c9f909c8702cf2a46c31ff6be465bfaf314268bffb9a7e154"
+    },
+    {
+      "id": "plt:5738",
+      "title": "Sopot: Michał Garzombke triumfuje w turnieju Otwarte Jesienne Mistrzostwa Sopotu 2026",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie Sopot Tenis Klub (Sopot) rozegrano turniej <em>„Otwarte Jesienne Mistrzostwa Sopotu 2026”</em> w kategorii 2. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Michał Garzombke</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Piotr Buchta</strong> – Jan Ostrowski 4:1, 4:0<br>\n<strong>Piotr Buchta</strong> – Wojciech Weronko 3:4, 4:3, 10:7<br>\nJan Ostrowski – <strong>Wojciech Weronko</strong> 1:4, 2:4</p>\n<h2>Grupa B</h2>\n<p>Maciej Dudzik – <strong>Michał Garzombke</strong> 1:4, 1:4<br>\n<strong>Maciej Dudzik</strong> – Łukasz Jaworski 4:3, 4:2<br>\n<strong>Michał Garzombke</strong> – Łukasz Jaworski 4:0, 4:3</p>\n<h2>Grupa C</h2>\n<p>Łukasz Stoltmann – <strong>Jacek Gwiazdowski</strong> 4:3, 0:4, 4:10<br>\nŁukasz Stoltmann – <strong>Paweł Chałupa</strong> 0:4, 3:4<br>\n<strong>Jacek Gwiazdowski</strong> – Paweł Chałupa 4:2, 4:0</p>\n<h2>Grupa D</h2>\n<p><strong>Mikołaj Rogiński</strong> – Zuzanna Korpan 4:0, 4:1<br>\n<strong>Mikołaj Rogiński</strong> – Andrzej Komor 4:1, 4:3<br>\n<strong>Zuzanna Korpan</strong> – Andrzej Komor 4:1, 4:3</p>\n<h2>1/4 FINAŁU</h2>\n<p>Piotr Buchta – <strong>Maciej Dudzik</strong> 0:4, 3:4<br>\n<strong>Jacek Gwiazdowski</strong> – Zuzanna Korpan 4:1, 4:0<br>\n<strong>Michał Garzombke</strong> – Wojciech Weronko 4:0, 4:0<br>\nMikołaj Rogiński – <strong>Paweł Chałupa</strong> 1:4, 2:4</p>\n<h2>1/2 FINAŁU</h2>\n<p>Maciej Dudzik – <strong>Jacek Gwiazdowski</strong> 0:4, 1:4<br>\n<strong>Michał Garzombke</strong> – Paweł Chałupa 4:1, 4:3</p>\n<h2>FINAŁ</h2>\n<p>Jacek Gwiazdowski – <strong>Michał Garzombke</strong> 2:4, 2:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5738/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-jesienne-mistrzostwa-sopotu-2026-5738/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "pomorskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "5a83a187b0b6a4ed3509217d595f13725e8cf58b6668d05c1c060ccce09528dc"
+    },
+    {
+      "id": "plt:5754",
+      "title": "Kołobrzeg: Tomasz Kaczmarek triumfuje w turnieju Baltic Tennis Club Kołobrzeg Sunday Tour II 2026",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie Baltic Tennis Club Kołobrzeg (Kołobrzeg) rozegrano turniej <em>„Baltic Tennis Club Kołobrzeg Sunday Tour II 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Tomasz Kaczmarek</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Tomasz Kaczmarek</strong> – Marcin Skoneczny 4:2, 4:1<br>\n<strong>Tomasz Kaczmarek</strong> – Szymon Karolczak 4:1, 4:1<br>\n<strong>Marcin Skoneczny</strong> – Szymon Karolczak 4:2, 4:2</p>\n<h2>Grupa B</h2>\n<p>Jakub Kraszkiewicz – <strong>Mateusz Wantuchowicz</strong> 4:2, 1:4, 7:10<br>\n<strong>Jakub Kraszkiewicz</strong> – Dariusz Jedynak 4:3, 2:4, 10:7<br>\n<strong>Mateusz Wantuchowicz</strong> – Dariusz Jedynak 2:4, 4:2, 10:7</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Tomasz Kaczmarek</strong> – Jakub Kraszkiewicz 4:2, 4:0<br>\nMateusz Wantuchowicz – <strong>Marcin Skoneczny</strong> 0:4, 1:4</p>\n<h2>FINAŁ</h2>\n<p><strong>Tomasz Kaczmarek</strong> – Marcin Skoneczny 4:1, 4:2</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "zachodniopomorskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "f26dfb869d9baba624bfe73efd088cbee27326a6f466068be632d049915aa697"
+    },
+    {
+      "id": "plt:5755",
+      "title": "Warszawa: Kostyantyn Tarnopolskyy triumfuje w turnieju Jesienne Mistrzostwa Warszawy 2026",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie Perun Wesoła (Warszawa) rozegrano turniej <em>„Jesienne Mistrzostwa Warszawy 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Kostyantyn Tarnopolskyy</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Kostyantyn Tarnopolskyy</strong> – Mikolaj Szpak 4:0, 4:0 (walkower)<br>\nArtur Mazur – <strong>Wojciech Amtmański</strong> 4:1, 3:4, 10:12<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Artur Mazur 4:3, 4:3<br>\nMikolaj Szpak – <strong>Wojciech Amtmański</strong> 1:4, 2:4<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Wojciech Amtmański 3:4, 4:2, 10:5<br>\nMikolaj Szpak – <strong>Artur Mazur</strong> 1:4, 1:4</p>\n<h2>Grupa B</h2>\n<p><strong>Bartłomiej Cherka</strong> – Artur Szymczyk 4:0, 4:0<br>\n<strong>Marcin Kwaśniak</strong> – Mateusz Decewicz 4:0, 4:1<br>\n<strong>Bartłomiej Cherka</strong> – Marcin Kwaśniak 4:2, 4:1<br>\n<strong>Artur Szymczyk</strong> – Mateusz Decewicz 4:3, 3:4, 12:10<br>\n<strong>Bartłomiej Cherka</strong> – Mateusz Decewicz 4:0, 4:0<br>\n<strong>Artur Szymczyk</strong> – Marcin Kwaśniak 2:4, 4:3, 15:13</p>\n<h2>Grupa C</h2>\n<p><strong>Tomasz Woźniak</strong> – Tomir Gadomski 3:4, 4:3, 10:4<br>\nTomasz Woźniak – <strong>Piotr Gajewski</strong> 4:3, 1:4, 4:10<br>\nTomir Gadomski – <strong>Piotr Gajewski</strong> 1:4, 1:4</p>\n<h2>1/4 FINAŁU</h2>\n<p>Bartłomiej Cherka – <strong>Marcin Kwaśniak</strong> 1:4, 4:3, 5:10<br>\nTomasz Woźniak – <strong>Wojciech Amtmański</strong> 1:4, 3:4<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Artur Szymczyk 4:1, 4:3<br>\n<strong>Piotr Gajewski</strong> – Artur Mazur 4:2, 4:3</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Marcin Kwaśniak</strong> – Wojciech Amtmański 2:4, 4:1, 10:7<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Piotr Gajewski 4:2, 3:4, 11:9</p>\n<h2>FINAŁ</h2>\n<p>Marcin Kwaśniak – <strong>Kostyantyn Tarnopolskyy</strong> 1:4, 2:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienne-mistrzostwa-warszawy-2026-5755/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-jesienne-mistrzostwa-warszawy-2026-5755/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "443adef74696c50c6fac4b1319fc30e773effea2d6fa0a592db62cf80c36f9c0"
+    },
+    {
+      "id": "plt:5756",
+      "title": "Warszawa: Marcin Wiech triumfuje w turnieju Jesienne Mistrzostwa Warszawy 2026",
+      "content": "<p>W dniu 13 grudnia 2026 w miejscowości Warszawa rozegrano turniej <em>„Jesienne Mistrzostwa Warszawy 2026”</em> w kategorii 2. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Marcin Wiech</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Bernard Szymański</strong> – Rafał Węglarek 4:0, 4:0 (walkower)<br>\n<strong>Bernard Szymański</strong> – Marcin Turek 4:2, 3:4, 10:7<br>\nRafał Węglarek – <strong>Marcin Turek</strong> 0:4, 0:4 (walkower)</p>\n<h2>Grupa B</h2>\n<p><strong>Karol Gajewski</strong> – Mateusz Wójcik 4:0, 4:0<br>\n<strong>Karol Gajewski</strong> – Marek Paciorkowski 4:2, 4:3<br>\nMateusz Wójcik – <strong>Marek Paciorkowski</strong> 0:4, 0:4</p>\n<h2>Grupa C</h2>\n<p><strong>Mariusz Samulak</strong> – Olek Dzieżyc 4:0, 4:0 (walkower)<br>\n<strong>Mariusz Samulak</strong> – Oleh Zenkin 4:3, 4:1<br>\nOlek Dzieżyc – <strong>Oleh Zenkin</strong> 0:4, 0:4 (walkower)</p>\n<h2>Grupa D</h2>\n<p><strong>Marcin Wiech</strong> – Dawid Januszek 4:0, 4:0 (walkower)<br>\n<strong>Marcin Wiech</strong> – Igor Smoliński 4:1, 4:3<br>\nDawid Januszek – <strong>Igor Smoliński</strong> 0:4, 3:4</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Bernard Szymański</strong> – Marek Paciorkowski 4:0, 4:0 (walkower)<br>\n<strong>Mariusz Samulak</strong> – Igor Smoliński 4:3, 4:0<br>\n<strong>Karol Gajewski</strong> – Marcin Turek 4:1, 3:4, 10:7<br>\n<strong>Marcin Wiech</strong> – Oleh Zenkin 4:1, 4:0</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Bernard Szymański</strong> – Mariusz Samulak 4:2, 4:1<br>\nKarol Gajewski – <strong>Marcin Wiech</strong> 4:2, 3:4, 8:10</p>\n<h2>FINAŁ</h2>\n<p>Bernard Szymański – <strong>Marcin Wiech</strong> 0:4, 1:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "68a1e244bb78ad5f7794e07a93b00c503369433ea79d212209a5df366aa8abe4"
+    },
+    {
+      "id": "plt:5770",
+      "title": "Silesia Bytom Cup II by Bolero 2026 — wyniki (2026-12-13)",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie PadelTeam Bytom (Bytom) rozegrano turniej <em>„Silesia Bytom Cup II by Bolero 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Tomasz Pieruszka</strong> – Rafał Barcicki 4:0, 4:0 (walkower)<br>\n<strong>Daniel Marcisz</strong> – Wojciech Kopeć 4:0, 4:0 (walkower)<br>\n<strong>Tomasz Pieruszka</strong> – Adam Makarowski 4:1, 4:1<br>\nRafał Barcicki – <strong>Daniel Marcisz</strong> 0:4, 0:4 (walkower)<br>\nWojciech Kopeć – <strong>Adam Makarowski</strong> 0:4, 0:4<br>\n<strong>Tomasz Pieruszka</strong> – Daniel Marcisz 1:4, 4:0, 10:6<br>\nRafał Barcicki – <strong>Adam Makarowski</strong> 3:4, 0:4<br>\n<strong>Tomasz Pieruszka</strong> – Wojciech Kopeć 4:3, 4:0<br>\n<strong>Daniel Marcisz</strong> – Adam Makarowski 4:0, 4:2<br>\n<strong>Rafał Barcicki</strong> – Wojciech Kopeć 3:4, 4:0, 10:6</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-silesia-bytom-cup-ii-2026-5770/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-silesia-bytom-cup-ii-2026-5770/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "śląskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "797b171dc840bb54a9ecdec6c223d3f3b0fa2ee92442dd39c3db9ace2c452b18"
+    },
+    {
+      "id": "plt:5771",
+      "title": "Bytom: Michał Krause triumfuje w turnieju Silesia Bytom Cup II by Bolero 2026",
+      "content": "<p>W dniu 13 grudnia 2026 na obiekcie PadelTeam Bytom (Bytom) rozegrano turniej <em>„Silesia Bytom Cup II by Bolero 2026”</em> w kategorii 2. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Michał Krause</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Piotr Kamiński</strong> – Kamil Banasiak 4:0, 4:0<br>\n<strong>Piotr Kamiński</strong> – Oliwier Tryba 4:0, 4:0<br>\n<strong>Kamil Banasiak</strong> – Oliwier Tryba 4:1, 4:0</p>\n<h2>Grupa B</h2>\n<p><strong>Michał Krause</strong> – Radosław Osoba 4:0, 4:1<br>\n<strong>Michał Krause</strong> – Wojciech Pastuszczyn 2:4, 4:2, 10:7<br>\nRadosław Osoba – <strong>Wojciech Pastuszczyn</strong> 2:4, 2:4</p>\n<h2>1/2 FINAŁU</h2>\n<p>Piotr Kamiński – <strong>Wojciech Pastuszczyn</strong> 4:2, 0:4, 0:10<br>\n<strong>Michał Krause</strong> – Kamil Banasiak 4:0, 4:0</p>\n<h2>FINAŁ</h2>\n<p>Wojciech Pastuszczyn – <strong>Michał Krause</strong> 0:4, 2:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "śląskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "a2b84fae69ade347f24e29438ee8fec45c937c8c71631e8fe45bf18b566a8604"
+    },
+    {
+      "id": "plt:5775",
+      "title": "Trzcianka: Marcin Żak triumfuje w turnieju Turniej o Puchar Zakończenia Sezonu 2026",
+      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości Trzcianka rozegrano turniej <em>„Turniej o Puchar Zakończenia Sezonu 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Marcin Żak</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Marcin Żak</strong> – Marcel Gajzler 4:1, 4:1<br>\nMaciej Wiśniewski – <strong>Wojciech Kasztelan</strong> 2:4, 2:4<br>\n<strong>Marcin Żak</strong> – Dawid Oszmałek 4:1, 4:0<br>\n<strong>Marcel Gajzler</strong> – Maciej Wiśniewski 4:3, 2:4, 10:8<br>\n<strong>Wojciech Kasztelan</strong> – Dawid Oszmałek 4:3, 4:0<br>\n<strong>Marcin Żak</strong> – Maciej Wiśniewski 4:1, 4:1<br>\nMarcel Gajzler – <strong>Dawid Oszmałek</strong> 4:2, 1:4, 5:10<br>\n<strong>Marcin Żak</strong> – Wojciech Kasztelan 4:2, 4:1<br>\nMaciej Wiśniewski – <strong>Dawid Oszmałek</strong> 2:4, 4:1, 6:10<br>\nMarcel Gajzler – <strong>Wojciech Kasztelan</strong> 3:4, 1:4</p>\n<h2>Grupa B</h2>\n<p><strong>Dawid Piróg</strong> – Paweł Jasiński 4:2, 4:0<br>\n<strong>Daniel Kubiak</strong> – Maciej Piszczek 4:1, 4:2<br>\n<strong>Dawid Piróg</strong> – Daniel Kubiak 4:1, 4:1<br>\n<strong>Paweł Jasiński</strong> – Maciej Piszczek 4:2, 4:1<br>\n<strong>Dawid Piróg</strong> – Maciej Piszczek 4:1, 4:0<br>\n<strong>Paweł Jasiński</strong> – Daniel Kubiak 4:2, 4:3</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Marcin Żak</strong> – Maciej Piszczek 4:0, 4:1<br>\n<strong>Paweł Jasiński</strong> – Dawid Oszmałek 3:4, 4:1, 10:7<br>\n<strong>Wojciech Kasztelan</strong> – Daniel Kubiak 3:4, 4:1, 10:6<br>\n<strong>Dawid Piróg</strong> – Marcel Gajzler 4:0, 4:2</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Marcin Żak</strong> – Paweł Jasiński 4:1, 4:1<br>\nWojciech Kasztelan – <strong>Dawid Piróg</strong> 2:4, 0:4</p>\n<h2>FINAŁ</h2>\n<p><strong>Marcin Żak</strong> – Dawid Piróg 4:0, 4:0 (walkower)</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-turniej-o-puchar-zakonczenia-sezonu-2026-5775/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-turniej-o-puchar-zakonczenia-sezonu-2026-5775/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-12",
+      "date_end": "2026-12-13",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "wielkopolskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "a38989dfe094280cdf7066ea4ad3ed1907803cf047f4c579c1585498fdfc8747"
+    },
+    {
       "id": "pzt:0F436F14-D292-4686-AF9F-C82BC5690CFB",
-      "title": "SMECZ PIASECZNO — wyniki (2026-12-13)",
-      "content": "<p>W dniu 13 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
+      "title": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-12-13)",
+      "content": "<p>W dniu 13 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
       "source": "PZT TOP",
       "date_start": "2026-12-13",
       "date_end": "2026-12-13",
@@ -10110,18 +10277,18 @@
         "Brak wyników meczów",
         "E614B8EE-DFDB-4202-A759-C2D2A31C2194: Nie znaleziono tabeli meczów"
       ],
-      "voivodeship": "mazowieckie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "39ac79ea58584c21927c999fe3dd5a1dc0e090a72f1f765f59de3eaa14259857"
+      "fingerprint": "404629b0fcace9968c6a07be60958a4a49f16c573c0c62556e3d69b6d296c23f"
     },
     {
       "id": "pzt:4665E584-85BE-4DD2-87B8-EC4376625AED",
-      "title": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\" — wyniki (2026-12-12)",
-      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości KEDZIERZYN-KOZLE rozegrano turniej <em>„&quot;Quaglia Cup&quot; TENIS CLUB KK &quot;ZIMA 2026/27&quot;”</em> w kategorii 50+, 60+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Ćwierćfinał</h4>\n<p><strong>Pielka Adam</strong> – Bandurowski Andrzej 6:3 6:4<br>\n<strong>Rogowski Tadeusz</strong> – Szewczyk Adam 6:4 6:4<br>\n<strong>Kerner Adam</strong> – Szostecki Roman 6:2 6:3<br>\n<strong>Jaros Piotr</strong> – Stochaj Marek 6:3 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Pielka Adam</strong> – Rogowski Tadeusz 6:4 6:3<br>\n<strong>Jaros Piotr</strong> – Kerner Adam 6:3 6:2</p>\n<h4>Finał</h4>\n<p><strong>Jaros Piotr</strong> – Pielka Adam 6:4 6:4</p>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Musiorski Tomasz</strong> – Kotuchna Dariusz 7:5 7:5<br>\n<strong>Kotuchna Dariusz</strong> – Stępień Marcin 6:4 6:2<br>\n<strong>Musiorski Tomasz</strong> – Stępień Marcin 6:2 6:3<br>\n<strong>Janiszak Jan</strong> – Kotuchna Dariusz 7:5 7:6<br>\n<strong>Musiorski Tomasz</strong> – Janiszak Jan 6:7 6:2 11:9<br>\n<strong>Janiszak Jan</strong> – Stępień Marcin 6:3 6:2<br>\n<strong>Kotuchna Dariusz</strong> – Kowalski Hieronim 6:3 6:2<br>\n<strong>Musiorski Tomasz</strong> – Kowalski Hieronim 6:2 7:5<br>\n<strong>Kowalski Hieronim</strong> – Stępień Marcin 6:4 7:6<br>\n<strong>Janiszak Jan</strong> – Kowalski Hieronim 6:2 6:2</p>\n<h2>Turniej pocieszenia — wyniki dodatkowe</h2>\n<p>Mecze pocieszenia nie są zaliczane do punktacji GP Tour.</p>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Finał</h4>\n<p><strong>Szewczyk Adam</strong> – Szostecki Roman 6:2 6:3<br>\n<strong>Stochaj Marek</strong> – Szostecki Roman 6:3 6:3<br>\n<strong>Stochaj Marek</strong> – Szewczyk Adam 6:3 6:3</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
+      "title": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\", Kędzierzyński Klub Tenisowy — wyniki (2026-12-12)",
+      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości KEDZIERZYN-KOZLE rozegrano turniej <em>„&quot;Quaglia Cup&quot; TENIS CLUB KK &quot;ZIMA 2026/27&quot;, Kędzierzyński Klub Tenisowy”</em> w kategorii 50+, 60+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Ćwierćfinał</h4>\n<p><strong>Pielka Adam</strong> – Bandurowski Andrzej 6:3 6:4<br>\n<strong>Rogowski Tadeusz</strong> – Szewczyk Adam 6:4 6:4<br>\n<strong>Kerner Adam</strong> – Szostecki Roman 6:2 6:3<br>\n<strong>Jaros Piotr</strong> – Stochaj Marek 6:3 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Pielka Adam</strong> – Rogowski Tadeusz 6:4 6:3<br>\n<strong>Jaros Piotr</strong> – Kerner Adam 6:3 6:2</p>\n<h4>Finał</h4>\n<p><strong>Jaros Piotr</strong> – Pielka Adam 6:4 6:4</p>\n<h3>60+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Musiorski Tomasz</strong> – Kotuchna Dariusz 7:5 7:5<br>\n<strong>Kotuchna Dariusz</strong> – Stępień Marcin 6:4 6:2<br>\n<strong>Musiorski Tomasz</strong> – Stępień Marcin 6:2 6:3<br>\n<strong>Janiszak Jan</strong> – Kotuchna Dariusz 7:5 7:6<br>\n<strong>Musiorski Tomasz</strong> – Janiszak Jan 6:7 6:2 11:9<br>\n<strong>Janiszak Jan</strong> – Stępień Marcin 6:3 6:2<br>\n<strong>Kotuchna Dariusz</strong> – Kowalski Hieronim 6:3 6:2<br>\n<strong>Musiorski Tomasz</strong> – Kowalski Hieronim 6:2 7:5<br>\n<strong>Kowalski Hieronim</strong> – Stępień Marcin 6:4 7:6<br>\n<strong>Janiszak Jan</strong> – Kowalski Hieronim 6:2 6:2</p>\n<h2>Turniej pocieszenia — wyniki dodatkowe</h2>\n<p>Mecze pocieszenia nie są zaliczane do punktacji GP Tour.</p>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Finał</h4>\n<p><strong>Szewczyk Adam</strong> – Szostecki Roman 6:2 6:3<br>\n<strong>Stochaj Marek</strong> – Szostecki Roman 6:3 6:3<br>\n<strong>Stochaj Marek</strong> – Szewczyk Adam 6:3 6:3</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
       "source": "PZT TOP",
       "date_start": "2026-12-12",
       "date_end": "2026-12-13",
@@ -10130,18 +10297,18 @@
         "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
         "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ],
-      "voivodeship": "opolskie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "059ee9efcbc0823ee6f84635c8a6408cc9b46afbd5c2001be28cc289fb58592e"
+      "fingerprint": "bcf15319ca3795e14c0ddcf3f440e87137162b1d5034311eed67ef91092cd703"
     },
     {
       "id": "pzt:ED76549F-1330-42C6-AA6F-0CB08728D738",
-      "title": "Barbórkowy turniej o puchar prezesa LW Bogdanka — wyniki (2026-12-12)",
-      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości Łęczna rozegrano turniej <em>„Barbórkowy turniej o puchar prezesa LW Bogdanka”</em> w kategorii 50+, Open Amator. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Ozga Jarosław</strong> – Konowałek Sebastian 7:5 6:4<br>\n<strong>Konowałek Sebastian</strong> – Marciniewicz Piotr 6:3 6:1<br>\n<strong>Ozga Jarosław</strong> – Marciniewicz Piotr 6:3 6:3</p>\n<h4>Grupa B</h4>\n<p><strong>Jagiełło Andrzej</strong> – Ziemichód Leszek 6:2 6:2<br>\n<strong>Jagiełło Andrzej</strong> – Gregorczyk Artur 6:3 6:1<br>\n<strong>Ziemichód Leszek</strong> – Gregorczyk Artur 6:3 7:5</p>\n<h3>Open Amator. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Jurasik Bartosz</strong> – Siek Patryk 6:3 6:3<br>\n<strong>Siek Patryk</strong> – Stachorzecki Paweł 6:4 6:4<br>\n<strong>Stachorzecki Paweł</strong> – Jurasik Bartosz 6:4 6:3<br>\n<strong>Siek Patryk</strong> – Popielecki Robert 6:4 7:5<br>\n<strong>Popielecki Robert</strong> – Jurasik Bartosz 6:2 5:7 10:2<br>\n<strong>Stachorzecki Paweł</strong> – Popielecki Robert 6:2 7:5</p>\n<h4>Grupa B</h4>\n<p><strong>Bucior Grzegorz</strong> – Bachta Marcin 6:2 6:2<br>\n<strong>Chabrowski Damian</strong> – Bucior Grzegorz 6:4 6:2<br>\n<strong>Chabrowski Damian</strong> – Bachta Marcin 6:2 6:2<br>\n<strong>Bucior Grzegorz</strong> – Misiaszek Kacper 7:6 6:3<br>\n<strong>Bachta Marcin</strong> – Misiaszek Kacper 6:3 6:2<br>\n<strong>Chabrowski Damian</strong> – Misiaszek Kacper 6:2 6:2</p>\n<h4>Grupa C</h4>\n<p><strong>Nadulski Grzegorz</strong> – Kowalczuk Paweł 6:4 5:7 10:8<br>\n<strong>Głowacki Damian</strong> – Kowalczuk Paweł 7:6 6:7 10:5<br>\n<strong>Nadulski Grzegorz</strong> – Głowacki Damian 7:5 4:6 10:8<br>\n<strong>Czyżewski Tomasz</strong> – Kowalczuk Paweł 7:6 6:3<br>\n<strong>Czyżewski Tomasz</strong> – Nadulski Grzegorz 6:3 7:5<br>\n<strong>Czyżewski Tomasz</strong> – Głowacki Damian 6:2 6:2</p>\n<h4>Grupa D</h4>\n<p><strong>Leszkiewicz Marek</strong> – Demczuk Andrzej 6:3 6:4<br>\n<strong>Bodio Mateusz</strong> – Demczuk Andrzej 6:4 6:4<br>\n<strong>Leszkiewicz Marek</strong> – Bodio Mateusz 6:4 6:3<br>\n<strong>Wójcik Marcin</strong> – Demczuk Andrzej 6:3 4:6 10:8<br>\n<strong>Leszkiewicz Marek</strong> – Wójcik Marcin 4:6 7:5 10:7<br>\n<strong>Wójcik Marcin</strong> – Bodio Mateusz 6:3 6:4</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Siek Patryk</strong> – Nadulski Grzegorz 6:2 6:3<br>\n<strong>Leszkiewicz Marek</strong> – Stachorzecki Paweł 6:4 6:3<br>\n<strong>Czyżewski Tomasz</strong> – Bucior Grzegorz 6:2 6:2<br>\n<strong>Chabrowski Damian</strong> – Wójcik Marcin 6:2 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Leszkiewicz Marek</strong> – Siek Patryk 6:3 7:5<br>\n<strong>Chabrowski Damian</strong> – Czyżewski Tomasz 6:4 3:6 10:4</p>\n<h4>Finał</h4>\n<p><strong>Chabrowski Damian</strong> – Leszkiewicz Marek 6:3 6:4</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Ozga Jarosław</strong> – Jagiełło Andrzej 4:6 6:4 10:6</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Konowałek Sebastian</strong> – Ziemichód Leszek 6:1 7:6</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Gregorczyk Artur</strong> – Marciniewicz Piotr 6:0 6:0</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
+      "title": "Barbórkowy turniej o puchar prezesa LW Bogdanka, GKS Górnik Łęczna — wyniki (2026-12-12)",
+      "content": "<p>W dniach 12–13 grudnia 2026 w miejscowości Łęczna rozegrano turniej <em>„Barbórkowy turniej o puchar prezesa LW Bogdanka, GKS Górnik Łęczna”</em> w kategorii 50+, Open Amator. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Ozga Jarosław</strong> – Konowałek Sebastian 7:5 6:4<br>\n<strong>Konowałek Sebastian</strong> – Marciniewicz Piotr 6:3 6:1<br>\n<strong>Ozga Jarosław</strong> – Marciniewicz Piotr 6:3 6:3</p>\n<h4>Grupa B</h4>\n<p><strong>Jagiełło Andrzej</strong> – Ziemichód Leszek 6:2 6:2<br>\n<strong>Jagiełło Andrzej</strong> – Gregorczyk Artur 6:3 6:1<br>\n<strong>Ziemichód Leszek</strong> – Gregorczyk Artur 6:3 7:5</p>\n<h3>Open Amator. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Jurasik Bartosz</strong> – Siek Patryk 6:3 6:3<br>\n<strong>Siek Patryk</strong> – Stachorzecki Paweł 6:4 6:4<br>\n<strong>Stachorzecki Paweł</strong> – Jurasik Bartosz 6:4 6:3<br>\n<strong>Siek Patryk</strong> – Popielecki Robert 6:4 7:5<br>\n<strong>Popielecki Robert</strong> – Jurasik Bartosz 6:2 5:7 10:2<br>\n<strong>Stachorzecki Paweł</strong> – Popielecki Robert 6:2 7:5</p>\n<h4>Grupa B</h4>\n<p><strong>Bucior Grzegorz</strong> – Bachta Marcin 6:2 6:2<br>\n<strong>Chabrowski Damian</strong> – Bucior Grzegorz 6:4 6:2<br>\n<strong>Chabrowski Damian</strong> – Bachta Marcin 6:2 6:2<br>\n<strong>Bucior Grzegorz</strong> – Misiaszek Kacper 7:6 6:3<br>\n<strong>Bachta Marcin</strong> – Misiaszek Kacper 6:3 6:2<br>\n<strong>Chabrowski Damian</strong> – Misiaszek Kacper 6:2 6:2</p>\n<h4>Grupa C</h4>\n<p><strong>Nadulski Grzegorz</strong> – Kowalczuk Paweł 6:4 5:7 10:8<br>\n<strong>Głowacki Damian</strong> – Kowalczuk Paweł 7:6 6:7 10:5<br>\n<strong>Nadulski Grzegorz</strong> – Głowacki Damian 7:5 4:6 10:8<br>\n<strong>Czyżewski Tomasz</strong> – Kowalczuk Paweł 7:6 6:3<br>\n<strong>Czyżewski Tomasz</strong> – Nadulski Grzegorz 6:3 7:5<br>\n<strong>Czyżewski Tomasz</strong> – Głowacki Damian 6:2 6:2</p>\n<h4>Grupa D</h4>\n<p><strong>Leszkiewicz Marek</strong> – Demczuk Andrzej 6:3 6:4<br>\n<strong>Bodio Mateusz</strong> – Demczuk Andrzej 6:4 6:4<br>\n<strong>Leszkiewicz Marek</strong> – Bodio Mateusz 6:4 6:3<br>\n<strong>Wójcik Marcin</strong> – Demczuk Andrzej 6:3 4:6 10:8<br>\n<strong>Leszkiewicz Marek</strong> – Wójcik Marcin 4:6 7:5 10:7<br>\n<strong>Wójcik Marcin</strong> – Bodio Mateusz 6:3 6:4</p>\n<h4>Ćwierćfinał</h4>\n<p><strong>Siek Patryk</strong> – Nadulski Grzegorz 6:2 6:3<br>\n<strong>Leszkiewicz Marek</strong> – Stachorzecki Paweł 6:4 6:3<br>\n<strong>Czyżewski Tomasz</strong> – Bucior Grzegorz 6:2 6:2<br>\n<strong>Chabrowski Damian</strong> – Wójcik Marcin 6:2 6:3</p>\n<h4>Półfinał</h4>\n<p><strong>Leszkiewicz Marek</strong> – Siek Patryk 6:3 7:5<br>\n<strong>Chabrowski Damian</strong> – Czyżewski Tomasz 6:4 3:6 10:4</p>\n<h4>Finał</h4>\n<p><strong>Chabrowski Damian</strong> – Leszkiewicz Marek 6:3 6:4</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>50+. Gra pojedyncza. Mężczyźni</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 2</h4>\n<p><strong>Ozga Jarosław</strong> – Jagiełło Andrzej 4:6 6:4 10:6</p>\n<h4>Grupa Faza finałowa. Grupa 3 - 4</h4>\n<p><strong>Konowałek Sebastian</strong> – Ziemichód Leszek 6:1 7:6</p>\n<h4>Grupa Faza finałowa. Grupa 5 - 6</h4>\n<p><strong>Gregorczyk Artur</strong> – Marciniewicz Piotr 6:0 6:0</p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
       "source": "PZT TOP",
       "date_start": "2026-12-12",
       "date_end": "2026-12-13",
@@ -10150,12 +10317,12 @@
         "50+. Gra pojedyncza. Mężczyźni: Nieustalony rodzaj drabinki PZT; wymagana kontrola (nie traktować jako głównej)",
         "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ],
-      "voivodeship": "lubelskie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "36acd1ce41f5fb0f2a0e9cbce5dd0107147235816d015e07946b87a73160e78d"
+      "fingerprint": "932f70889761fcf483a5cf5e800af69c20c0e922c05a03d70deae01d7b9abf4f"
     }
   ]
 }
