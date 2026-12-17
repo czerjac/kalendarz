@@ -1,6 +1,9 @@
 import copy
 import json
 import unittest
+from unittest.mock import Mock
+from wyniki_news import plt
+from wyniki_news.build import unique_jobs
 from datetime import date
 from wyniki_news.plt import parse
 from wyniki_news.build import eligible, article
@@ -20,6 +23,29 @@ def payload():
 
 
 class ResultsTest(unittest.TestCase):
+    def test_plt_calendar_and_results_urls(self):
+        base = ITEM['url'].removesuffix('/wyniki')
+        jobs = []
+        for suffix in ('', '/', '/wyniki', '/wyniki/', '?a=1#tab'):
+            item = dict(ITEM, url=base + suffix, zrodlo='PLT')
+            jobs.append(item)
+            session = Mock()
+            session.get.return_value.json.return_value = payload()
+            result = plt.fetch(item, session)
+            self.assertEqual(session.get.call_args.args[0], 'https://api.polskaligatenisa.pl/api/V1/rounds/test-123')
+            self.assertEqual(result['url'], ITEM['url'])
+            self.assertEqual(result['id'], 'plt:123')
+            self.assertTrue(result['gotowy'])
+            self.assertEqual(item['url'], base + suffix)
+        self.assertEqual(list(unique_jobs(jobs)), jobs[:1])
+
+    def test_reject_invalid_plt_url_before_request(self):
+        session = Mock()
+        for url in (ITEM['url'].replace('polskaligatenisa.pl', 'example.org'), ITEM['url'] + '/extra'):
+            with self.assertRaises(ValueError):
+                plt.fetch(dict(ITEM, url=url), session)
+        session.get.assert_not_called()
+
     def test_boundary_and_future(self):
         for end, expected in [('2026-07-01', False), ('2026-07-02', True), ('2026-09-10', False), ('bad', False)]:
             self.assertEqual(eligible(dict(ITEM, data_do=end), date(2026, 9, 10)), expected)

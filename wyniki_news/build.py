@@ -453,6 +453,22 @@ def overlaps_date_range(item, start, end):
     return item_end >= start and item_start <= end
 
 
+def unique_jobs(jobs):
+    """Keep calendar keys in state, but request each PLT tournament only once."""
+    seen = set()
+    for item in jobs:
+        if item.get('zrodlo') == 'PLT':
+            try:
+                key = plt.results_url(item['url'])
+            except ValueError:
+                # Let fetch report the invalid URL in the normal error log.
+                key = item['url']
+            if key in seen:
+                continue
+            seen.add(key)
+        yield item
+
+
 def main():
     import requests
     ap = argparse.ArgumentParser()
@@ -488,6 +504,7 @@ def main():
             continue
         if args.backfill or args.date_from is not None or auto_fetch_due(x, state['attempts'], today):
             jobs.append(x)
+    jobs = list(unique_jobs(jobs))
     jobs.sort(key=lambda x: (state['attempts'].get(x['url'], {}).get('date', ''), x['data_od'], x.get('zrodlo', '')))
     if args.limit:
         jobs = jobs[:args.limit]
@@ -507,6 +524,8 @@ def main():
                 state['attempts'][item['url']] = {'date': today.isoformat(), 'ready': result['gotowy']}
             except Exception as exc:
                 errors.append({'url': item['url'], 'source': source, 'error': type(exc).__name__})
+                if source == 'PLT' and type(exc) is ValueError:
+                    errors[-1]['message'] = str(exc)[:200]
                 state['attempts'][item['url']] = {'date': today.isoformat(), 'ready': False}
             print(f"{source or 'SOURCE'} {index+1}/{len(jobs)}", flush=True)
             save(OUT / 'stan.json', state)

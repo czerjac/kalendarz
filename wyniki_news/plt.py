@@ -89,12 +89,22 @@ def parse(payload, item):
             'gotowy': bool(matches) and not warnings, 'uwagi': sorted(set(warnings))}
 
 
-def fetch(item, session):
-    u = urlsplit(item['url'])
+def results_url(url):
+    u = urlsplit(url)
     if u.scheme != 'https' or u.hostname not in ('polskaligatenisa.pl', 'www.polskaligatenisa.pl'):
         raise ValueError('Nieprawidłowy adres PLT')
     parts = u.path.rstrip('/').split('/')
-    if len(parts) < 4 or parts[-1] != 'wyniki': raise ValueError('Brak adresu /wyniki')
+    if parts[-1] == 'wyniki':
+        parts.pop()
+    if (len(parts) != 4 or parts[1] != 'turnieje' or not parts[2]
+            or not parts[3].rpartition('-')[0] or not parts[3].split('-')[-1].isdigit()):
+        raise ValueError('Nieprawidłowa ścieżka turnieju PLT')
+    return 'https://polskaligatenisa.pl' + '/'.join(parts) + '/wyniki'
+
+
+def fetch(item, session):
+    item = dict(item, url=results_url(item['url']))
+    parts = urlsplit(item['url']).path.split('/')
     url = 'https://api.polskaligatenisa.pl/api/V1/rounds/' + quote(parts[-2], safe='-')
     r = session.get(url, params={'include': 'groups.resultMatches.firstPlayer,groups.resultMatches.secondPlayer,doublePairs'}, timeout=40)
     r.raise_for_status()
