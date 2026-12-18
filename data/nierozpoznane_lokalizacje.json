@@ -1,6 +1,6 @@
 {
-  "aktualizacja_utc": "2026-12-17T11:01:18+00:00",
-  "liczba_nierozpoznanych_miast": 3,
+  "aktualizacja_utc": "2026-12-18T10:40:28+00:00",
+  "liczba_nierozpoznanych_miast": 4,
   "miasta": [
     {
       "miasto": "Giebułtów k. Krakowa",
@@ -28,6 +28,11 @@
           "wojewodztwo": "mazowieckie"
         }
       ]
+    },
+    {
+      "miasto": "Smolec k. Wrocławia",
+      "powod": "brak_jednoznacznego_wojewodztwa",
+      "dowody": []
     },
     {
       "miasto": "Wyszków",

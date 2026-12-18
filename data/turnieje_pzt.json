@@ -1,9 +1,19 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-17T10:59:23+00:00",
+  "pobrano_utc": "2026-12-18T10:36:16+00:00",
   "liczba_turniejow": 16,
   "turnieje": [
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "Zimowe Mistrzostwa Kalisza w grach podwójnych",
+      "data_od": "2026-12-18",
+      "data_do": "2026-12-20",
+      "miasto": "Kalisz",
+      "ranga": "3",
+      "kategorie": "Open Amator, Open",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953"
+    },
     {
       "zrodlo": "PZT TOP",
       "nazwa": "SMESCZ PIASECZNO",
@@ -13,16 +23,6 @@
       "ranga": "3",
       "kategorie": "70+",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67"
-    },
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "Zimowe Mistrzostwa Kalisza w grach podwójnych",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-20",
-      "miasto": "Kalisz",
-      "ranga": "3",
-      "kategorie": "Open Amator, Open",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953"
     },
     {
       "zrodlo": "PZT TOP",
