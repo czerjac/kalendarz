@@ -1,10 +1,10 @@
 {
-  "wygenerowano_utc": "2026-12-18T10:37:41+00:00",
-  "liczba_turniejow": 76,
+  "wygenerowano_utc": "2026-12-19T10:05:37+00:00",
+  "liczba_turniejow": 78,
   "liczba_wg_zrodla": {
-    "PZT TOP": 16,
+    "PZT TOP": 15,
     "PLT": 9,
-    "Kluby.org": 41,
+    "Kluby.org": 44,
     "Cuply": 10
   },
   "odfiltrowano_turnieje_mlodziezowe": 4,
@@ -64,58 +64,6 @@
       ]
     },
     {
-      "id": "2032882ceaf617",
-      "zrodlo": "PZT TOP",
-      "cykl": "TOP PZT",
-      "nazwa": "SMESCZ PIASECZNO",
-      "data_od": "2026-12-18",
-      "data_do": "2026-12-18",
-      "miasto": "PIASECZNO",
-      "miejsce": "",
-      "kategorie": "70+",
-      "typ_gry": "Gra podwójna; Mężczyźni; Grupy + Grupy 8",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "Zawodnik zrzeszony: 60,00 zł | Zawodnik NST: 100,00 zł | Opis | Debel 70+ początek gier 13.00",
-      "ranga": "3",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
-      "status": "trwa",
-      "wojewodztwo": "mazowieckie",
-      "szczegoly": {
-        "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
-        "adres": "05-500 PIASECZNO",
-        "kategorie": "70+",
-        "termin_zgloszen": "2026-12-17 23:59",
-        "termin_odwolan": "2026-12-17 23:59",
-        "dyrektor_turnieju": "Samojłowicz Krzysztof",
-        "sedzia_naczelny": "Sędzia nieustalony",
-        "pilka": "Tretorn Control+",
-        "szczegoly_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
-        "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
-        "kontakt": "tel.: 501665772",
-        "wpisowe": "Zawodnik zrzeszony: 60,00 zł | Zawodnik NST: 100,00 zł | Opis | Debel 70+ początek gier 13.00",
-        "typ_gry": "Gra podwójna; Mężczyźni; Grupy + Grupy 8",
-        "opis": "05-500 Siedliska, Mostowa 4"
-      },
-      "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
-      "adres": "05-500 PIASECZNO",
-      "termin_zgloszen": "2026-12-17 23:59",
-      "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
-      "opis": "05-500 Siedliska, Mostowa 4",
-      "kontakt": "tel.: 501665772",
-      "dyrektor_turnieju": "Samojłowicz Krzysztof",
-      "sedzia_naczelny": "Sędzia nieustalony",
-      "pilka": "Tretorn Control+",
-      "organizacja": "TOP PZT",
-      "kategoria_zrodla": "",
-      "rodzaje_gry": [
-        "debel"
-      ],
-      "grupy_uczestnikow": [
-        "mężczyźni"
-      ]
-    },
-    {
       "id": "8ddb0b6b10cf5c",
       "zrodlo": "PLT",
       "cykl": "PLT",
@@ -131,7 +79,7 @@
       "wpisowe": "",
       "ranga": "",
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "",
       "szczegoly": {
         "zapisy_url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742",
@@ -161,7 +109,7 @@
       "wpisowe": "",
       "ranga": "",
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-finaly-jesiennych-mistrzostw-polski-2026-5741",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "",
       "szczegoly": {
         "zapisy_url": "https://polskaligatenisa.pl/errors/404",
@@ -193,7 +141,7 @@
       "wpisowe": "180 zł od osoby",
       "ranga": "",
       "url": "https://kluby.org/turnieje/12500",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "kujawsko-pomorskie",
       "szczegoly": {
         "miejsce": "CT SET POINT",
@@ -205,12 +153,12 @@
         "start_turnieju": "19 grudnia godz. 13-14",
         "zapisy_url": "https://kluby.org/turnieje/12500/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12500",
-        "opis": "W zmaganiach weźmie udział 12-15 par\nMecze od 2:2 do dwóch wygranych setów (bez gry na przewagi). W trzeciej partii super tie-break do 10.\nNa najlepszych czekać będą m.in. nagrody i puchary. Dla wszystkich upominki, owoce, napoje, gorący posiłek",
+        "opis": "W zmaganiach weźmie udział 15 par (w 5 grupach).\nMecze od 2:2 do dwóch wygranych setów (bez gry na przewagi). W trzeciej partii super tie-break do 10.\nDo ćwierćfinałów awansują zwycięzcy grup. O 3 pozostałe miejsca powalczą w super tie-breakach wszystkie duety z 2. lokat i cztery najlepszy pary z 3. pozycji.\nLosowanie par ćwierćfinałowych w trakcie turnieju.\nNa najlepszych czekać będą m.in. nagrody i puchary. Dla wszystkich upominki, owoce, napoje, gorący posiłek",
         "kontakt": "607999994 | redakcja@polski-tenis.pl"
       },
       "adres": "CT Set Point, Inowrocław",
       "zapisy_url": "https://kluby.org/turnieje/12500/zapisy",
-      "opis": "W zmaganiach weźmie udział 12-15 par\nMecze od 2:2 do dwóch wygranych setów (bez gry na przewagi). W trzeciej partii super tie-break do 10.\nNa najlepszych czekać będą m.in. nagrody i puchary. Dla wszystkich upominki, owoce, napoje, gorący posiłek",
+      "opis": "W zmaganiach weźmie udział 15 par (w 5 grupach).\nMecze od 2:2 do dwóch wygranych setów (bez gry na przewagi). W trzeciej partii super tie-break do 10.\nDo ćwierćfinałów awansują zwycięzcy grup. O 3 pozostałe miejsca powalczą w super tie-breakach wszystkie duety z 2. lokat i cztery najlepszy pary z 3. pozycji.\nLosowanie par ćwierćfinałowych w trakcie turnieju.\nNa najlepszych czekać będą m.in. nagrody i puchary. Dla wszystkich upominki, owoce, napoje, gorący posiłek",
       "telefon_organizatora": "607999994",
       "email_organizatora": "redakcja@polski-tenis.pl",
       "kontakt": "607999994 | redakcja@polski-tenis.pl",
@@ -242,11 +190,11 @@
       "wpisowe": "",
       "ranga": "",
       "url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "zachodniopomorskie",
       "szczegoly": {
         "system_gier": "Grupowy + pucharowy",
-        "limit_uczestnikow": "20",
+        "limit_uczestnikow": "16",
         "typ_gry": "Singiel",
         "poziom": "Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP)",
         "plec": "Wszyscy",
@@ -256,7 +204,7 @@
       },
       "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard",
       "system_gier": "Grupowy + pucharowy",
-      "limit_uczestnikow": "20",
+      "limit_uczestnikow": "16",
       "zapisy_url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2",
       "organizacja": "Cuply",
       "kategoria_zrodla": "",
@@ -284,7 +232,7 @@
       "wpisowe": "",
       "ranga": "",
       "url": "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "zachodniopomorskie",
       "szczegoly": {
         "system_gier": "Grupowy + pucharowy",
@@ -324,7 +272,7 @@
       "wpisowe": "130 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 150 zł/os. (płatność w recepcji w dniu wydarzenia)",
       "ranga": "",
       "url": "https://kluby.org/turnieje/12407",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "mazowieckie",
       "szczegoly": {
         "miejsce": "TENES KLUB SPORTOWY",
@@ -371,7 +319,7 @@
       "wpisowe": "130 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 150 zł/os. (płatność w recepcji w dniu wydarzenia)",
       "ranga": "",
       "url": "https://kluby.org/turnieje/12408",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "mazowieckie",
       "szczegoly": {
         "miejsce": "TENES KLUB SPORTOWY",
@@ -418,7 +366,7 @@
       "wpisowe": "130 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 150 zł/os. (płatność w recepcji w dniu wydarzenia)",
       "ranga": "",
       "url": "https://kluby.org/turnieje/12409",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "mazowieckie",
       "szczegoly": {
         "miejsce": "TENES KLUB SPORTOWY",
@@ -465,7 +413,7 @@
       "wpisowe": "240 zł/para",
       "ranga": "",
       "url": "https://kluby.org/turnieje/12587",
-      "status": "nadchodzacy",
+      "status": "trwa",
       "wojewodztwo": "",
       "szczegoly": {
         "miejsce": "TENIS W RYBIENKU LEŚNYM",
@@ -503,6 +451,40 @@
       ]
     },
     {
+      "id": "adda02c94e1a7f",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "Debel",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19",
+      "miasto": "Włocławek",
+      "miejsce": "WŁOCŁAWSKI KLUB TENISOWY",
+      "kategorie": "DEBEL",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12616",
+      "status": "trwa",
+      "wojewodztwo": "kujawsko-pomorskie",
+      "szczegoly": {
+        "miejsce": "WŁOCŁAWSKI KLUB TENISOWY",
+        "adres": "Włocławski Klub Tenisowy, Włocławek",
+        "kategorie": "DEBEL",
+        "zapisy_url": "https://kluby.org/turnieje/12616/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12616"
+      },
+      "adres": "Włocławski Klub Tenisowy, Włocławek",
+      "zapisy_url": "https://kluby.org/turnieje/12616/zapisy",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "grupy_uczestnikow": []
+    },
+    {
       "id": "1be614ad8df09d",
       "zrodlo": "PLT",
       "cykl": "PLT",
@@ -521,12 +503,10 @@
       "status": "nadchodzacy",
       "wojewodztwo": "warmińsko-mazurskie",
       "szczegoly": {
-        "cykl_szczegolowy": "Zimowe Mistrzostwa PLT",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fpolska-ii-liga-tenisa%2F2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760%2Finformacje",
-        "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760/informacje"
+        "zapisy_url": "https://polskaligatenisa.pl/errors/404",
+        "szczegoly_url": "https://polskaligatenisa.pl/errors/404"
       },
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fpolska-ii-liga-tenisa%2F2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760%2Finformacje",
-      "cykl_szczegolowy": "Zimowe Mistrzostwa PLT",
+      "zapisy_url": "https://polskaligatenisa.pl/errors/404",
       "organizacja": "Polska Liga Tenisa",
       "kategoria_zrodla": "2. Liga",
       "rodzaje_gry": [
@@ -753,10 +733,10 @@
       "wojewodztwo": "",
       "szczegoly": {
         "cykl_szczegolowy": "Jesienne Mistrzostwa PLT",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fpolska-ii-liga-tenisa%2F2-liga-swiateczny-turniej-w-smolcu-2026-5729%2Finformacje",
+        "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729/informacje"
       },
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fpolska-ii-liga-tenisa%2F2-liga-swiateczny-turniej-w-smolcu-2026-5729%2Finformacje",
+      "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
       "cykl_szczegolowy": "Jesienne Mistrzostwa PLT",
       "organizacja": "Polska Liga Tenisa",
       "kategoria_zrodla": "2. Liga",
@@ -1175,6 +1155,92 @@
         "kobiety",
         "mężczyźni"
       ]
+    },
+    {
+      "id": "3e3e0e61c007cc",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. Basic+",
+      "data_od": "2027-01-01",
+      "data_do": "2027-01-01",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "kategorie": "DEBEL",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "170 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 200 zł/os. (płatność w recepcji lub w dniu wydarzenia)",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12614",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "miejsce": "TENES KLUB SPORTOWY",
+        "adres": "TENES Klub Sportowy, Warszawa",
+        "kategorie": "DEBEL",
+        "wpisowe": "170 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 200 zł/os. (płatność w recepcji lub w dniu wydarzenia)",
+        "dyrektor_turnieju": "Marta Flaszczyńska i Olek Minich",
+        "start_turnieju": "15:00",
+        "termin_zgloszen": "do 31.12 do 20:00",
+        "zapisy_url": "https://kluby.org/turnieje/12614/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12614",
+        "opis": "NOWOROCZNA PRYWATKA LAT 90.\nWyciągnij ortalion z szafy i zacznij 2027 na korcie!\nPamiętasz kolorowe dresy, kasety magnetofonowe, gumy Turbo i największe hity lat 90.? Czas\nprzenieść się w czasie! Zapraszamy na wyjątkową noworoczną prywatkę, podczas której tenis\nspotka się z klimatem szalonych lat 90. Będzie sportowa rywalizacja, muzyczne wspomnienia,\nodrobina nostalgii i przede wszystkim mnóstwo dobrej zabawy!\nDla kogo?\nTurniej deblowo-mikstowy.\nKategorie:\n• Basic+ (NTRP: 1.5–2.5) - limit par - 8\n• Open (NTRP: 3.0+) - limit par - 24\nNie masz partnera/partnerki? – Napisz do nas, pomożemy znaleźć kogoś do wspólnej tenisowej\npodróży w czasie!\nStyl obowiązuje!\nTemat: Noworoczna prywatka lat 90.!\nWyciągajcie z szaf wszystko, co najbardziej kojarzy się z tamtą dekadą! Im bardziej kolorowo,\nodważnie i oldschoolowo, tym lepiej!\nInspiracje:\n• ortalionowe dresy i szerokie spodnie,\n• legginsy, opaski, frotki i wysokie skarpety,\n• jeansowe total looki i flanelowe koszule,\n• neonowe kolory, błyszczące dodatki i okulary przeciwsłoneczne,\n• fryzury i stylówki rodem z teledysków MTV!\nNajbardziej stylowe osoby mogą liczyć na specjalną nagrodę!\nCo wyjątkowego na Was czeka?\n• Turniej deblowo-mikstowy w dwóch kategoriach.\n• Sportowa rywalizacja w noworocznym wydaniu.\n• Nagrody i upominki dla zwycięzców obu kategorii.\n• Muzyczny quiz z nagrodami – sprawdzimy, kto naprawdę zna największe hity lat 90.!\n• Wyjątkowa zasada turnieju: PRZEWIJANIE KASETY!\nZasada specjalna: PRZEWIJANIE KASETY!\nKażda para otrzymuje w meczu jedno specjalne „przewinięcie kasety”!\nCo to oznacza? W dowolnym momencie meczu możecie zdecydować, że chcecie powtórzyć\nwybrany punkt. Tak jak kiedyś przewijało się ulubiony fragment na kasecie, tak teraz możecie\ndostać drugą szansę na korcie!\nKiedy użyjecie swojego przewinięcia? To już Wasza tajemnica i element taktyki!\nAtrakcje turnieju\n• Przekąski i napoje inspirowane latami 90.\n• Kultowa oranżada Helena i inne smaki dzieciństwa."
+      },
+      "adres": "TENES Klub Sportowy, Warszawa",
+      "termin_zgloszen": "do 31.12 do 20:00",
+      "zapisy_url": "https://kluby.org/turnieje/12614/zapisy",
+      "opis": "NOWOROCZNA PRYWATKA LAT 90.\nWyciągnij ortalion z szafy i zacznij 2027 na korcie!\nPamiętasz kolorowe dresy, kasety magnetofonowe, gumy Turbo i największe hity lat 90.? Czas\nprzenieść się w czasie! Zapraszamy na wyjątkową noworoczną prywatkę, podczas której tenis\nspotka się z klimatem szalonych lat 90. Będzie sportowa rywalizacja, muzyczne wspomnienia,\nodrobina nostalgii i przede wszystkim mnóstwo dobrej zabawy!\nDla kogo?\nTurniej deblowo-mikstowy.\nKategorie:\n• Basic+ (NTRP: 1.5–2.5) - limit par - 8\n• Open (NTRP: 3.0+) - limit par - 24\nNie masz partnera/partnerki? – Napisz do nas, pomożemy znaleźć kogoś do wspólnej tenisowej\npodróży w czasie!\nStyl obowiązuje!\nTemat: Noworoczna prywatka lat 90.!\nWyciągajcie z szaf wszystko, co najbardziej kojarzy się z tamtą dekadą! Im bardziej kolorowo,\nodważnie i oldschoolowo, tym lepiej!\nInspiracje:\n• ortalionowe dresy i szerokie spodnie,\n• legginsy, opaski, frotki i wysokie skarpety,\n• jeansowe total looki i flanelowe koszule,\n• neonowe kolory, błyszczące dodatki i okulary przeciwsłoneczne,\n• fryzury i stylówki rodem z teledysków MTV!\nNajbardziej stylowe osoby mogą liczyć na specjalną nagrodę!\nCo wyjątkowego na Was czeka?\n• Turniej deblowo-mikstowy w dwóch kategoriach.\n• Sportowa rywalizacja w noworocznym wydaniu.\n• Nagrody i upominki dla zwycięzców obu kategorii.\n• Muzyczny quiz z nagrodami – sprawdzimy, kto naprawdę zna największe hity lat 90.!\n• Wyjątkowa zasada turnieju: PRZEWIJANIE KASETY!\nZasada specjalna: PRZEWIJANIE KASETY!\nKażda para otrzymuje w meczu jedno specjalne „przewinięcie kasety”!\nCo to oznacza? W dowolnym momencie meczu możecie zdecydować, że chcecie powtórzyć\nwybrany punkt. Tak jak kiedyś przewijało się ulubiony fragment na kasecie, tak teraz możecie\ndostać drugą szansę na korcie!\nKiedy użyjecie swojego przewinięcia? To już Wasza tajemnica i element taktyki!\nAtrakcje turnieju\n• Przekąski i napoje inspirowane latami 90.\n• Kultowa oranżada Helena i inne smaki dzieciństwa.",
+      "dyrektor_turnieju": "Marta Flaszczyńska i Olek Minich",
+      "start_turnieju": "15:00",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "grupy_uczestnikow": []
+    },
+    {
+      "id": "644c0a17aa3879",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. OPEN",
+      "data_od": "2027-01-01",
+      "data_do": "2027-01-01",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "kategorie": "DEBEL",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "170 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 200 zł/os. (płatność w recepcji lub w dniu wydarzenia)",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12615",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "miejsce": "TENES KLUB SPORTOWY",
+        "adres": "TENES Klub Sportowy, Warszawa",
+        "kategorie": "DEBEL",
+        "wpisowe": "170 zł/os. (przy płatności on-line przez kluby.org do 20:00 w piątek poprzedzający turniej) lub 200 zł/os. (płatność w recepcji lub w dniu wydarzenia)",
+        "dyrektor_turnieju": "Marta Flaszczyńska i Olek Minich",
+        "start_turnieju": "15:00",
+        "termin_zgloszen": "do 31.12 do 20:00",
+        "zapisy_url": "https://kluby.org/turnieje/12615/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12615",
+        "opis": "NOWOROCZNA PRYWATKA LAT 90.\nWyciągnij ortalion z szafy i zacznij 2027 na korcie!\nPamiętasz kolorowe dresy, kasety magnetofonowe, gumy Turbo i największe hity lat 90.? Czas\nprzenieść się w czasie! Zapraszamy na wyjątkową noworoczną prywatkę, podczas której tenis\nspotka się z klimatem szalonych lat 90. Będzie sportowa rywalizacja, muzyczne wspomnienia,\nodrobina nostalgii i przede wszystkim mnóstwo dobrej zabawy!\nDla kogo?\nTurniej deblowo-mikstowy.\nKategorie:\n• Basic+ (NTRP: 1.5–2.5) - limit par - 8\n• Open (NTRP: 3.0+) - limit par - 24\nNie masz partnera/partnerki? – Napisz do nas, pomożemy znaleźć kogoś do wspólnej tenisowej\npodróży w czasie!\nStyl obowiązuje!\nTemat: Noworoczna prywatka lat 90.!\nWyciągajcie z szaf wszystko, co najbardziej kojarzy się z tamtą dekadą! Im bardziej kolorowo,\nodważnie i oldschoolowo, tym lepiej!\nInspiracje:\n• ortalionowe dresy i szerokie spodnie,\n• legginsy, opaski, frotki i wysokie skarpety,\n• jeansowe total looki i flanelowe koszule,\n• neonowe kolory, błyszczące dodatki i okulary przeciwsłoneczne,\n• fryzury i stylówki rodem z teledysków MTV!\nNajbardziej stylowe osoby mogą liczyć na specjalną nagrodę!\nCo wyjątkowego na Was czeka?\n• Turniej deblowo-mikstowy w dwóch kategoriach.\n• Sportowa rywalizacja w noworocznym wydaniu.\n• Nagrody i upominki dla zwycięzców obu kategorii.\n• Muzyczny quiz z nagrodami – sprawdzimy, kto naprawdę zna największe hity lat 90.!\n• Wyjątkowa zasada turnieju: PRZEWIJANIE KASETY!\nZasada specjalna: PRZEWIJANIE KASETY!\nKażda para otrzymuje w meczu jedno specjalne „przewinięcie kasety”!\nCo to oznacza? W dowolnym momencie meczu możecie zdecydować, że chcecie powtórzyć\nwybrany punkt. Tak jak kiedyś przewijało się ulubiony fragment na kasecie, tak teraz możecie\ndostać drugą szansę na korcie!\nKiedy użyjecie swojego przewinięcia? To już Wasza tajemnica i element taktyki!\nAtrakcje turnieju\n• Przekąski i napoje inspirowane latami 90.\n• Kultowa oranżada Helena i inne smaki dzieciństwa."
+      },
+      "adres": "TENES Klub Sportowy, Warszawa",
+      "termin_zgloszen": "do 31.12 do 20:00",
+      "zapisy_url": "https://kluby.org/turnieje/12615/zapisy",
+      "opis": "NOWOROCZNA PRYWATKA LAT 90.\nWyciągnij ortalion z szafy i zacznij 2027 na korcie!\nPamiętasz kolorowe dresy, kasety magnetofonowe, gumy Turbo i największe hity lat 90.? Czas\nprzenieść się w czasie! Zapraszamy na wyjątkową noworoczną prywatkę, podczas której tenis\nspotka się z klimatem szalonych lat 90. Będzie sportowa rywalizacja, muzyczne wspomnienia,\nodrobina nostalgii i przede wszystkim mnóstwo dobrej zabawy!\nDla kogo?\nTurniej deblowo-mikstowy.\nKategorie:\n• Basic+ (NTRP: 1.5–2.5) - limit par - 8\n• Open (NTRP: 3.0+) - limit par - 24\nNie masz partnera/partnerki? – Napisz do nas, pomożemy znaleźć kogoś do wspólnej tenisowej\npodróży w czasie!\nStyl obowiązuje!\nTemat: Noworoczna prywatka lat 90.!\nWyciągajcie z szaf wszystko, co najbardziej kojarzy się z tamtą dekadą! Im bardziej kolorowo,\nodważnie i oldschoolowo, tym lepiej!\nInspiracje:\n• ortalionowe dresy i szerokie spodnie,\n• legginsy, opaski, frotki i wysokie skarpety,\n• jeansowe total looki i flanelowe koszule,\n• neonowe kolory, błyszczące dodatki i okulary przeciwsłoneczne,\n• fryzury i stylówki rodem z teledysków MTV!\nNajbardziej stylowe osoby mogą liczyć na specjalną nagrodę!\nCo wyjątkowego na Was czeka?\n• Turniej deblowo-mikstowy w dwóch kategoriach.\n• Sportowa rywalizacja w noworocznym wydaniu.\n• Nagrody i upominki dla zwycięzców obu kategorii.\n• Muzyczny quiz z nagrodami – sprawdzimy, kto naprawdę zna największe hity lat 90.!\n• Wyjątkowa zasada turnieju: PRZEWIJANIE KASETY!\nZasada specjalna: PRZEWIJANIE KASETY!\nKażda para otrzymuje w meczu jedno specjalne „przewinięcie kasety”!\nCo to oznacza? W dowolnym momencie meczu możecie zdecydować, że chcecie powtórzyć\nwybrany punkt. Tak jak kiedyś przewijało się ulubiony fragment na kasecie, tak teraz możecie\ndostać drugą szansę na korcie!\nKiedy użyjecie swojego przewinięcia? To już Wasza tajemnica i element taktyki!\nAtrakcje turnieju\n• Przekąski i napoje inspirowane latami 90.\n• Kultowa oranżada Helena i inne smaki dzieciństwa.",
+      "dyrektor_turnieju": "Marta Flaszczyńska i Olek Minich",
+      "start_turnieju": "15:00",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "grupy_uczestnikow": []
     },
     {
       "id": "1ec1ad49b0dce9",
@@ -3525,16 +3591,16 @@
       ]
     }
   ],
-  "regiony_aktualizacja_utc": "2026-12-18T10:37:46+00:00",
+  "regiony_aktualizacja_utc": "2026-12-19T10:05:43+00:00",
   "liczba_turniejow_bez_wojewodztwa": 6,
-  "szczegoly_aktualizacja_utc": "2026-12-18T10:40:28+00:00",
-  "szczegoly_pobrano_w_tym_przebiegu": 27,
-  "szczegoly_bledy_w_tym_przebiegu": 4,
+  "szczegoly_aktualizacja_utc": "2026-12-19T10:06:45+00:00",
+  "szczegoly_pobrano_w_tym_przebiegu": 47,
+  "szczegoly_bledy_w_tym_przebiegu": 0,
   "liczba_wg_organizacji": {
     "Cuply": 10,
-    "Kluby.org": 41,
+    "Kluby.org": 44,
     "Polska Liga Tenisa": 9,
-    "TOP PZT": 16
+    "TOP PZT": 15
   },
   "filtry": {
     "organizacje": [
@@ -3580,13 +3646,13 @@
   },
   "jakosc_normalizacji": {
     "liczba_bez_rodzaju_gry": 0,
-    "liczba_bez_grupy_uczestnikow": 30,
+    "liczba_bez_grupy_uczestnikow": 33,
     "przyklady_bez_rodzaju_gry": []
   },
   "kontrola_jakosci": {
-    "sprawdzono_utc": "2026-12-18T10:40:28+00:00",
-    "liczba_przed": 76,
-    "liczba_po": 76,
+    "sprawdzono_utc": "2026-12-19T10:06:45+00:00",
+    "liczba_przed": 78,
+    "liczba_po": 78,
     "odrzucono": 0,
     "zasada": "PZT: odrzucamy wielotygodniowe ligi/challenge oraz trwające rekordy bez drabinki i meczów co najmniej 7 dni po starcie"
   }

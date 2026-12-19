@@ -1,15 +1,15 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-18T10:37:40+00:00",
-  "liczba_turniejow": 45,
+  "pobrano_utc": "2026-12-19T10:05:36+00:00",
+  "liczba_turniejow": 48,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 37
+      "liczba": 38
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 20
+      "liczba": 22
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -95,6 +95,16 @@
     },
     {
       "zrodlo": "Kluby.org",
+      "nazwa": "Debel",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19",
+      "miasto": "Włocławek",
+      "miejsce": "Włocławski Klub Tenisowy, Włocławek",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12616"
+    },
+    {
+      "zrodlo": "Kluby.org",
       "nazwa": "Indywidualny turniej dla początkujących o Puchar firmy Skład Materiałów Budowlanych Replin Sp j.",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
@@ -152,6 +162,26 @@
       "miejsce": "Perun Wesoła, Warszawa",
       "kategorie": "DEBEL (Debel Mężczyzn) DEBEL KOBIETY (Debel Kobiet)",
       "url": "https://kluby.org/turnieje/12527"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. Basic+",
+      "data_od": "2027-01-01",
+      "data_do": "2027-01-01",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12614"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. OPEN",
+      "data_od": "2027-01-01",
+      "data_do": "2027-01-01",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12615"
     },
     {
       "zrodlo": "Kluby.org",
