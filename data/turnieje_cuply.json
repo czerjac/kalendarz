@@ -1,35 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-19T10:04:42+00:00",
+  "pobrano_utc": "2026-12-20T10:10:50+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Świąteczny Challenger Stargard - dla średniozaawansowanych do 4.0 NTRP",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2"
-    },
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "MAJERAN - ZOOM Tenis CUP X (Futures do 2.5 NTRP)",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Szczecin",
-      "miejsce": "Zoom Tennis Academy, Szczecin",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Świąteczny Masters Stargard - dla zaawansowanych",
@@ -133,6 +107,32 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Ladies Stargard 24.01 dla kobiet",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24",
+      "miasto": "Stargard",
+      "miejsce": "Stargardzki Ośrodek Tenisowy, Stargard",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-ladies-stargard-2401-dla-kobiet"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Futures Stargard 30.01 dla początkujących do 2.5 NTRP",
+      "data_od": "2027-01-30",
+      "data_do": "2027-01-30",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-futures-stargard-3001-dla-poczatkujacych-do-25-ntrp"
     }
   ]
 }

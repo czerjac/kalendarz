@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-19T10:05:36+00:00",
-  "liczba_turniejow": 48,
+  "pobrano_utc": "2026-12-20T10:11:43+00:00",
+  "liczba_turniejow": 42,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 38
+      "liczba": 39
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -35,16 +35,6 @@
   "turnieje": [
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "Świąteczny Turniej Mikstowy Ino-Cup 2026",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Inowrocław",
-      "miejsce": "CT Set Point, Inowrocław",
-      "kategorie": "DEBEL MIKST",
-      "url": "https://kluby.org/turnieje/12500"
-    },
-    {
-      "zrodlo": "Kluby.org",
       "nazwa": "Grand Prix Mazowsza Masters",
       "data_od": "2026-12-19",
       "data_do": "2026-12-20",
@@ -52,56 +42,6 @@
       "miejsce": "Park Tennis Academy, Warszawa",
       "kategorie": "OPEN JUNIORZY U12 JUNIORZY U14 JUNIORZY U16 JUNIORZY U18",
       "url": "https://kluby.org/turnieje/12524"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Świąteczny Wewnętrzny Singlowy Turniej - kat. BASIC+",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12407"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Świąteczny Wewnętrzny Singlowy Turniej - kat. CLUB i CLUB+",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12408"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Świąteczny Wewnętrzny Singlowy Turniej - kat. PRO",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12409"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Swiąteczny MIKST",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Wyszków",
-      "miejsce": "Tenis w Rybienku Leśnym, Wyszków",
-      "kategorie": "DEBEL MIKST",
-      "url": "https://kluby.org/turnieje/12587"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Debel",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-19",
-      "miasto": "Włocławek",
-      "miejsce": "Włocławski Klub Tenisowy, Włocławek",
-      "kategorie": "DEBEL",
-      "url": "https://kluby.org/turnieje/12616"
     },
     {
       "zrodlo": "Kluby.org",
