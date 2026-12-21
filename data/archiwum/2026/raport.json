@@ -1,15 +1,20 @@
 {
   "rok": 2026,
-  "aktualizacja_utc": "2026-12-14T23:31:50+00:00",
-  "bledy_zrodel": [],
+  "aktualizacja_utc": "2026-12-21T13:37:26+00:00",
+  "bledy_zrodel": [
+    {
+      "zrodlo": "Cuply",
+      "blad": "TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://cuply.pl/turnieje?sortuj=zakonczone&page=1\", waiting until \"domcontentloaded\"\n"
+    }
+  ],
   "liczba_rekordow_zrodlowych": {
-    "PZT TOP": 183,
+    "PZT TOP": 186,
     "TKKF Skanda": 33,
     "Cuply": 53,
     "PLT": 526,
-    "Kluby.org": 560
+    "Kluby.org": 570
   },
-  "liczba_po_filtrze_dat_i_roku": 1355,
+  "liczba_po_filtrze_dat_i_roku": 1368,
   "liczba_odrzuconych_jakosc": 3,
   "odrzucone_jakosc": [
     {
@@ -45,22 +50,22 @@
       ]
     }
   ],
-  "liczba_po_kontroli_jakosci": 1352,
+  "liczba_po_kontroli_jakosci": 1365,
   "liczba_potencjalnych_par_duplikatow": 0,
-  "liczba_niezweryfikowanych": 570,
+  "liczba_niezweryfikowanych": 581,
   "liczba_wg_statusu_archiwum": {
-    "niezweryfikowany": 570,
-    "rozegrany": 170,
+    "niezweryfikowany": 581,
+    "rozegrany": 172,
     "zakonczony_wg_zrodla": 612
   },
   "audyt": {
-    "aktualizacja_utc": "2026-12-14T23:31:56+00:00",
-    "pzt_liczba": 181,
-    "pzt_szczegoly_pobrane_w_tym_przebiegu": 7,
+    "aktualizacja_utc": "2026-12-21T13:37:30+00:00",
+    "pzt_liczba": 184,
+    "pzt_szczegoly_pobrane_w_tym_przebiegu": 5,
     "pzt_bledy_szczegolow": 0,
-    "pzt_z_miastem": 181,
-    "pzt_z_potwierdzonymi_wynikami": 170,
-    "pzt_bez_potwierdzonych_wynikow": 11,
+    "pzt_z_miastem": 184,
+    "pzt_z_potwierdzonymi_wynikami": 172,
+    "pzt_bez_potwierdzonych_wynikow": 12,
     "liczba_kandydatow_duplikatow": 0,
     "kandydaci_wg_pewnosci": {}
   }
