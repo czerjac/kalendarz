@@ -3355,14 +3355,15 @@
         "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "Debel Mikst 35+ Zima z WARS-em 2026/27",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:14+00:00",
       "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:15+00:00",
-      "wersja_parsera": 2
+      "wersja_parsera": 2,
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "8a76339fa4fb0e": {
       "id": "8a76339fa4fb0e",
@@ -3385,7 +3386,7 @@
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-01-10",
       "data_do": "2027-01-10",
@@ -3402,7 +3403,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL KOBIETY",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3410,16 +3411,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12097/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12097",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel Kobiet 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-01-17",
       "data_do": "2027-01-17",
-      "ostatnia_proba_utc": "2026-12-18T10:40:20+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-18T10:40:21+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:30+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:30+00:00",
       "wersja_parsera": 2
     },
     "c27e0a4b5bf5a6": {
@@ -3431,7 +3432,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL MIKST",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3439,16 +3440,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12087/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12087",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel Mikst 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-01-24",
       "data_do": "2027-01-24",
-      "ostatnia_proba_utc": "2026-12-14T20:58:24+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:25+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:31+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:32+00:00",
       "wersja_parsera": 2
     },
     "2582e29e34ecea": {
@@ -3460,7 +3461,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3468,16 +3469,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12092/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12092",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-02-14",
       "data_do": "2027-02-14",
-      "ostatnia_proba_utc": "2026-12-14T20:58:27+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:28+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:35+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:36+00:00",
       "wersja_parsera": 2
     },
     "d1cd4953e359fc": {
@@ -3489,7 +3490,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL KOBIETY",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3497,16 +3498,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12098/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12098",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel Kobiet 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-02-21",
       "data_do": "2027-02-21",
-      "ostatnia_proba_utc": "2026-12-14T20:58:28+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:29+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:37+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:38+00:00",
       "wersja_parsera": 2
     },
     "0e4360072814c1": {
@@ -3518,7 +3519,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL MIKST",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3526,16 +3527,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12088/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12088",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel Mikst 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-02-28",
       "data_do": "2027-02-28",
-      "ostatnia_proba_utc": "2026-12-14T20:58:30+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:31+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:38+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:39+00:00",
       "wersja_parsera": 2
     },
     "d6960e60763b68": {
@@ -3547,7 +3548,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3555,16 +3556,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12093/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12093",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-03-07",
       "data_do": "2027-03-07",
-      "ostatnia_proba_utc": "2026-12-14T20:58:31+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:32+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:40+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:41+00:00",
       "wersja_parsera": 2
     },
     "9da5e6c2a1ff3c": {
@@ -3576,7 +3577,7 @@
         "miejsce": "TKKF WARS",
         "adres": "TKKF Wars, Warszawa",
         "kategorie": "DEBEL KOBIETY",
-        "wpisowe": "130 zł/os",
+        "wpisowe": "150 zł/os",
         "dyrektor_turnieju": "Maciej Żytkiewicz",
         "telefon_organizatora": "602 605 845",
         "email_organizatora": "aup@wp.pl",
@@ -3584,16 +3585,16 @@
         "termin_zgloszen": "Do każdego piątku (do godz. 11.00 ) poprzedzającego zawody",
         "zapisy_url": "https://kluby.org/turnieje/12099/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12099",
-        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 130 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
+        "opis": "Regulamin:\n1. Turnieje wyłącznie dla „wiecznych” amatorów(ek) nie mających nigdy do czynienia z wyczynowym tenisem, nigdy nie notowanych na listach zawodniczych dowolnych federacji i dowolnych kategorii wiekowych. Każda para podlega weryfikacji „siły” przez organizatora.\n2. W każdym turnieju będziemy zbierać punkty do rankingu, na koniec cyklu 16-cie najlepszych osób (8 par) zagra w Turnieju Masters.\n3. Szczegóły punktacji: 1m (ilość par x 2 pkt), 2-gie 2 punkty mniej, 3-cie kolejne 2 pkt mniej… Klasyfikacja będzie indywidualna, podczas cyklu można dowolnie zmieniać partnerów(ki).\n4. Wpisowe 150 zł/os\n5. Zapewniamy dużo gry, także z myślą i teoretycznie słabszych, tzn. rozgrywki w grupach + PLAY-OFF + mecze/turnieje pocieszenia o dalsze miejsca, drobny poczęstunek dla uczestników i symboliczne nagrody dla zwycięzców.\n6. Na koniec cyklu pierwsza trójka w rankingu otrzyma pamiątkowe puchary, a „medaliści” w Turnieju Masters - oprócz pucharów - otrzymają symboliczne nagrody.\n7. Zapisy i szczegóły: Maciej Żytkiewicz 602 605 845 aup@wp.pl\n8. Ilość miejsc ograniczona: 12 par.\n9. Zapisy najpóźniej do każdego piątku (do godz. 11.00 ) poprzedzającego zawody. Także pojedynczo - pomagam w znalezieniu partnera(ki).",
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Debel Kobiet 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-03-14",
       "data_do": "2027-03-14",
-      "ostatnia_proba_utc": "2026-12-14T20:58:33+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:34+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:41+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:42+00:00",
       "wersja_parsera": 2
     },
     "5fae69a0700fb4": {
@@ -3616,12 +3617,12 @@
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Masters Debel Mikst 35+ Zima z WARS-em 2026/27 (na zaproszenie)",
       "data_od": "2027-03-21",
       "data_do": "2027-03-21",
-      "ostatnia_proba_utc": "2026-12-14T20:58:34+00:00",
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:35+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:43+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:44+00:00",
       "wersja_parsera": 2
     },
     "82288acc94f446": {
@@ -5793,14 +5794,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/errors/404",
         "szczegoly_url": "https://polskaligatenisa.pl/errors/404"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "DEBEL. Grand Prix SPIN-u II 2026",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:06+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:07+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:07+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "db65267f0e2c15": {
       "id": "db65267f0e2c15",
@@ -7500,7 +7502,7 @@
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Masters Debel 35+ Zima z WARS-em 2026/27 (na zaproszenie)",
       "data_od": "2027-04-04",
       "data_do": "2027-04-04",
@@ -7528,7 +7530,7 @@
         "kontakt": "602 605 845 | aup@wp.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Masters Debel Kobiet 35+ Zima z WARS-em 2026/27 (na zaproszenie)",
       "data_od": "2027-04-11",
       "data_do": "2027-04-11",
@@ -9403,7 +9405,7 @@
         "adres": "Przytok Tennis Club, Golfowa 1, Zielona Góra"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Otwarte Mistrzostwa Zielonej Góry dla średniozaawansowanych do 4.0 NTRP",
       "data_od": "2027-01-10",
       "data_do": "2027-01-10",
@@ -11023,13 +11025,13 @@
         "szczegoly_url": "https://kluby.org/turnieje/12402"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Game, Set, Love!",
       "data_od": "2027-02-13",
       "data_do": "2027-02-13",
-      "ostatnia_proba_utc": "2026-12-14T20:58:25+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:34+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:58:26+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:35+00:00"
     },
     "15b07111bcbd45": {
       "id": "15b07111bcbd45",
@@ -11643,14 +11645,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "PLT 45+. Finały Jesiennych Mistrzostw Polski 2026",
       "data_od": "2026-12-19",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:11:56+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:58+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:58+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "6a80047f26aba0": {
       "id": "6a80047f26aba0",
@@ -11661,14 +11664,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/errors/404",
         "szczegoly_url": "https://polskaligatenisa.pl/errors/404"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "PLT KOBIET. Finały Jesiennych Mistrzostw Polski 2026",
       "data_od": "2026-12-19",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:11:59+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:00+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:00+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "81c07b23a6c314": {
       "id": "81c07b23a6c314",
@@ -11949,7 +11953,7 @@
         "typ_gry": "Gra pojedyncza; Mężczyźni"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "LEGIA WINTER OPEN",
       "data_od": "2027-02-06",
       "data_do": "2027-02-08",
@@ -12312,7 +12316,7 @@
         "szczegoly_url": "https://kluby.org/turnieje/12471"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Turniej Prima Aprilis (losowany mixt)",
       "data_od": "2027-04-03",
       "data_do": "2027-04-03",
@@ -12793,7 +12797,7 @@
         "zapisy_url": "https://polskaligatenisa.pl/errors/404",
         "szczegoly_url": "https://polskaligatenisa.pl/errors/404"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "2. LIGA. Otwarte Zimowe Mistrzostwa Elbląga 2026",
       "data_od": "2026-12-20",
@@ -12801,7 +12805,7 @@
       "ostatnia_proba_utc": "2026-12-20T10:12:00+00:00",
       "wersja_parsera": 2,
       "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:02+00:00",
-      "usuniety_z_kalendarza_utc": "2026-11-17T13:31:32+00:00"
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "784fc6f7e923ae": {
       "id": "784fc6f7e923ae",
@@ -12817,7 +12821,7 @@
         "szczegoly_url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych",
         "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "Świąteczny Masters Stargard - dla zaawansowanych",
       "data_od": "2026-12-20",
@@ -12825,7 +12829,7 @@
       "ostatnia_proba_utc": "2026-12-20T10:11:50+00:00",
       "wersja_parsera": 2,
       "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:51+00:00",
-      "usuniety_z_kalendarza_utc": "2026-11-26T13:57:01+00:00"
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "770b73abad7ec2": {
       "id": "770b73abad7ec2",
@@ -13263,14 +13267,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772/informacje"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "PUCHAR PLT. Jesienne Mistrzostwa Ożarowa Mazowieckiego 2026",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:04+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:05+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:05+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "9ce035a5cbe0f3": {
       "id": "9ce035a5cbe0f3",
@@ -13374,7 +13379,7 @@
         "kontakt": "600 333 398"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES GPM DEBEL KOBIET",
       "data_od": "2027-01-09",
       "data_do": "2027-01-09",
@@ -13402,7 +13407,7 @@
         "kontakt": "600 333 398"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
       "data_od": "2027-01-09",
       "data_do": "2027-01-09",
@@ -13432,7 +13437,7 @@
         "kontakt": "692329071"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES GPM Single Cup OPEN",
       "data_od": "2027-01-23",
       "data_do": "2027-01-23",
@@ -13460,7 +13465,7 @@
         "kontakt": "692329071"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
       "data_od": "2027-01-23",
       "data_do": "2027-01-23",
@@ -13490,7 +13495,7 @@
         "kontakt": "514 827 552"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES GPM DEBEL CUP",
       "data_od": "2027-01-30",
       "data_do": "2027-01-30",
@@ -13518,7 +13523,7 @@
         "kontakt": "514 827 552"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
       "data_od": "2027-01-30",
       "data_do": "2027-01-30",
@@ -13593,14 +13598,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728/informacje"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "1. LIGA. Świąteczny Turniej w Smolcu 2026",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:07+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:08+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:08+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "c169318987b17a": {
       "id": "c169318987b17a",
@@ -13612,14 +13618,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752/informacje"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "1. LIGA. Świąteczny Turniej Olszynki Grochowskiej 2026",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:10+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:11+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:11+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "ab2b1214714712": {
       "id": "ab2b1214714712",
@@ -13631,14 +13638,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753/informacje"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "2. LIGA. Świąteczny Turniej Olszynki Grochowskiej 2026",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:12+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:13+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:13+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "0a1ee5aa2899e2": {
       "id": "0a1ee5aa2899e2",
@@ -13718,13 +13726,13 @@
         "adres": "Baltic Tennis Club Kołobrzeg, Gen. Władysława Sikorskiego 1, Kołobrzeg"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Cuply Masters Kołobrzeg - dla zaawansowanych",
       "data_od": "2026-12-27",
       "data_do": "2026-12-27",
-      "ostatnia_proba_utc": "2026-12-20T10:11:52+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:21+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:52+00:00",
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:22+00:00",
       "usuniety_z_kalendarza_utc": "2026-11-24T14:55:11+00:00"
     },
     "d7a6457c64c810": {
@@ -13773,14 +13781,15 @@
         "typ_gry": "Gra pojedyncza; Mężczyźni; Grupowo-pucharowy 12",
         "opis": "05-500 Siedliska, Mostowa 4"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "SMECZ PIASECZNO",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:11:49+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:50+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:50+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "fa638e6306571b": {
       "id": "fa638e6306571b",
@@ -13804,14 +13813,15 @@
         "opis": "SINGIEL MĘŻCZYZN i KOBIET: PRZEDŚWIĄTECZNE SINGLE\nLosowanie i plan gier w sobotę popołudniu.\nSystem gier: grupowo- pucharowy, minimum dwa mecze do rozegrania\nWpisowe 180 zł/os. - płatność do piątku online przez system kluby.org lub przelew na konta\nKacper Borucki Tennis Solutions\n69 1950 0001 2006 0017 4608 0001\nPoczęstunek i starter dla wszystkich uczestników.",
         "kontakt": "5025937034 | info@teniswesola.pl"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "Przedświąteczne Single",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:15+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:16+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:16+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "985068c563cb62": {
       "id": "985068c563cb62",
@@ -13835,13 +13845,13 @@
         "opis": "05-500 Siedliska, Mostowa 4"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "SMECZ PIASECZNO",
       "data_od": "2026-12-27",
       "data_do": "2026-12-27",
-      "ostatnia_proba_utc": "2026-12-20T10:11:52+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:22+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:53+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:23+00:00"
     },
     "bca49f2caf7814": {
       "id": "bca49f2caf7814",
@@ -13866,13 +13876,13 @@
         "kontakt": "5025937034 | info@teniswesola.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Poświąteczne Deble",
       "data_od": "2026-12-27",
       "data_do": "2026-12-27",
-      "ostatnia_proba_utc": "2026-12-20T10:12:18+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:28+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:19+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:29+00:00"
     },
     "5e6e54f5ad2fa8": {
       "id": "5e6e54f5ad2fa8",
@@ -13896,7 +13906,7 @@
         "opis": "05-500 Siedliska, Mostowa 4"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "SMECZ PIASECZNO",
       "data_od": "2027-01-03",
       "data_do": "2027-01-03",
@@ -13927,7 +13937,7 @@
         "kontakt": "5025937034 | info@teniswesola.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Noworoczne Miksty",
       "data_od": "2027-01-03",
       "data_do": "2027-01-03",
@@ -13954,7 +13964,7 @@
         "kontakt": "530338024"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Mixt Americano",
       "data_od": "2027-01-30",
       "data_do": "2027-01-30",
@@ -14182,14 +14192,15 @@
         "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729/informacje"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "2. LIGA. Świąteczny Turniej w Smolcu 2026",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:09+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:10+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:10+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "d8173f23e052db": {
       "id": "d8173f23e052db",
@@ -14213,7 +14224,7 @@
         "opis": "37-450 Stalowa Wola, Skoczyńskiego 3 www www.mktstalowawola.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TRZECH KRÓLI - TURNIEJ MIKSTA",
       "data_od": "2027-01-06",
       "data_do": "2027-01-06",
@@ -14243,7 +14254,7 @@
         "opis": "37-450 Stalowa Wola, Skoczyńskiego 3 www www.mktstalowawola.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "GRAND PRIX STALOWEJ WOLI AMATORÓW",
       "data_od": "2027-01-09",
       "data_do": "2027-01-10",
@@ -14271,7 +14282,7 @@
         "kontakt": "455 523 023"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES GPM MIKST CUP CZASÓWKA - 30 MIN",
       "data_od": "2027-01-16",
       "data_do": "2027-01-16",
@@ -14299,7 +14310,7 @@
         "kontakt": "455 523 023"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ KOBIETY - Turniej Wewnętrzny tylko dla Klubowiczek",
       "data_od": "2027-01-16",
       "data_do": "2027-01-16",
@@ -14378,14 +14389,15 @@
         "opis": "System gier grupowo pucharowy\npuchary, poczęstunek\nlimit 20 osób\nstart grup o 8, 10 i 14, w miarę możliwości można wybrać godzinę.\nlosowanie i plan gier w sobotę do południa na stronie https://www.facebook.com/profile.php?id=100034329372017",
         "kontakt": "508372995"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "Indywidualny turniej dla początkujących o Puchar firmy Skład Materiałów Budowlanych Replin Sp j.",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:12:02+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:03+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:03+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "a5b348924d68df": {
       "id": "a5b348924d68df",
@@ -14408,7 +14420,7 @@
         "kontakt": "798111065 | m.pods1234@gmail.com"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Deblowe Soboty",
       "data_od": "2027-01-09",
       "data_do": "2027-01-09",
@@ -14432,7 +14444,7 @@
         "kontakt": "530338024"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Turniej singlowy",
       "data_od": "2027-06-12",
       "data_do": "2027-06-12",
@@ -14457,7 +14469,7 @@
         "kontakt": "530338024"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Turniej deblowy",
       "data_od": "2027-06-19",
       "data_do": "2027-06-19",
@@ -14486,7 +14498,7 @@
         "kontakt": "533304300 | strefasporturzeszow@gmail.com"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Turniej o Puchar Prezesa Podkarpackiej Izby Lekarskiej - Kwiecień 2027",
       "data_od": "2027-04-10",
       "data_do": "2027-04-11",
@@ -14542,13 +14554,13 @@
         "kontakt": "508372995"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Indywidualny Turniej Kobiet",
       "data_od": "2026-12-27",
       "data_do": "2026-12-27",
-      "ostatnia_proba_utc": "2026-12-20T10:12:17+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:26+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:12:18+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:28+00:00"
     },
     "cab1f619f2e697": {
       "id": "cab1f619f2e697",
@@ -14572,7 +14584,7 @@
         "opis": "47-232 Kędzierzyn-Koźle, Bol.Śmiałego 2"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-01-09",
       "data_do": "2027-01-10",
@@ -14602,7 +14614,7 @@
         "opis": "47-232 Kędzierzyn-Koźle, Bol.Śmiałego 2"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-01-23",
       "data_do": "2027-01-24",
@@ -14685,14 +14697,15 @@
         "typ_gry": "Gra podwójna; Mężczyźni; Grupowo-pucharowy 12",
         "opis": "62-800 Kalisz,ul. Domowa 5/11 Kryte korty tenisowe OSRiR www ktt.kalisz.pl"
       },
-      "aktywny_w_kalendarzu": true,
+      "aktywny_w_kalendarzu": false,
       "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
       "nazwa": "Zimowe Mistrzostwa Kalisza w grach podwójnych",
       "data_od": "2026-12-18",
       "data_do": "2026-12-20",
       "ostatnia_proba_utc": "2026-12-20T10:11:48+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:49+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:49+00:00",
+      "usuniety_z_kalendarza_utc": "2026-12-21T11:53:21+00:00"
     },
     "65fa0c60ead61c": {
       "id": "65fa0c60ead61c",
@@ -14791,7 +14804,7 @@
         "adres": "Zoom Tennis Academy, Lubieszyńska 10A, Szczecin / Mierzyn"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "DUO ZOOM & BREJK Open V - turniej deblowy w formule Pro-AM",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02",
@@ -14864,7 +14877,7 @@
         "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Cuply Challenger Stargard 9.01 średniozaawansowani (do 4.0/1700 ELO)",
       "data_od": "2027-01-09",
       "data_do": "2027-01-10",
@@ -14934,7 +14947,7 @@
         "adres": "Tennis Arena, Aleja Wojska Polskiego 246, Szczecin"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "SLT Mexicano Masters (Ekstraliga, Ultraliga) - 1 kolejka 15.01",
       "data_od": "2027-01-15",
       "data_do": "2027-01-15",
@@ -14964,7 +14977,7 @@
         "opis": "47-232 Kędzierzyn-Koźle, Bol.Śmiałego 2"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-02-13",
       "data_do": "2027-02-14",
@@ -14994,7 +15007,7 @@
         "opis": "47-232 Kędzierzyn-Koźle, Bol.Śmiałego 2"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-02-20",
       "data_do": "2027-02-21",
@@ -15024,7 +15037,7 @@
         "opis": "47-232 Kędzierzyn-Koźle, Bol.Śmiałego 2"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-03-06",
       "data_do": "2027-03-07",
@@ -15052,7 +15065,7 @@
         "kontakt": "697 710 624 | ctzwierzyniec@gmail.com"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Noworoczny Turniej Deblowy Kobiet",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02",
@@ -15076,7 +15089,7 @@
         "adres": "Baltic Tennis Club Kołobrzeg, Gen. Władysława Sikorskiego 1, Kołobrzeg"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Cuply Masters Kołobrzeg 17.01 - dla zaawansowanych",
       "data_od": "2027-01-17",
       "data_do": "2027-01-17",
@@ -15106,13 +15119,13 @@
         "opis": "37-450 Stalowa Wola, Skoczyńskiego 3 www www.mktstalowawola.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "VII Halowe Mistrzostwa Podkarpacia Amatorów 2027",
       "data_od": "2027-02-27",
       "data_do": "2027-02-28",
-      "ostatnia_proba_utc": "2026-12-14T20:57:50+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:25+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:57:50+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:25+00:00"
     },
     "d2f8ba7357defd": {
       "id": "d2f8ba7357defd",
@@ -15136,13 +15149,13 @@
         "opis": "47-232 Kędzierzyn-Koźle, Bol.Śmiałego 2"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-03-13",
       "data_do": "2027-03-14",
-      "ostatnia_proba_utc": "2026-12-14T20:57:51+00:00",
+      "ostatnia_proba_utc": "2026-12-21T11:53:25+00:00",
       "wersja_parsera": 2,
-      "ostatnie_poprawne_pobranie_utc": "2026-12-14T20:57:51+00:00"
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:25+00:00"
     },
     "bb9d6f6152d2b3": {
       "id": "bb9d6f6152d2b3",
@@ -15164,7 +15177,7 @@
         "kontakt": "697710624 | ctzwierzyniec@gmail.com"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Tady Cup - 13. edycja",
       "data_od": "2027-01-30",
       "data_do": "2027-01-31",
@@ -15194,7 +15207,7 @@
         "opis": "37-450 Stalowa Wola, Skoczyńskiego 3 www www.mktstalowawola.pl"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "TENISOWY DZIEŃ KOBIET",
       "data_od": "2027-03-07",
       "data_do": "2027-03-07",
@@ -15215,8 +15228,8 @@
         "szczegoly_url": "https://kluby.org/turnieje/12611"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
-      "nazwa": "Play Off Zima 2027",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
+      "nazwa": "Play Off Zima 2027 Gold Cup",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02",
       "ostatnia_proba_utc": "2026-12-19T10:06:36+00:00",
@@ -15236,7 +15249,7 @@
         "szczegoly_url": "https://kluby.org/turnieje/12610"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Play Off Zima 2027 - Silver Cup",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02",
@@ -15259,7 +15272,7 @@
         "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Cuply Masters Stargard 23.01 dla zaawansowanych",
       "data_od": "2027-01-23",
       "data_do": "2027-01-23",
@@ -15307,7 +15320,7 @@
         "opis": "NOWOROCZNA PRYWATKA LAT 90.\nWyciągnij ortalion z szafy i zacznij 2027 na korcie!\nPamiętasz kolorowe dresy, kasety magnetofonowe, gumy Turbo i największe hity lat 90.? Czas\nprzenieść się w czasie! Zapraszamy na wyjątkową noworoczną prywatkę, podczas której tenis\nspotka się z klimatem szalonych lat 90. Będzie sportowa rywalizacja, muzyczne wspomnienia,\nodrobina nostalgii i przede wszystkim mnóstwo dobrej zabawy!\nDla kogo?\nTurniej deblowo-mikstowy.\nKategorie:\n• Basic+ (NTRP: 1.5–2.5) - limit par - 8\n• Open (NTRP: 3.0+) - limit par - 24\nNie masz partnera/partnerki? – Napisz do nas, pomożemy znaleźć kogoś do wspólnej tenisowej\npodróży w czasie!\nStyl obowiązuje!\nTemat: Noworoczna prywatka lat 90.!\nWyciągajcie z szaf wszystko, co najbardziej kojarzy się z tamtą dekadą! Im bardziej kolorowo,\nodważnie i oldschoolowo, tym lepiej!\nInspiracje:\n• ortalionowe dresy i szerokie spodnie,\n• legginsy, opaski, frotki i wysokie skarpety,\n• jeansowe total looki i flanelowe koszule,\n• neonowe kolory, błyszczące dodatki i okulary przeciwsłoneczne,\n• fryzury i stylówki rodem z teledysków MTV!\nNajbardziej stylowe osoby mogą liczyć na specjalną nagrodę!\nCo wyjątkowego na Was czeka?\n• Turniej deblowo-mikstowy w dwóch kategoriach.\n• Sportowa rywalizacja w noworocznym wydaniu.\n• Nagrody i upominki dla zwycięzców obu kategorii.\n• Muzyczny quiz z nagrodami – sprawdzimy, kto naprawdę zna największe hity lat 90.!\n• Wyjątkowa zasada turnieju: PRZEWIJANIE KASETY!\nZasada specjalna: PRZEWIJANIE KASETY!\nKażda para otrzymuje w meczu jedno specjalne „przewinięcie kasety”!\nCo to oznacza? W dowolnym momencie meczu możecie zdecydować, że chcecie powtórzyć\nwybrany punkt. Tak jak kiedyś przewijało się ulubiony fragment na kasecie, tak teraz możecie\ndostać drugą szansę na korcie!\nKiedy użyjecie swojego przewinięcia? To już Wasza tajemnica i element taktyki!\nAtrakcje turnieju\n• Przekąski i napoje inspirowane latami 90.\n• Kultowa oranżada Helena i inne smaki dzieciństwa."
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. Basic+",
       "data_od": "2027-01-01",
       "data_do": "2027-01-01",
@@ -15333,7 +15346,7 @@
         "opis": "NOWOROCZNA PRYWATKA LAT 90.\nWyciągnij ortalion z szafy i zacznij 2027 na korcie!\nPamiętasz kolorowe dresy, kasety magnetofonowe, gumy Turbo i największe hity lat 90.? Czas\nprzenieść się w czasie! Zapraszamy na wyjątkową noworoczną prywatkę, podczas której tenis\nspotka się z klimatem szalonych lat 90. Będzie sportowa rywalizacja, muzyczne wspomnienia,\nodrobina nostalgii i przede wszystkim mnóstwo dobrej zabawy!\nDla kogo?\nTurniej deblowo-mikstowy.\nKategorie:\n• Basic+ (NTRP: 1.5–2.5) - limit par - 8\n• Open (NTRP: 3.0+) - limit par - 24\nNie masz partnera/partnerki? – Napisz do nas, pomożemy znaleźć kogoś do wspólnej tenisowej\npodróży w czasie!\nStyl obowiązuje!\nTemat: Noworoczna prywatka lat 90.!\nWyciągajcie z szaf wszystko, co najbardziej kojarzy się z tamtą dekadą! Im bardziej kolorowo,\nodważnie i oldschoolowo, tym lepiej!\nInspiracje:\n• ortalionowe dresy i szerokie spodnie,\n• legginsy, opaski, frotki i wysokie skarpety,\n• jeansowe total looki i flanelowe koszule,\n• neonowe kolory, błyszczące dodatki i okulary przeciwsłoneczne,\n• fryzury i stylówki rodem z teledysków MTV!\nNajbardziej stylowe osoby mogą liczyć na specjalną nagrodę!\nCo wyjątkowego na Was czeka?\n• Turniej deblowo-mikstowy w dwóch kategoriach.\n• Sportowa rywalizacja w noworocznym wydaniu.\n• Nagrody i upominki dla zwycięzców obu kategorii.\n• Muzyczny quiz z nagrodami – sprawdzimy, kto naprawdę zna największe hity lat 90.!\n• Wyjątkowa zasada turnieju: PRZEWIJANIE KASETY!\nZasada specjalna: PRZEWIJANIE KASETY!\nKażda para otrzymuje w meczu jedno specjalne „przewinięcie kasety”!\nCo to oznacza? W dowolnym momencie meczu możecie zdecydować, że chcecie powtórzyć\nwybrany punkt. Tak jak kiedyś przewijało się ulubiony fragment na kasecie, tak teraz możecie\ndostać drugą szansę na korcie!\nKiedy użyjecie swojego przewinięcia? To już Wasza tajemnica i element taktyki!\nAtrakcje turnieju\n• Przekąski i napoje inspirowane latami 90.\n• Kultowa oranżada Helena i inne smaki dzieciństwa."
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. OPEN",
       "data_od": "2027-01-01",
       "data_do": "2027-01-01",
@@ -15357,7 +15370,7 @@
         "adres": "Stargardzki Ośrodek Tenisowy, Stargard"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Cuply Ladies Stargard 24.01 dla kobiet",
       "data_od": "2027-01-24",
       "data_do": "2027-01-24",
@@ -15381,17 +15394,69 @@
         "adres": "SOT Stargardzki Ośrodek Tenisowy, Władysława Broniewskiego 19, Stargard"
       },
       "aktywny_w_kalendarzu": true,
-      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-20T10:11:48+00:00",
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
       "nazwa": "Cuply Futures Stargard 30.01 dla początkujących do 2.5 NTRP",
       "data_od": "2027-01-30",
       "data_do": "2027-01-30",
       "ostatnia_proba_utc": "2026-12-20T10:11:55+00:00",
       "wersja_parsera": 2,
       "ostatnie_poprawne_pobranie_utc": "2026-12-20T10:11:55+00:00"
+    },
+    "e71e670b21d4f0": {
+      "id": "e71e670b21d4f0",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12622",
+      "pierwsze_wykrycie_utc": "2026-12-21T11:53:21+00:00",
+      "dane": {
+        "miejsce": "TKKF OLSZYNKA",
+        "adres": "TKKF Olszynka, Warszawa",
+        "kategorie": "SENIORZY +45",
+        "wpisowe": "180",
+        "dyrektor_turnieju": "Monika Erzepki, Rafał Chojecki",
+        "telefon_organizatora": "600433126, 226106523",
+        "start_turnieju": "15.00",
+        "termin_zgloszen": "piątek, do godz. 12:00",
+        "zapisy_url": "https://kluby.org/turnieje/12622/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12622",
+        "opis": "Zapraszamy na turniej tenisowych Olszynka Silvers Cup - Singiel M +45.\nTurnieje - sobota 30.01.27 godz.15.00 . Wpisowe 180,00\nIlość miejsc ograniczona. 16 zawodników + rezerwa.",
+        "kontakt": "600433126, 226106523"
+      },
+      "aktywny_w_kalendarzu": true,
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
+      "nazwa": "Olszynka Silvers Cup - Singiel M +45",
+      "data_od": "2027-01-30",
+      "data_do": "2027-01-30",
+      "ostatnia_proba_utc": "2026-12-21T11:53:32+00:00",
+      "wersja_parsera": 2,
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:33+00:00"
+    },
+    "d0c916e45e9002": {
+      "id": "d0c916e45e9002",
+      "zrodlo": "Cuply",
+      "url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp",
+      "pierwsze_wykrycie_utc": "2026-12-21T11:53:21+00:00",
+      "dane": {
+        "system_gier": "Grupowy + pucharowy",
+        "limit_uczestnikow": "12",
+        "typ_gry": "Singiel",
+        "poziom": "Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP)",
+        "plec": "Wszyscy",
+        "zapisy_url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp",
+        "szczegoly_url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp",
+        "adres": "Baltic Tennis Club Kołobrzeg, Gen. Władysława Sikorskiego 1, Kołobrzeg"
+      },
+      "aktywny_w_kalendarzu": true,
+      "ostatnio_widziany_w_kalendarzu_utc": "2026-12-21T11:53:21+00:00",
+      "nazwa": "Cuply Challenger Kołobrzeg do 4.0 NTRP",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31",
+      "ostatnia_proba_utc": "2026-12-21T11:53:24+00:00",
+      "wersja_parsera": 2,
+      "ostatnie_poprawne_pobranie_utc": "2026-12-21T11:53:24+00:00"
     }
   },
-  "aktualizacja_utc": "2026-12-20T10:12:24+00:00",
-  "liczba_rekordow": 576,
-  "liczba_aktywnych": 72,
+  "aktualizacja_utc": "2026-12-21T11:53:44+00:00",
+  "liczba_rekordow": 578,
+  "liczba_aktywnych": 59,
   "wersja_parsera": 2
 }

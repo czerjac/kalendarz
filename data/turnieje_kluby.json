@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-20T10:11:43+00:00",
-  "liczba_turniejow": 42,
+  "pobrano_utc": "2026-12-21T11:53:20+00:00",
+  "liczba_turniejow": 39,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -9,7 +9,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 22
+      "liczba": 23
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -33,46 +33,6 @@
     }
   ],
   "turnieje": [
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Grand Prix Mazowsza Masters",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-20",
-      "miasto": "Warszawa",
-      "miejsce": "Park Tennis Academy, Warszawa",
-      "kategorie": "OPEN JUNIORZY U12 JUNIORZY U14 JUNIORZY U16 JUNIORZY U18",
-      "url": "https://kluby.org/turnieje/12524"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Indywidualny turniej dla początkujących o Puchar firmy Skład Materiałów Budowlanych Replin Sp j.",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Mińsk Mazowiecki",
-      "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12549"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Debel Mikst 35+ Zima z WARS-em 2026/27",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Warszawa",
-      "miejsce": "TKKF Wars, Warszawa",
-      "kategorie": "DEBEL MIKST",
-      "url": "https://kluby.org/turnieje/12086"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "Przedświąteczne Single",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Warszawa",
-      "miejsce": "Perun Wesoła, Warszawa",
-      "kategorie": "OPEN (Singiel Męski) KOBIETY OPEN (Singiel Kobiet)",
-      "url": "https://kluby.org/turnieje/12526"
-    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "ŚWIĄTECZNA GORĄCZKA NA KORCIE - Jednodniowe półkolonie tenisowe dla dzieci i młodzieży",
@@ -135,16 +95,6 @@
     },
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "Play Off Zima 2027",
-      "data_od": "2027-01-02",
-      "data_do": "2027-01-02",
-      "miasto": "Rzeszów",
-      "miejsce": "STREFA SPORTU, Rzeszów",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12611"
-    },
-    {
-      "zrodlo": "Kluby.org",
       "nazwa": "Play Off Zima 2027 - Silver Cup",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02",
@@ -152,6 +102,16 @@
       "miejsce": "STREFA SPORTU, Rzeszów",
       "kategorie": "OPEN",
       "url": "https://kluby.org/turnieje/12610"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Play Off Zima 2027 Gold Cup",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02",
+      "miasto": "Rzeszów",
+      "miejsce": "STREFA SPORTU, Rzeszów",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12611"
     },
     {
       "zrodlo": "Kluby.org",
@@ -292,6 +252,16 @@
       "miejsce": "Centrum Tenisowe Zwierzyniec, Białystok",
       "kategorie": "DEBEL",
       "url": "https://kluby.org/turnieje/12609"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Olszynka Silvers Cup - Singiel M +45",
+      "data_od": "2027-01-30",
+      "data_do": "2027-01-30",
+      "miasto": "Warszawa",
+      "miejsce": "TKKF Olszynka, Warszawa",
+      "kategorie": "SENIORZY +45",
+      "url": "https://kluby.org/turnieje/12622"
     },
     {
       "zrodlo": "Kluby.org",

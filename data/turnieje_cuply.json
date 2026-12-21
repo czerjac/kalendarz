@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-20T10:10:50+00:00",
+  "pobrano_utc": "2026-12-21T11:52:27+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Świąteczny Masters Stargard - dla zaawansowanych",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy, Stargard",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "Cuply Masters Kołobrzeg - dla zaawansowanych",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/cuply-futures-stargard-3001-dla-poczatkujacych-do-25-ntrp"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Challenger Kołobrzeg do 4.0 NTRP",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31",
+      "miasto": "Kołobrzeg",
+      "miejsce": "Baltic Tennis Club Kołobrzeg, Kołobrzeg",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp"
     }
   ]
 }
