@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T19:38:26.472044+00:00",
-  "run_date": "2026-12-14",
+  "generated_at": "2026-12-21T11:56:07.188710+00:00",
+  "run_date": "2026-12-21",
   "cutoff_exclusive": "2026-07-01",
-  "weekend_start": "2026-12-11",
-  "weekend_end": "2026-12-14",
+  "weekend_start": "2026-12-18",
+  "weekend_end": "2026-12-21",
   "supported_sources": [
     "PLT",
     "Cuply",
@@ -10323,6 +10323,338 @@
         "Tenis Open Polska PZT"
       ],
       "fingerprint": "932f70889761fcf483a5cf5e800af69c20c0e922c05a03d70deae01d7b9abf4f"
+    },
+    {
+      "id": "pzt:5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
+      "title": "SMESCZ PIASECZNO — wyniki (2026-12-18)",
+      "content": "<p>W dniu 18 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMESCZ PIASECZNO”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
+      "source": "PZT TOP",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-18",
+      "ready": false,
+      "issues": [
+        "09567161-C539-40D7-B451-6A3F2BFAECBE: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "6102ab5117478f1ae756aab71cad771c8c0fdee52e7c07e4e4d74258260ba4e3"
+    },
+    {
+      "id": "cuply:115",
+      "title": "Stargard: Mateusz Stępień triumfuje w turnieju Świąteczny Challenger Stargard - dla średniozaawansowanych do 4.0 NTRP",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie SOT Stargardzki Ośrodek Tenisowy, Stargard (Stargard) rozegrano turniej <em>„Świąteczny Challenger Stargard - dla średniozaawansowanych do 4.0 NTRP”</em> w kategorii Singiel; Cuply Challenger dla średniozaawansowanych (do 4.0 NTRP). Zawody były częścią cyklu Cuply. W turnieju triumfuje <strong>Mateusz Stępień</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Arkadiusz Skrzypczak</strong> – Hubert Osak (walkower)<br>\n<strong>Gracjan Gaczyński</strong> – Agnieszka Giermak 4:2, 4:1<br>\n<strong>Arkadiusz Skrzypczak</strong> – Agnieszka Giermak 4:0, 4:2<br>\n<strong>Gracjan Gaczyński</strong> – Hubert Osak (walkower)<br>\n<strong>Arkadiusz Skrzypczak</strong> – Gracjan Gaczyński 4:0, 4:0<br>\n<strong>Agnieszka Giermak</strong> – Hubert Osak (walkower)</p>\n<h2>Grupa B</h2>\n<p><strong>Marceli Śniadecki</strong> – Maciej Konieczny 4:3, 4:3<br>\n<strong>Mateusz Stępień</strong> – Katarzyna Zawadzka-Koniecka 4:2, 4:1<br>\n<strong>Marceli Śniadecki</strong> – Katarzyna Zawadzka-Koniecka 4:3, 1:4, 10:7<br>\n<strong>Mateusz Stępień</strong> – Maciej Konieczny 4:0, 4:0<br>\nMarceli Śniadecki – <strong>Mateusz Stępień</strong> 3:4, 0:4<br>\nKatarzyna Zawadzka-Koniecka – <strong>Maciej Konieczny</strong> 4:0, 1:4, 7:10</p>\n<h2>Grupa C</h2>\n<p><strong>Mateusz Glegoła</strong> – Maja Usarek 4:2, 4:2<br>\n<strong>Julia Ankudowicz</strong> – Kornel Kretus 4:0, 4:1<br>\n<strong>Mateusz Glegoła</strong> – Kornel Kretus 4:1, 4:3<br>\n<strong>Julia Ankudowicz</strong> – Maja Usarek 4:1, 4:1<br>\n<strong>Mateusz Glegoła</strong> – Julia Ankudowicz 3:4, 4:1, 15:13<br>\nKornel Kretus – <strong>Maja Usarek</strong> 3:4, 0:4</p>\n<h2>Grupa D</h2>\n<p><strong>Remigiusz Wawryczuk</strong> – Adam Skrzypczak 4:0, 4:2<br>\nArkadiusz Margula – <strong>Jakub Rucinski</strong> 2:4, 4:1, 8:10<br>\n<strong>Remigiusz Wawryczuk</strong> – Arkadiusz Margula 4:2, 4:2<br>\n<strong>Jakub Rucinski</strong> – Adam Skrzypczak 4:0, 4:3<br>\n<strong>Remigiusz Wawryczuk</strong> – Jakub Rucinski 4:1, 4:3<br>\n<strong>Arkadiusz Margula</strong> – Adam Skrzypczak 4:2, 4:2</p>\n<h2>Ćwierćfinały</h2>\n<p><strong>Mateusz Stępień</strong> – Gracjan Gaczyński 4:1, 4:2<br>\n<strong>Arkadiusz Skrzypczak</strong> – Marceli Śniadecki 4:0, 4:0<br>\n<strong>Remigiusz Wawryczuk</strong> – Julia Ankudowicz 1:4, 4:2, 10:6<br>\nMateusz Glegoła – <strong>Jakub Rucinski</strong> 3:4, 3:4</p>\n<h2>Półfinały</h2>\n<p><strong>Mateusz Stępień</strong> – Remigiusz Wawryczuk 4:3, 4:1<br>\n<strong>Arkadiusz Skrzypczak</strong> – Jakub Rucinski 4:1, 3:4, 10:6</p>\n<h2>Finał</h2>\n<p>Arkadiusz Skrzypczak – <strong>Mateusz Stępień</strong> 1:4, 4:0, 4:10</p>\n<p>Źródło: <a href=\"https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2\">Cuply — wyniki turnieju</a>.</p>",
+      "source_url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2",
+      "source": "Cuply",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "zachodniopomorskie",
+      "cycle": "Cuply",
+      "tags": [
+        "Cuply"
+      ],
+      "fingerprint": "c19a9ff91fb77d97ea4ecb488976f95b68e438d9a4c6d460dbab5ed5b6d69d1f"
+    },
+    {
+      "id": "cuply:128",
+      "title": "Szczecin: Karol Modrzejewski triumfuje w turnieju MAJERAN - ZOOM Tenis CUP X (Futures do 2.5 NTRP)",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie Zoom Tennis Academy, Szczecin (Szczecin) rozegrano turniej <em>„MAJERAN - ZOOM Tenis CUP X (Futures do 2.5 NTRP)”</em> w kategorii Singiel; Cuply Futures dla początkujących (do 2.5 NTRP). Zawody były częścią cyklu Cuply. W turnieju triumfuje <strong>Karol Modrzejewski</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Bartosz Towalski</strong> – Krzysztof Budzyński 4:2, 4:1<br>\nBartosz Towalski – <strong>Krystian Tatarewicz</strong> 3:4, 1:4<br>\nKrzysztof Budzyński – <strong>Krystian Tatarewicz</strong> 1:4, 1:4</p>\n<h2>Grupa B</h2>\n<p><strong>Jan Gonczarko</strong> – Marta Gołębiowska 4:1, 4:2<br>\nJan Gonczarko – <strong>Karol Modrzejewski</strong> 3:4, 2:4<br>\nMarta Gołębiowska – <strong>Karol Modrzejewski</strong> 2:4, 2:4</p>\n<h2>Grupa C</h2>\n<p><strong>Wojciech Pawliczek</strong> – Brajan Kampioni 3:4, 4:0, 10:7<br>\nWojciech Pawliczek – <strong>Wojciech Staszczyk</strong> 3:4, 2:4<br>\nBrajan Kampioni – <strong>Wojciech Staszczyk</strong> 1:4, 1:4</p>\n<h2>Grupa D</h2>\n<p><strong>Jacek Krzysik</strong> – Tomasz Tomaszewicz 4:1, 4:1<br>\nJacek Krzysik – <strong>Sebastian Andrzejkowicz</strong> 0:4, 1:4<br>\nTomasz Tomaszewicz – <strong>Sebastian Andrzejkowicz</strong> 0:4, 0:4</p>\n<h2>Ćwierćfinały</h2>\n<p><strong>Karol Modrzejewski</strong> – Bartosz Towalski 4:0, 4:3<br>\nKrystian Tatarewicz – <strong>Jan Gonczarko</strong> 4:2, 1:4, 3:10<br>\n<strong>Wojciech Staszczyk</strong> – Jacek Krzysik 4:3, 4:2<br>\nSebastian Andrzejkowicz – <strong>Wojciech Pawliczek</strong> 3:4, 3:4</p>\n<h2>Półfinały</h2>\n<p><strong>Jan Gonczarko</strong> – Wojciech Staszczyk 4:3, 0:4, 15:13<br>\n<strong>Karol Modrzejewski</strong> – Wojciech Pawliczek 3:4, 4:1, 10:5</p>\n<h2>Finał</h2>\n<p>Jan Gonczarko – <strong>Karol Modrzejewski</strong> 4:2, 2:4, 6:10</p>\n<p>Źródło: <a href=\"https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x\">Cuply — wyniki turnieju</a>.</p>",
+      "source_url": "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x",
+      "source": "Cuply",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "zachodniopomorskie",
+      "cycle": "Cuply",
+      "tags": [
+        "Cuply"
+      ],
+      "fingerprint": "8455fb881b1ebae259ca608e583891564b0aa3bfd5e3ef9990bd7b222738f367"
+    },
+    {
+      "id": "kluby:12407",
+      "title": "Warszawa: Kugler Dominik triumfuje w turnieju Świąteczny Wewnętrzny Singlowy Turniej - kat. BASIC+",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie TENES KLUB SPORTOWY (Warszawa) rozegrano turniej <em>„Świąteczny Wewnętrzny Singlowy Turniej - kat. BASIC+”</em> w kategorii OPEN. W turnieju triumfuje <strong>Kugler Dominik</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Biniewicz Filip – <strong>Kurek Marcin</strong> 2/6<br>\n<strong>Dlugosz Krzysztof</strong> – Kurek Marcin 6/4<br>\nBiniewicz Filip – <strong>Dlugosz Krzysztof</strong> 0/6</p>\n<h2>Grupa B</h2>\n<p><strong>Ratajczak #1 Agnieszka</strong> – Zolnowska Katarzyna 6/0<br>\nOstaszewska Katarzyna – <strong>Zolnowska Katarzyna</strong> 1/6<br>\n<strong>Ratajczak #1 Agnieszka</strong> – Ostaszewska Katarzyna 6/0</p>\n<h2>Grupa C</h2>\n<p><strong>Wyrwisz Jarosław</strong> – Sowiński #1 Filip 6/4<br>\n<strong>Kugler Dominik</strong> – Sowiński #1 Filip 6/0<br>\nWyrwisz Jarosław – <strong>Kugler Dominik</strong> 1/6</p>\n<h2>Grupa D</h2>\n<p>Marciniak Magdalena – <strong>Monarcho Katarzyna</strong> 3/6<br>\nMilewski Wojciech – <strong>Monarcho Katarzyna</strong> 4/6<br>\nMarciniak Magdalena – <strong>Milewski Wojciech</strong> 1/6</p>\n<h2>1/2 finału</h2>\n<p>Monarcho Katarzyna – <strong>Ratajczak #1 Agnieszka</strong> 3/6<br>\nDlugosz Krzysztof – <strong>Kugler Dominik</strong> 1/6</p>\n<h2>finał</h2>\n<p>Ratajczak #1 Agnieszka – <strong>Kugler Dominik</strong> 2/6</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12407\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12407",
+      "source": "Kluby.org",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "f779b59f8a9defd88fb5084b12166a1fabc9f3a98603b6dfc944d882eb72073c"
+    },
+    {
+      "id": "kluby:12408",
+      "title": "Warszawa: Gawenda Rafał triumfuje w turnieju Świąteczny Wewnętrzny Singlowy Turniej - kat. CLUB i CLUB+",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie TENES KLUB SPORTOWY (Warszawa) rozegrano turniej <em>„Świąteczny Wewnętrzny Singlowy Turniej - kat. CLUB i CLUB+”</em> w kategorii OPEN. W turnieju triumfuje <strong>Gawenda Rafał</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Szczerkowska Paulina – <strong>Kijewska Karolina</strong> 1/6<br>\nDziarnowski Paweł – <strong>Kijewska Karolina</strong> 1/6<br>\n<strong>Szczerkowska Paulina</strong> – Dziarnowski Paweł 7/6</p>\n<h2>Grupa B</h2>\n<p><strong>Mędrzycki Robert</strong> – Hordejuk Mateusz 6/0<br>\n<strong>Gawenda Rafał</strong> – Hordejuk Mateusz 6/1<br>\n<strong>Mędrzycki Robert</strong> – Gawenda Rafał 6/4</p>\n<h2>Grupa C</h2>\n<p>Grygierczyk Paweł – <strong>Kołodziejczyk Dariusz</strong> 2/6<br>\n<strong>Kluska Marcin</strong> – Kołodziejczyk Dariusz 6/3<br>\n<strong>Grygierczyk Paweł</strong> – Kluska Marcin 6/4</p>\n<h2>Grupa D</h2>\n<p><strong>Bialiauskaya Aliaksandra</strong> – Aniołkowska Małgorzata 7/6<br>\nBilicka-Jawor Paulina – <strong>Aniołkowska Małgorzata</strong> 3/6<br>\n<strong>Bialiauskaya Aliaksandra</strong> – Bilicka-Jawor Paulina 7/5</p>\n<h2>Grupa E</h2>\n<p>Sowinski Jakub – <strong>Krakowiak Marcin</strong> 5/7<br>\n<strong>Barciński Damian</strong> – Krakowiak Marcin 7/5<br>\nSowinski Jakub – <strong>Barciński Damian</strong> 4/6</p>\n<h2>Grupa F</h2>\n<p><strong>Gąsiorowska Anna</strong> – Belhouari Iwona 6/2<br>\n<strong>Sznajder Anna</strong> – Belhouari Iwona 6/4<br>\nGąsiorowska Anna – <strong>Sznajder Anna</strong> 3/6</p>\n<h2>1/4 finału</h2>\n<p><strong>Gawenda Rafał</strong> – Bialiauskaya Aliaksandra 6/1<br>\n<strong>Kluska Marcin</strong> – Sznajder Anna 6/3<br>\nMędrzycki Robert – <strong>Kijewska Karolina</strong> 1/6<br>\nAniołkowska Małgorzata – <strong>Barciński Damian</strong> 3/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Gawenda Rafał</strong> – Kluska Marcin 7/6<br>\n<strong>Kijewska Karolina</strong> – Barciński Damian 7/5</p>\n<h2>finał</h2>\n<p><strong>Gawenda Rafał</strong> – Kijewska Karolina 6/1</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12408\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12408",
+      "source": "Kluby.org",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "c9c6a5113b19be454726643cea8c35a3840cdaaf8485f749bdf0536a998247e5"
+    },
+    {
+      "id": "kluby:12409",
+      "title": "Warszawa: Czernuszewicz Władysław triumfuje w turnieju Świąteczny Wewnętrzny Singlowy Turniej - kat. PRO",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie TENES KLUB SPORTOWY (Warszawa) rozegrano turniej <em>„Świąteczny Wewnętrzny Singlowy Turniej - kat. PRO”</em> w kategorii OPEN. W turnieju triumfuje <strong>Czernuszewicz Władysław</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Czernuszewicz Władysław</strong> – Chojecki Karol 6/3<br>\n<strong>Karcz Krzysztof</strong> – Chojecki Karol 6/4<br>\n<strong>Czernuszewicz Władysław</strong> – Karcz Krzysztof 6/2</p>\n<h2>Grupa B</h2>\n<p><strong>Daszczynski Piotr</strong> – Lech Aleksandra 6/0<br>\n<strong>Kruk Michał</strong> – Lech Aleksandra 6/3<br>\n<strong>Daszczynski Piotr</strong> – Kruk Michał 6/4</p>\n<h2>Grupa C</h2>\n<p><strong>Łasak Kuba</strong> – Radzki Jan 6/2<br>\nSzczyglowski Piotr – <strong>Radzki Jan</strong> 2/6<br>\n<strong>Łasak Kuba</strong> – Szczyglowski Piotr 6/0</p>\n<h2>1/2 finału</h2>\n<p><strong>Czernuszewicz Władysław</strong> – Kruk Michał 6/2<br>\nŁasak Kuba – <strong>Daszczynski Piotr</strong> 6/7</p>\n<h2>finał</h2>\n<p><strong>Czernuszewicz Władysław</strong> – Daszczynski Piotr 6/3</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12409\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12409",
+      "source": "Kluby.org",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "b3b60d7b7eababf1240927478d98ad42bc2553d9ad59e3e1ab49984d963f8fd9"
+    },
+    {
+      "id": "kluby:12500",
+      "title": "Inowrocław: Karczewska Julia, Łukasz Otlewski triumfują w turnieju Świąteczny Turniej Mikstowy Ino-Cup 2026",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie CT SET POINT (Inowrocław) rozegrano turniej <em>„Świąteczny Turniej Mikstowy Ino-Cup 2026”</em> w kategorii DEBEL MIKST. W turnieju triumfuje para <strong>Karczewska Julia, Łukasz Otlewski</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Owczarz-Komar Maria, Halak Janusz</strong> – Izbaner Monika, Olszanowski Marek 7/6 7/6<br>\nSkoliniec Oliwia, Muszalski Damian – <strong>Izbaner Monika, Olszanowski Marek</strong> 3/6 4/6<br>\n<strong>Owczarz-Komar Maria, Halak Janusz</strong> – Skoliniec Oliwia, Muszalski Damian 6/7 6/3 10/5</p>\n<h2>Grupa B</h2>\n<p><strong>Marcińska Jagoda, Uławski Rafał</strong> – Hania Malicka, Zarembski Bartek 6/2 6/4<br>\n<strong>Karczewska Julia, Łukasz Otlewski</strong> – Hania Malicka, Zarembski Bartek 6/2 6/3<br>\nMarcińska Jagoda, Uławski Rafał – <strong>Karczewska Julia, Łukasz Otlewski</strong> 5/7 6/4 8/10</p>\n<h2>Grupa C</h2>\n<p><strong>Belter Julia, Czynsz Mateusz</strong> – Tomskova Olga, Grupa Hubert 6/2 6/2<br>\n<strong>Łada-Buczkowska Karolina, Kawałek Jarosław</strong> – Tomskova Olga, Grupa Hubert 7/6 6/4<br>\n<strong>Belter Julia, Czynsz Mateusz</strong> – Łada-Buczkowska Karolina, Kawałek Jarosław 7/5 6/4</p>\n<h2>Grupa D</h2>\n<p>Sobolewska Natalia, Dudziak Marcin – <strong>Adrianna Działak - Patrzek, Patrzek Sebastian</strong> 4/6 6/2 7/10<br>\n<strong>Więcławska Maria, Drabikowski Maciej</strong> – Adrianna Działak - Patrzek, Patrzek Sebastian 6/4 6/2<br>\nSobolewska Natalia, Dudziak Marcin – <strong>Więcławska Maria, Drabikowski Maciej</strong> 4/6 6/3 6/10</p>\n<h2>Grupa E</h2>\n<p>Martyna Zawierucha, Linke Juliusz – <strong>Zuzanna Tybiszewska, Dudziak Sławek</strong> 2/6 2/6<br>\nKaszyńska Magdalena, Jankowski Przemek – <strong>Zuzanna Tybiszewska, Dudziak Sławek</strong> 3/6 6/3 7/10<br>\nMartyna Zawierucha, Linke Juliusz – <strong>Kaszyńska Magdalena, Jankowski Przemek</strong> 3/6 3/6</p>\n<h2>1/4 finału</h2>\n<p><strong>Belter Julia, Czynsz Mateusz</strong> – Kaszyńska Magdalena, Jankowski Przemek 6/3 6/3<br>\nWięcławska Maria, Drabikowski Maciej – <strong>Izbaner Monika, Olszanowski Marek</strong> 6/7 4/6<br>\nZuzanna Tybiszewska, Dudziak Sławek – <strong>Marcińska Jagoda, Uławski Rafał</strong> 6/7 3/6<br>\n<strong>Karczewska Julia, Łukasz Otlewski</strong> – Owczarz-Komar Maria, Halak Janusz 6/3 6/2</p>\n<h2>1/2 finału</h2>\n<p><strong>Belter Julia, Czynsz Mateusz</strong> – Izbaner Monika, Olszanowski Marek 6/4 6/3<br>\nMarcińska Jagoda, Uławski Rafał – <strong>Karczewska Julia, Łukasz Otlewski</strong> 3/6 3/6</p>\n<h2>finał</h2>\n<p>Belter Julia, Czynsz Mateusz – <strong>Karczewska Julia, Łukasz Otlewski</strong> 4/6 3/6<br>\n<strong>Marcińska Jagoda, Uławski Rafał</strong> – Izbaner Monika, Olszanowski Marek 10/2</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12500\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12500",
+      "source": "Kluby.org",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "kujawsko-pomorskie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "21bc343fd3065dc5fcc18e50b32c434fba31112904caf98dab0d9c3a29c7d2ec"
+    },
+    {
+      "id": "kluby:12587",
+      "title": "Wyszków: Stańczyk Marcin, Ewa Stańczyk triumfują w turnieju Swiąteczny MIKST",
+      "content": "<p>W dniu 19 grudnia 2026 na obiekcie TENIS W RYBIENKU LEŚNYM (Wyszków) rozegrano turniej <em>„Swiąteczny MIKST”</em> w kategorii DEBEL MIKST. W turnieju triumfuje para <strong>Stańczyk Marcin, Ewa Stańczyk</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Hasky Lena, Dzion – <strong>Witczak Klaudia, Woźnicki Zbigniew</strong> 5/7<br>\n<strong>Dąbrowska Martyna, Ilaszczuk Mateusz</strong> – Stańczyk Marcin, Ewa Stańczyk 6/3<br>\nHasky Lena, Dzion – <strong>Stańczyk Marcin, Ewa Stańczyk</strong> 4/6<br>\n<strong>Dąbrowska Martyna, Ilaszczuk Mateusz</strong> – Witczak Klaudia, Woźnicki Zbigniew 6/1<br>\nHasky Lena, Dzion – <strong>Dąbrowska Martyna, Ilaszczuk Mateusz</strong> 5/7<br>\n<strong>Stańczyk Marcin, Ewa Stańczyk</strong> – Witczak Klaudia, Woźnicki Zbigniew 6/0</p>\n<h2>Grupa B</h2>\n<p><strong>Bobowski Krystian, Kurek Ola</strong> – Zalewski Mateusz, Ilaszczuk-Zajkowska Milena 6/3<br>\nCholewińska Martyna, Adam Rosinski – <strong>Grzywacz Karol, Przychodzień Joanna</strong> 4/6<br>\n<strong>Bobowski Krystian, Kurek Ola</strong> – Grzywacz Karol, Przychodzień Joanna 6/2<br>\n<strong>Cholewińska Martyna, Adam Rosinski</strong> – Zalewski Mateusz, Ilaszczuk-Zajkowska Milena 7/6(3)<br>\nBobowski Krystian, Kurek Ola – <strong>Cholewińska Martyna, Adam Rosinski</strong> 5/7<br>\nGrzywacz Karol, Przychodzień Joanna – <strong>Zalewski Mateusz, Ilaszczuk-Zajkowska Milena</strong> 2/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Dąbrowska Martyna, Ilaszczuk Mateusz</strong> – Bobowski Krystian, Kurek Ola 6/3<br>\n<strong>Stańczyk Marcin, Ewa Stańczyk</strong> – Cholewińska Martyna, Adam Rosinski 6/2</p>\n<h2>finał</h2>\n<p>Dąbrowska Martyna, Ilaszczuk Mateusz – <strong>Stańczyk Marcin, Ewa Stańczyk</strong> 4/6<br>\n<strong>Bobowski Krystian, Kurek Ola</strong> – Cholewińska Martyna, Adam Rosinski 6/2</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12587\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12587",
+      "source": "Kluby.org",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "ddb0ebdae368f86caee59d71699b4897121e7eba0e1220a7e015b6764b17f838"
+    },
+    {
+      "id": "cuply:114",
+      "title": "Stargard: Gabriel Łosiewicz triumfuje w turnieju Świąteczny Masters Stargard - dla zaawansowanych",
+      "content": "<p>W dniu 20 grudnia 2026 na obiekcie SOT Stargardzki Ośrodek Tenisowy, Stargard (Stargard) rozegrano turniej <em>„Świąteczny Masters Stargard - dla zaawansowanych”</em> w kategorii Singiel; Cuply Masters (dla zaawansowanych amatorów). Zawody były częścią cyklu Cuply. W turnieju triumfuje <strong>Gabriel Łosiewicz</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Gabriel Łosiewicz</strong> – Samuel Witek 4:2, 4:1<br>\nMaciej Bączyk – <strong>Marcin Skoneczny</strong> 2:4, 0:4<br>\n<strong>Gabriel Łosiewicz</strong> – Maciej Bączyk 4:0, 4:0<br>\n<strong>Marcin Skoneczny</strong> – Samuel Witek 4:3, 3:4, 10:3<br>\n<strong>Gabriel Łosiewicz</strong> – Marcin Skoneczny (walkower)<br>\n<strong>Maciej Bączyk</strong> – Samuel Witek 4:1, 4:3</p>\n<h2>Grupa B</h2>\n<p><strong>Michał Andrzejewski</strong> – Arkadiusz Margula 4:0, 4:0<br>\n<strong>Petro Diavoliuk</strong> – Dariusz Jedynak 4:2, 4:1<br>\n<strong>Michał Andrzejewski</strong> – Dariusz Jedynak 4:0, 4:0<br>\n<strong>Petro Diavoliuk</strong> – Arkadiusz Margula 4:0, 4:2<br>\n<strong>Michał Andrzejewski</strong> – Petro Diavoliuk 4:1, 4:0<br>\nDariusz Jedynak – <strong>Arkadiusz Margula</strong> 1:4, 2:4</p>\n<h2>Półfinały</h2>\n<p><strong>Gabriel Łosiewicz</strong> – Petro Diavoliuk 3:4, 4:2, 10:4<br>\n<strong>Michał Andrzejewski</strong> – Marcin Skoneczny (walkower)</p>\n<h2>Finał</h2>\n<p><strong>Gabriel Łosiewicz</strong> – Michał Andrzejewski 4:2, 4:0</p>\n<p>Źródło: <a href=\"https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych\">Cuply — wyniki turnieju</a>.</p>",
+      "source_url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych",
+      "source": "Cuply",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "zachodniopomorskie",
+      "cycle": "Cuply",
+      "tags": [
+        "Cuply"
+      ],
+      "fingerprint": "c347913783fa2d2deddc0cc80048af905193c346b6cdaeb49d66302301abbe38"
+    },
+    {
+      "id": "kluby:12086",
+      "title": "Warszawa: Pawłowska Dorota, Mróz Sławomir triumfują w turnieju Debel Mikst 35+ Zima z WARS-em 2026/27",
+      "content": "<p>W dniu 20 grudnia 2026 na obiekcie TKKF WARS (Warszawa) rozegrano turniej <em>„Debel Mikst 35+ Zima z WARS-em 2026/27”</em> w kategorii DEBEL MIKST. W turnieju triumfuje para <strong>Pawłowska Dorota, Mróz Sławomir</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Radecka Katarzyna, Fabisiak Adam 6/2<br>\nFedenko Anna, Wojciechowski Filip – <strong>Wardynska Katarzyna, Batorski Stanisław</strong> 2/6<br>\n<strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Wardynska Katarzyna, Batorski Stanisław 6/3<br>\n<strong>Fedenko Anna, Wojciechowski Filip</strong> – Radecka Katarzyna, Fabisiak Adam 6/2<br>\n<strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Fedenko Anna, Wojciechowski Filip 6/1<br>\n<strong>Wardynska Katarzyna, Batorski Stanisław</strong> – Radecka Katarzyna, Fabisiak Adam 7/5</p>\n<h2>Grupa B</h2>\n<p><strong>Zachwiej Paulina, Osiak Dariusz</strong> – Goławska Milena, Niewiadomski Michał 6/2<br>\n<strong>Walczak Anna, Godlewski Piotr</strong> – Aleksander Ewelina, Niewiadomski Marek 6/1<br>\n<strong>Zachwiej Paulina, Osiak Dariusz</strong> – Aleksander Ewelina, Niewiadomski Marek 6/4<br>\n<strong>Walczak Anna, Godlewski Piotr</strong> – Goławska Milena, Niewiadomski Michał 6/4<br>\n<strong>Zachwiej Paulina, Osiak Dariusz</strong> – Walczak Anna, Godlewski Piotr 6/1<br>\nAleksander Ewelina, Niewiadomski Marek – <strong>Goławska Milena, Niewiadomski Michał</strong> 2/6</p>\n<h2>Grupa C</h2>\n<p>Boguszewicz Monika, Piorun Mariusz – <strong>Pawłowska Dorota, Mróz Sławomir</strong> 1/6<br>\n<strong>Jabłońska Joanna, Łukaszewicz Marcin</strong> – Fabjaniak Katarzyna, Kozłowski Artur 7/6<br>\n<strong>Boguszewicz Monika, Piorun Mariusz</strong> – Fabjaniak Katarzyna, Kozłowski Artur 6/0<br>\nJabłońska Joanna, Łukaszewicz Marcin – <strong>Pawłowska Dorota, Mróz Sławomir</strong> 1/6<br>\n<strong>Boguszewicz Monika, Piorun Mariusz</strong> – Jabłońska Joanna, Łukaszewicz Marcin 6/2<br>\nFabjaniak Katarzyna, Kozłowski Artur – <strong>Pawłowska Dorota, Mróz Sławomir</strong> 2/6</p>\n<h2>1/4 finału</h2>\n<p><strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Jabłońska Joanna, Łukaszewicz Marcin 6/2<br>\n<strong>Walczak Anna, Godlewski Piotr</strong> – Boguszewicz Monika, Piorun Mariusz 6/3<br>\n<strong>Pawłowska Dorota, Mróz Sławomir</strong> – Wardynska Katarzyna, Batorski Stanisław 6/4<br>\nFedenko Anna, Wojciechowski Filip – <strong>Zachwiej Paulina, Osiak Dariusz</strong> 3/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Kot Agnieszka, Rudnicki Mariusz</strong> – Walczak Anna, Godlewski Piotr 7/5<br>\n<strong>Pawłowska Dorota, Mróz Sławomir</strong> – Zachwiej Paulina, Osiak Dariusz 6/1</p>\n<h2>finał</h2>\n<p>Kot Agnieszka, Rudnicki Mariusz – <strong>Pawłowska Dorota, Mróz Sławomir</strong> 1/6</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12086\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12086",
+      "source": "Kluby.org",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "1f41b097daf3996547c941d6d8f915a74c8b917f413cf532b379922a4cf96b27"
+    },
+    {
+      "id": "kluby:12526",
+      "title": "Przedświąteczne Single — wyniki (2026-12-20)",
+      "content": "<p>W dniu 20 grudnia 2026 na obiekcie PERUN WESOŁA (Warszawa) rozegrano turniej <em>„Przedświąteczne Single”</em> w kategorii OPEN (Singiel Męski) KOBIETY OPEN (Singiel Kobiet). Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>OPEN (Singiel Męski)</h2>\n<h3>Grupa A</h3>\n<p><strong>Wasilewski Michał</strong> – Toporek Patryk 6/1<br>\n<strong>Morozov Volodymyr</strong> – Toporek Patryk 6/0<br>\nWasilewski Michał – <strong>Morozov Volodymyr</strong> 2/6</p>\n<h3>Grupa B</h3>\n<p>Polak Mikołaj – <strong>Rządkiewicz Łukasz</strong> 0/6<br>\n<strong>Osiak Mariusz</strong> – Rządkiewicz Łukasz 6/1<br>\nPolak Mikołaj – <strong>Osiak Mariusz</strong> 0/6</p>\n<h3>1/2 finału</h3>\n<p>Wasilewski Michał – <strong>Osiak Mariusz</strong> 0/6<br>\n<strong>Morozov Volodymyr</strong> – Rządkiewicz Łukasz 6/0</p>\n<h3>finał</h3>\n<p><strong>Osiak Mariusz</strong> – Morozov Volodymyr 6/1</p>\n<h2>KOBIETY OPEN (Singiel Kobiet)</h2>\n<h3>Grupa A</h3>\n<p><strong>Jędryszek-Grądzka Agnieszka</strong> – Wolak Katarzyna 6/4<br>\n<strong>Golonka Ewa</strong> – Wolak Katarzyna 6/3<br>\nJędryszek-Grądzka Agnieszka – <strong>Golonka Ewa</strong> 5/7</p>\n<h3>Grupa B</h3>\n<p><strong>Jarząbek Justyna</strong> – Białek Aleksandra 6/4<br>\nRządkiewicz Agata – <strong>Jacuk Karolina</strong> 0/6<br>\n<strong>Jarząbek Justyna</strong> – Jacuk Karolina 6/2<br>\nRządkiewicz Agata – <strong>Białek Aleksandra</strong> 4/6<br>\n<strong>Jarząbek Justyna</strong> – Rządkiewicz Agata 6/0<br>\n<strong>Jacuk Karolina</strong> – Białek Aleksandra 6/4</p>\n<h3>Grupa C</h3>\n<p>Gorska Weronika – <strong>Stopczyńska Małgorzata</strong> 0/6<br>\nBarszczewska Karolina – <strong>Adamczyk Marta</strong> 3/6<br>\nGorska Weronika – <strong>Adamczyk Marta</strong> 0/6<br>\n<strong>Barszczewska Karolina</strong> – Stopczyńska Małgorzata 6/0<br>\nGorska Weronika – <strong>Barszczewska Karolina</strong> 0/6<br>\n<strong>Adamczyk Marta</strong> – Stopczyńska Małgorzata 6/1</p>\n<h3>1/4 finału</h3>\n<p><strong>Barszczewska Karolina</strong> – Jacuk Karolina 6/1<br>\nAdamczyk Marta – <strong>Jędryszek-Grądzka Agnieszka</strong> 0/6</p>\n<h3>1/2 finału</h3>\n<p><strong>Golonka Ewa</strong> – Barszczewska Karolina 6/1<br>\nJędryszek-Grądzka Agnieszka – <strong>Jarząbek Justyna</strong> 1/6</p>\n<h3>finał</h3>\n<p><strong>Golonka Ewa</strong> – Jarząbek Justyna 6/4</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12526\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12526",
+      "source": "Kluby.org",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": false,
+      "issues": [
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "e35e42b1c402c045320cc0c24bf319d3df25548102c84adc2ccec40fb1f522d9"
+    },
+    {
+      "id": "kluby:12549",
+      "title": "Indywidualny turniej dla początkujących o Puchar firmy Skład Materiałów Budowlanych Replin Sp j. — wyniki (2026-12-20)",
+      "content": "<p>W dniu 20 grudnia 2026 na obiekcie KLUB SPORTOWY MASTERS (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny turniej dla początkujących o Puchar firmy Skład Materiałów Budowlanych Replin Sp j.”</em> w kategorii OPEN. Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p>Talma Bartosz – <strong>Zygnerski Wojciech</strong> 2/6<br>\n<strong>Komoń Daniel</strong> – Całka Dawid 6/2<br>\nTalma Bartosz – <strong>Całka Dawid</strong> 5/7<br>\nKomoń Daniel – <strong>Zygnerski Wojciech</strong> 6/7<br>\nTalma Bartosz – <strong>Komoń Daniel</strong> 1/6<br>\nCałka Dawid – <strong>Zygnerski Wojciech</strong> 4/6</p>\n<h2>Grupa B</h2>\n<p>Kulma Arkadiusz – <strong>Bartnicki Juliusz</strong> 5/7<br>\nNowakowski Mateusz#3 – <strong>Węgrzyniak Mikołaj</strong> 1/6<br>\nKulma Arkadiusz – <strong>Węgrzyniak Mikołaj</strong> 2/6<br>\nNowakowski Mateusz#3 – <strong>Bartnicki Juliusz</strong> 1/6<br>\n<strong>Kulma Arkadiusz</strong> – Nowakowski Mateusz#3 6/0<br>\n<strong>Węgrzyniak Mikołaj</strong> – Bartnicki Juliusz 6/1</p>\n<h2>Grupa C</h2>\n<p><strong>Pańkowski Staś</strong> – Kwiatkowski Kacper 7/5<br>\n<strong>Zawadzki Cezary</strong> – Wróbel Sebastian 6/0<br>\n<strong>Pańkowski Staś</strong> – Wróbel Sebastian 6/2<br>\n<strong>Zawadzki Cezary</strong> – Kwiatkowski Kacper 6/3<br>\nPańkowski Staś – <strong>Zawadzki Cezary</strong> 5/7<br>\nWróbel Sebastian – <strong>Kwiatkowski Kacper</strong> 5/7</p>\n<h2>Grupa D</h2>\n<p><strong>Replin Dariusz</strong> – Rosa Marek 6/0<br>\n<strong>Zięcina Tymon</strong> – Pluta Hubert 6/0<br>\nReplin Dariusz – <strong>Pluta Hubert</strong> 1/6<br>\n<strong>Zięcina Tymon</strong> – Rosa Marek 6/0<br>\nReplin Dariusz – <strong>Zięcina Tymon</strong> 2/5<br>\n<strong>Pluta Hubert</strong> – Rosa Marek 6/0</p>\n<h2>1/4 finału</h2>\n<p><strong>Zięcina Tymon</strong> – Bartnicki Juliusz 6/0<br>\n<strong>Pańkowski Staś</strong> – Zygnerski Wojciech 6/3<br>\n<strong>Węgrzyniak Mikołaj</strong> – Komoń Daniel 6/3<br>\n<strong>Pluta Hubert</strong> – Zawadzki Cezary 6/3</p>\n<h2>1/2 finału</h2>\n<p>Zięcina Tymon – <strong>Pańkowski Staś</strong> 4/6<br>\nWęgrzyniak Mikołaj – <strong>Pluta Hubert</strong> 6/7</p>\n<h2>finał</h2>\n<p><strong>Pańkowski Staś</strong> – Pluta Hubert Brak potwierdzonego wyniku</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12549\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12549",
+      "source": "Kluby.org",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": false,
+      "issues": [
+        "Brak potwierdzonego finału",
+        "Brak zakończonego finału",
+        "OPEN: Brak części rozegranych meczów lub wyników"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "df9cc47382a8b9b00a6ca755c87fb701f2612aa6b5effb12f428684b50c2d393"
+    },
+    {
+      "id": "plt:5728",
+      "title": "Smolec k. Wrocławia: Patryk Sadowski triumfuje w turnieju Świąteczny Turniej w Smolcu 2026",
+      "content": "<p>W dniu 20 grudnia 2026 w miejscowości Smolec k. Wrocławia rozegrano turniej <em>„Świąteczny Turniej w Smolcu 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Patryk Sadowski</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Patryk Sadowski</strong> – Grzegorz Wurm 4:1, 4:3<br>\n<strong>Patryk Sadowski</strong> – Maciej Wieczorek 4:0, 4:2<br>\nGrzegorz Wurm – <strong>Maciej Wieczorek</strong> 0:4, 2:4</p>\n<h2>Grupa B</h2>\n<p><strong>Michał Tokarski</strong> – Arkadiusz Cieluch 4:2, 2:4, 10:3<br>\n<strong>Michał Tokarski</strong> – Wojciech Jerzakowski 2:4, 4:3, 10:7<br>\nArkadiusz Cieluch – <strong>Wojciech Jerzakowski</strong> 2:4, 2:4</p>\n<h2>Grupa C</h2>\n<p><strong>Maciej Kędzierski</strong> – Wojciech Tarka 4:1, 4:2<br>\nMaciej Kędzierski – <strong>Marceli Kwieciński</strong> 2:4, 4:3, 5:10<br>\n<strong>Wojciech Tarka</strong> – Marceli Kwieciński 4:2, 0:4, 13:11</p>\n<h2>Grupa D</h2>\n<p><strong>Grzegorz Huber</strong> – Marek Mulica 4:2, 4:0<br>\n<strong>Grzegorz Huber</strong> – Patryk Cymerlik 4:2, 4:0<br>\n<strong>Marek Mulica</strong> – Patryk Cymerlik 4:1, 4:0</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Patryk Sadowski</strong> – Wojciech Jerzakowski 4:1, 4:3<br>\n<strong>Maciej Kędzierski</strong> – Marek Mulica 4:2, 4:2<br>\n<strong>Michał Tokarski</strong> – Maciej Wieczorek 4:3, 4:3<br>\n<strong>Grzegorz Huber</strong> – Marceli Kwieciński 4:2, 4:2</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Patryk Sadowski</strong> – Maciej Kędzierski 4:1, 4:3<br>\nMichał Tokarski – <strong>Grzegorz Huber</strong> 1:4, 0:4</p>\n<h2>FINAŁ</h2>\n<p><strong>Patryk Sadowski</strong> – Grzegorz Huber 4:0, 1:4, 10:5</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "d5962497f4d0c6bea5a0e57d1c7d0dafeafc5a64c4c75ff2e5460a455db369e5"
+    },
+    {
+      "id": "plt:5729",
+      "title": "Smolec k. Wrocławia: Rafał Zajączkowski triumfuje w turnieju Świąteczny Turniej w Smolcu 2026",
+      "content": "<p>W dniu 20 grudnia 2026 na obiekcie Omega Sport (Smolec k. Wrocławia) rozegrano turniej <em>„Świąteczny Turniej w Smolcu 2026”</em> w kategorii 2. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Rafał Zajączkowski</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Mateusz Muzalewski</strong> – Emilia Drzała 4:2, 4:2<br>\n<strong>Mateusz Muzalewski</strong> – Marcin Pendziwiatr 3:4, 4:0, 10:7<br>\nEmilia Drzała – <strong>Marcin Pendziwiatr</strong> 0:4, 0:4</p>\n<h2>Grupa B</h2>\n<p><strong>Igor Białousz</strong> – Wojciech Dzięcioł 4:1, 0:4, 10:2<br>\nIgor Białousz – <strong>Rafał Zajączkowski</strong> 0:4, 1:4<br>\nWojciech Dzięcioł – <strong>Rafał Zajączkowski</strong> 1:4, 0:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Mateusz Muzalewski</strong> – Igor Białousz 4:0, 4:1<br>\n<strong>Rafał Zajączkowski</strong> – Marcin Pendziwiatr 2:4, 4:1, 12:10</p>\n<h2>FINAŁ</h2>\n<p>Mateusz Muzalewski – <strong>Rafał Zajączkowski</strong> 3:4, 3:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "śląskie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "de734356309c052758c4caff1ef845945e188986fa22ce7892f441f0353efb42"
+    },
+    {
+      "id": "plt:5752",
+      "title": "Warszawa: Kostyantyn Tarnopolskyy triumfuje w turnieju Świąteczny Turniej Olszynki Grochowskiej 2026",
+      "content": "<p>W dniu 20 grudnia 2026 w miejscowości Warszawa rozegrano turniej <em>„Świąteczny Turniej Olszynki Grochowskiej 2026”</em> w kategorii 1. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Kostyantyn Tarnopolskyy</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Bartłomiej Cherka</strong> – Artur Szymczyk 4:0, 4:0<br>\n<strong>Bartłomiej Cherka</strong> – Maciej Kwiatkowski 4:1, 4:0<br>\n<strong>Artur Szymczyk</strong> – Maciej Kwiatkowski 4:1, 4:0</p>\n<h2>Grupa B</h2>\n<p><strong>Mateusz Grygiel</strong> – Mateusz Decewicz 2:4, 4:1, 10:7<br>\n<strong>Mateusz Grygiel</strong> – Marek Paciorkowski 4:2, 4:0<br>\nMateusz Decewicz – <strong>Marek Paciorkowski</strong> 0:4, 3:4</p>\n<h2>Grupa C</h2>\n<p><strong>Remigiusz Półtorak</strong> – Janusz Linowski 4:0, 4:1<br>\n<strong>Remigiusz Półtorak</strong> – Maciej Perek 4:2, 4:2<br>\nJanusz Linowski – <strong>Maciej Perek</strong> 2:4, 2:4</p>\n<h2>Grupa D</h2>\n<p><strong>Kostyantyn Tarnopolskyy</strong> – Alicja Brzóska 4:1, 4:0<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Wojciech Amtmański 3:4, 4:1, 10:4<br>\nAlicja Brzóska – <strong>Wojciech Amtmański</strong> 2:4, 3:4</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Bartłomiej Cherka</strong> – Marek Paciorkowski 4:0, 4:1<br>\nRemigiusz Półtorak – <strong>Wojciech Amtmański</strong> 0:4, 1:4<br>\n<strong>Mateusz Grygiel</strong> – Artur Szymczyk 2:4, 4:2, 10:6<br>\n<strong>Kostyantyn Tarnopolskyy</strong> – Maciej Perek 4:1, 4:0</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Bartłomiej Cherka</strong> – Wojciech Amtmański 4:3, 3:4, 10:4<br>\nMateusz Grygiel – <strong>Kostyantyn Tarnopolskyy</strong> 0:4, 1:4</p>\n<h2>FINAŁ</h2>\n<p>Bartłomiej Cherka – <strong>Kostyantyn Tarnopolskyy</strong> 1:4, 2:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "fe09f578a0bcc83afaa6e42db6b7e64e4798461295b7d00489daa1d133294889"
+    },
+    {
+      "id": "plt:5753",
+      "title": "Warszawa: Kamil Nowak triumfuje w turnieju Świąteczny Turniej Olszynki Grochowskiej 2026",
+      "content": "<p>W dniu 20 grudnia 2026 w miejscowości Warszawa rozegrano turniej <em>„Świąteczny Turniej Olszynki Grochowskiej 2026”</em> w kategorii 2. Liga. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Kamil Nowak</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Marek Szkolnikowski</strong> – Beata Adamska 4:1, 4:2<br>\n<strong>Marek Szkolnikowski</strong> – Aleksander Bąk 1:4, 4:3, 10:7<br>\nBeata Adamska – <strong>Aleksander Bąk</strong> 1:4, 2:4</p>\n<h2>Grupa B</h2>\n<p>Bernard Szymański – <strong>Joanna Skurzak</strong> 1:4, 0:4<br>\nBernard Szymański – <strong>Kamil Nowak</strong> 2:4, 4:3, 10:12<br>\nJoanna Skurzak – <strong>Kamil Nowak</strong> 0:4, 0:4</p>\n<h2>Grupa C</h2>\n<p><strong>Mariusz Samulak</strong> – Sebastian Czerklewicz 4:2, 4:2<br>\n<strong>Mariusz Samulak</strong> – Beata Strawińska 4:3, 4:3<br>\n<strong>Sebastian Czerklewicz</strong> – Beata Strawińska 4:1, 3:4, 10:6</p>\n<h2>Grupa D</h2>\n<p>Marek Zagrajek – <strong>Adam. Stokowiec</strong> 1:4, 1:4<br>\n<strong>Marek Zagrajek</strong> – Antoni Sikora 4:0, 4:0 (walkower)<br>\n<strong>Adam. Stokowiec</strong> – Antoni Sikora 4:0, 4:0 (walkower)</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Marek Szkolnikowski</strong> – Joanna Skurzak 4:0, 4:0<br>\n<strong>Mariusz Samulak</strong> – Marek Zagrajek 4:1, 4:1<br>\n<strong>Kamil Nowak</strong> – Aleksander Bąk 1:4, 4:0, 10:4<br>\nAdam. Stokowiec – <strong>Sebastian Czerklewicz</strong> 3:4, 2:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Marek Szkolnikowski</strong> – Mariusz Samulak 4:2, 3:4, 10:2<br>\n<strong>Kamil Nowak</strong> – Sebastian Czerklewicz 4:0, 4:1</p>\n<h2>FINAŁ</h2>\n<p>Marek Szkolnikowski – <strong>Kamil Nowak</strong> 2:4, 0:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "b0f537a3fffe5bd49fe90f4da58175ddc97398a552b2b058b85f94d0a6ba8c44"
+    },
+    {
+      "id": "plt:5772",
+      "title": "Ożarów Mazowiecki: Mykhailo Mrachkovskyi triumfuje w turnieju PUCHAR PLT. Jesienne Mistrzostwa Ożarowa Mazowieckiego 2026",
+      "content": "<p>W dniu 20 grudnia 2026 w miejscowości Ożarów Mazowiecki rozegrano turniej <em>„PUCHAR PLT. Jesienne Mistrzostwa Ożarowa Mazowieckiego 2026”</em> w kategorii Puchar PLT. Zawody były częścią cyklu Polska Liga Tenisa. W turnieju triumfuje <strong>Mykhailo Mrachkovskyi</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Tymoteusz Romanowski – <strong>Mateusz Murawiec</strong> 4:2, 0:4, 3:10<br>\nTymoteusz Romanowski – <strong>Jan Konieczny</strong> 1:4, 4:1, 3:10<br>\nMateusz Murawiec – <strong>Jan Konieczny</strong> 2:4, 0:4</p>\n<h2>Grupa B</h2>\n<p>Dawid Strzelecki – <strong>Katarzyna Nowak</strong> 3:4, 1:4<br>\n<strong>Dawid Strzelecki</strong> – Jakub Radzikowski 4:1, 4:1<br>\n<strong>Katarzyna Nowak</strong> – Jakub Radzikowski 4:1, 4:0</p>\n<h2>Grupa C</h2>\n<p><strong>Leszek Wrzesień</strong> – Marek Konieczny 4:0, 4:1<br>\n<strong>Leszek Wrzesień</strong> – Damian Lewandowski 4:2, 4:1<br>\nMarek Konieczny – <strong>Damian Lewandowski</strong> 1:4, 1:4</p>\n<h2>Grupa D</h2>\n<p>Piotr Gajewski – <strong>Hubert Rybicki</strong> 1:4, 1:4<br>\n<strong>Piotr Gajewski</strong> – Maksymilian Kamiński 4:0, 4:0 (walkower)<br>\n<strong>Hubert Rybicki</strong> – Maksymilian Kamiński 4:0, 4:0 (walkower)</p>\n<h2>Grupa E</h2>\n<p><strong>Ola Zakrzynska</strong> – Szymon Lewandowski 4:0, 4:1<br>\nOla Zakrzynska – <strong>Karol Marosz</strong> 0:4, 1:4<br>\nSzymon Lewandowski – <strong>Karol Marosz</strong> 0:4, 0:4</p>\n<h2>Grupa F</h2>\n<p><strong>Michal Strojewski</strong> – Alexandra Groszek 4:1, 4:1<br>\nMichal Strojewski – <strong>Jan Rosa</strong> 1:4, 1:4<br>\nAlexandra Groszek – <strong>Jan Rosa</strong> 2:4, 2:4</p>\n<h2>Grupa G</h2>\n<p><strong>Tomasz Woźniak</strong> – Maciej Murawiec 4:0, 4:0 (walkower)<br>\nTomasz Woźniak – <strong>Daniel Kaczerski</strong> 0:4, 3:4<br>\nMaciej Murawiec – <strong>Daniel Kaczerski</strong> 0:4, 0:4 (walkower)</p>\n<h2>Grupa H</h2>\n<p><strong>Mykhailo Mrachkovskyi</strong> – Maksim Turczyn 4:1, 4:0<br>\n<strong>Mykhailo Mrachkovskyi</strong> – Marcin Turek 4:0, 4:2<br>\n<strong>Maksim Turczyn</strong> – Marcin Turek 4:0, 4:1</p>\n<h2>1/8 FINAŁU</h2>\n<p><strong>Jan Konieczny</strong> – Dawid Strzelecki 4:2, 4:2<br>\n<strong>Leszek Wrzesień</strong> – Piotr Gajewski 4:0, 4:0<br>\n<strong>Karol Marosz</strong> – Michal Strojewski 4:1, 4:1<br>\n<strong>Daniel Kaczerski</strong> – Maksim Turczyn 4:1, 4:3<br>\nKatarzyna Nowak – <strong>Mateusz Murawiec</strong> 2:4, 4:3, 6:10<br>\nHubert Rybicki – <strong>Damian Lewandowski</strong> 0:4, 2:4<br>\n<strong>Jan Rosa</strong> – Ola Zakrzynska 3:4, 4:0, 10:2<br>\n<strong>Mykhailo Mrachkovskyi</strong> – Tomasz Woźniak 4:1, 4:1</p>\n<h2>1/4 FINAŁU</h2>\n<p><strong>Jan Konieczny</strong> – Leszek Wrzesień 1:4, 4:2, 13:11<br>\n<strong>Karol Marosz</strong> – Daniel Kaczerski 4:1, 4:0<br>\n<strong>Mateusz Murawiec</strong> – Damian Lewandowski 4:0, 4:2<br>\nJan Rosa – <strong>Mykhailo Mrachkovskyi</strong> 1:4, 0:4</p>\n<h2>1/2 FINAŁU</h2>\n<p><strong>Jan Konieczny</strong> – Karol Marosz 4:1, 4:1<br>\nMateusz Murawiec – <strong>Mykhailo Mrachkovskyi</strong> 2:4, 2:4</p>\n<h2>FINAŁ</h2>\n<p>Jan Konieczny – <strong>Mykhailo Mrachkovskyi</strong> 0:4, 0:4</p>\n<p>Źródło: <a href=\"https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772/wyniki\">PLT — wyniki turnieju</a>.</p>",
+      "source_url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772/wyniki",
+      "source": "PLT",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "mazowieckie",
+      "cycle": "PLT",
+      "tags": [
+        "Polska Liga Tenisa"
+      ],
+      "fingerprint": "3eda00c48e00d1362c70b1876b82d84e8bf77ce942a2006dec70d4fa7d4d50cc"
+    },
+    {
+      "id": "pzt:639A3EBA-458B-41F0-8A81-7446F36E1ED9",
+      "title": "SMECZ PIASECZNO — wyniki (2026-12-20)",
+      "content": "<p>W dniu 20 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
+      "source": "PZT TOP",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "ready": false,
+      "issues": [
+        "00E13BA5-6490-4494-860A-84225F0A6F79: Nie znaleziono tabeli meczów",
+        "019934B2-80A6-435F-868D-BDD9D063E68C: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "D226EE10-1B1F-4759-A5C4-F3FDD4F0EF07: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "2a425d31c5f3cdd66b23d83f482174ae1a6a44babbc51e70abfcee873b43064b"
+    },
+    {
+      "id": "pzt:73783B50-9DD9-4890-8E4D-F7BAC830F953",
+      "title": "Zimowe Mistrzostwa Kalisza w grach podwójnych — wyniki (2026-12-19)",
+      "content": "<p>W dniach 19–20 grudnia 2026 w miejscowości Kalisz rozegrano turniej <em>„Zimowe Mistrzostwa Kalisza w grach podwójnych”</em> w kategorii Open Amator, Open. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Turniej główny</h2>\n<h3>Open Amator. Gra podwójna. Mieszany</h3>\n<h4>Grupa A</h4>\n<p><strong>Sierakowska Julita, Wołowicz Łukasz</strong> – Bilska Justyna, Cichorski Jacek 3:6 6:3 11:9<br>\n<strong>Makowska Zuzanna, Owczarek Jacek</strong> – Bilska Justyna, Cichorski Jacek 6:3 6:7 12:10<br>\n<strong>Sierakowska Julita, Wołowicz Łukasz</strong> – Makowska Zuzanna, Owczarek Jacek 3:6 7:5 10:5<br>\n<strong>Bilska Justyna, Cichorski Jacek</strong> – Kranc Anna, Rutkowski Wojciech 6:3 6:3<br>\n<strong>Sierakowska Julita, Wołowicz Łukasz</strong> – Kranc Anna, Rutkowski Wojciech 6:4 6:3<br>\n<strong>Makowska Zuzanna, Owczarek Jacek</strong> – Kranc Anna, Rutkowski Wojciech 6:3 6:2</p>\n<h4>Grupa B</h4>\n<p><strong>Kranc Gabriela, Zborowski Marcin</strong> – Bytnar Joanna, Gawroński Piotr 6:2 7:5<br>\n<strong>Duda Marta, Jastrzębski Wojciech</strong> – Bytnar Joanna, Gawroński Piotr 6:2 4:6 12:10<br>\n<strong>Kranc Gabriela, Zborowski Marcin</strong> – Duda Marta, Jastrzębski Wojciech 6:3 6:3<br>\n<strong>Pawlak Ewa, Pietrzak Jacek</strong> – Bytnar Joanna, Gawroński Piotr 6:3 6:7 10:7<br>\n<strong>Kranc Gabriela, Zborowski Marcin</strong> – Pawlak Ewa, Pietrzak Jacek 6:4 7:5<br>\n<strong>Duda Marta, Jastrzębski Wojciech</strong> – Pawlak Ewa, Pietrzak Jacek 6:3 6:4</p>\n<h4>Grupa C</h4>\n<p><strong>Mazurowska Magdalena, Matuszak Konrad</strong> – Rutkowska Karina, Jaśniewicz Michał 6:2 6:1<br>\n<strong>Mazurowska Magdalena, Matuszak Konrad</strong> – Woźniak Renata, Woźniak Robert 4:6 6:3 11:9<br>\n<strong>Woźniak Renata, Woźniak Robert</strong> – Rutkowska Karina, Jaśniewicz Michał 7:6 6:2</p>\n<h3>Open Amator. Gra podwójna. Kobiety</h3>\n<h4>Grupa A</h4>\n<p><strong>Pawlak Ewa, Sochacka Agnieszka</strong> – Duda Marta, Mazurowska Magdalena 6:3 6:2<br>\n<strong>Duda Marta, Mazurowska Magdalena</strong> – Rutkowska Karina, Kranc Anna 6:3 6:3<br>\n<strong>Pawlak Ewa, Sochacka Agnieszka</strong> – Rutkowska Karina, Kranc Anna 6:4 6:3<br>\n<strong>Bilska Justyna, Sierakowska Julita</strong> – Duda Marta, Mazurowska Magdalena 6:4 4:6 10:4<br>\n<strong>Pawlak Ewa, Sochacka Agnieszka</strong> – Bilska Justyna, Sierakowska Julita 6:7 6:4 11:9<br>\n<strong>Bilska Justyna, Sierakowska Julita</strong> – Rutkowska Karina, Kranc Anna 6:3 6:3</p>\n<h3>Open Amator. Gra podwójna. Mężczyźni</h3>\n<h4>Grupa A</h4>\n<p><strong>Gawroński Piotr, Owczarek Jacek</strong> – Nowicki Andrzej, Talaga Jerzy 6:2 6:2<br>\n<strong>Gawroński Piotr, Owczarek Jacek</strong> – Jastrzębski Wojciech, Marek Aleksander 6:2 6:4<br>\n<strong>Nowicki Andrzej, Talaga Jerzy</strong> – Jastrzębski Wojciech, Marek Aleksander w.o.</p>\n<h4>Grupa B</h4>\n<p><strong>Jaśniewicz Michał, Matuszak Konrad</strong> – Bruź Tomasz, Cichorski Jacek 6:3 4:6 10:7<br>\n<strong>Bruź Tomasz, Cichorski Jacek</strong> – Pietrzak Jacek, Rutkowski Wojciech 6:4 6:3<br>\n<strong>Jaśniewicz Michał, Matuszak Konrad</strong> – Pietrzak Jacek, Rutkowski Wojciech 3:6 6:4 10:7<br>\n<strong>Bruź Tomasz, Cichorski Jacek</strong> – Andrzejewski Dawid, Mieduszewski Wladyslaw 6:3 6:4<br>\n<strong>Jaśniewicz Michał, Matuszak Konrad</strong> – Andrzejewski Dawid, Mieduszewski Wladyslaw 6:2 6:2<br>\n<strong>Pietrzak Jacek, Rutkowski Wojciech</strong> – Andrzejewski Dawid, Mieduszewski Wladyslaw 5:7 6:3 10:7</p>\n<h4>Półfinał</h4>\n<p><strong>Gawroński Piotr, Owczarek Jacek</strong> – Bruź Tomasz, Cichorski Jacek 6:4 6:3<br>\n<strong>Jaśniewicz Michał, Matuszak Konrad</strong> – Nowicki Andrzej, Talaga Jerzy 3:6 6:4 10:3</p>\n<h4>Finał</h4>\n<p><strong>Gawroński Piotr, Owczarek Jacek</strong> – Jaśniewicz Michał, Matuszak Konrad 7:5 6:3</p>\n<h2>Drabinka nieustalona — do sprawdzenia</h2>\n<h3>Open Amator. Gra podwójna. Mieszany</h3>\n<h4>Grupa Faza finałowa. Grupa 1 - 3</h4>\n<p><strong>Kranc Gabriela, Zborowski Marcin</strong> – Sierakowska Julita, Wołowicz Łukasz 6:4 6:2<br>\n<strong>Mazurowska Magdalena, Matuszak Konrad</strong> – Sierakowska Julita, Wołowicz Łukasz 6:3 6:4<br>\n<strong>Kranc Gabriela, Zborowski Marcin</strong> – Mazurowska Magdalena, Matuszak Konrad 6:2 6:3</p>\n<h4>Grupa Faza finałowa. Grupa 4 - 6</h4>\n<p><strong>Makowska Zuzanna, Owczarek Jacek</strong> – Duda Marta, Jastrzębski Wojciech 4:6 6:3 10:4<br>\n<strong>Makowska Zuzanna, Owczarek Jacek</strong> – Woźniak Renata, Woźniak Robert w.o.<br>\n<strong>Duda Marta, Jastrzębski Wojciech</strong> – Woźniak Renata, Woźniak Robert w.o.</p>\n<h4>Grupa Faza finałowa. Grupa 7 - 9</h4>\n<p><strong>Pawlak Ewa, Pietrzak Jacek</strong> – Bilska Justyna, Cichorski Jacek w.o.<br>\n<strong>Pawlak Ewa, Pietrzak Jacek</strong> – Rutkowska Karina, Jaśniewicz Michał w.o.</p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953",
+      "source": "PZT TOP",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-20",
+      "ready": false,
+      "issues": [
+        "20EF1707-1AC6-40A8-8D23-8B0306B2E828: Nie znaleziono tabeli meczów",
+        "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
+        "DC34301A-51D4-4036-B067-AD66E5053438: Nie znaleziono tabeli meczów",
+        "E4B375F4-7C87-49EC-976F-C96EF437675D: Nie znaleziono tabeli meczów",
+        "Open Amator. Gra podwójna. Mieszany: Nieustalony rodzaj drabinki PZT; wymagana kontrola (nie traktować jako głównej)",
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "9e7c07905f689161455fcfdbe5a5f9069987544f2796040586282e9c01b25f6b"
     }
   ]
 }
