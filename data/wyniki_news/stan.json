@@ -12236,16 +12236,10 @@
       "url": "https://kluby.org/turnieje/12086",
       "zrodlo": "Kluby.org",
       "nazwa": "Debel Mikst 35+ Zima z WARS-em 2026/27",
-      "kategoria_zrodla": "",
       "kategorie": "DEBEL MIKST",
       "miasto": "Warszawa",
-      "miejsce": "TKKF WARS",
-      "wojewodztwo": "mazowieckie",
+      "miejsce": "TKKF Wars, Warszawa",
       "cykl": "",
-      "rodzaje_gry": [
-        "debel",
-        "mikst"
-      ],
       "data_od": "2026-12-20",
       "data_do": "2026-12-20"
     },
@@ -17053,15 +17047,10 @@
       "url": "https://kluby.org/turnieje/12407",
       "zrodlo": "Kluby.org",
       "nazwa": "Świąteczny Wewnętrzny Singlowy Turniej - kat. BASIC+",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN",
       "miasto": "Warszawa",
-      "miejsce": "TENES KLUB SPORTOWY",
-      "wojewodztwo": "mazowieckie",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
       "cykl": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
       "data_od": "2026-12-19",
       "data_do": "2026-12-19"
     },
@@ -17069,15 +17058,10 @@
       "url": "https://kluby.org/turnieje/12408",
       "zrodlo": "Kluby.org",
       "nazwa": "Świąteczny Wewnętrzny Singlowy Turniej - kat. CLUB i CLUB+",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN",
       "miasto": "Warszawa",
-      "miejsce": "TENES KLUB SPORTOWY",
-      "wojewodztwo": "mazowieckie",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
       "cykl": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
       "data_od": "2026-12-19",
       "data_do": "2026-12-19"
     },
@@ -17085,15 +17069,10 @@
       "url": "https://kluby.org/turnieje/12409",
       "zrodlo": "Kluby.org",
       "nazwa": "Świąteczny Wewnętrzny Singlowy Turniej - kat. PRO",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN",
       "miasto": "Warszawa",
-      "miejsce": "TENES KLUB SPORTOWY",
-      "wojewodztwo": "mazowieckie",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
       "cykl": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
       "data_od": "2026-12-19",
       "data_do": "2026-12-19"
     },
@@ -18686,16 +18665,10 @@
       "url": "https://kluby.org/turnieje/12500",
       "zrodlo": "Kluby.org",
       "nazwa": "Świąteczny Turniej Mikstowy Ino-Cup 2026",
-      "kategoria_zrodla": "",
       "kategorie": "DEBEL MIKST",
       "miasto": "Inowrocław",
-      "miejsce": "CT SET POINT",
-      "wojewodztwo": "kujawsko-pomorskie",
+      "miejsce": "CT Set Point, Inowrocław",
       "cykl": "",
-      "rodzaje_gry": [
-        "debel",
-        "mikst"
-      ],
       "data_od": "2026-12-19",
       "data_do": "2026-12-19"
     },
@@ -19280,15 +19253,10 @@
       "url": "https://kluby.org/turnieje/12549",
       "zrodlo": "Kluby.org",
       "nazwa": "Indywidualny turniej dla początkujących o Puchar firmy Skład Materiałów Budowlanych Replin Sp j.",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN",
       "miasto": "Mińsk Mazowiecki",
-      "miejsce": "KLUB SPORTOWY MASTERS",
-      "wojewodztwo": "mazowieckie",
-      "cykl": "Grand Prix Mazowsza",
-      "rodzaje_gry": [
-        "singiel"
-      ],
+      "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
+      "cykl": "",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20"
     },
@@ -19328,15 +19296,10 @@
       "url": "https://kluby.org/turnieje/12526",
       "zrodlo": "Kluby.org",
       "nazwa": "Przedświąteczne Single",
-      "kategoria_zrodla": "",
       "kategorie": "OPEN (Singiel Męski) KOBIETY OPEN (Singiel Kobiet)",
       "miasto": "Warszawa",
-      "miejsce": "PERUN WESOŁA",
-      "wojewodztwo": "mazowieckie",
-      "cykl": "Grand Prix Mazowsza",
-      "rodzaje_gry": [
-        "singiel"
-      ],
+      "miejsce": "Perun Wesoła, Warszawa",
+      "cykl": "",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20"
     },
@@ -19903,16 +19866,10 @@
       "url": "https://kluby.org/turnieje/12587",
       "zrodlo": "Kluby.org",
       "nazwa": "Swiąteczny MIKST",
-      "kategoria_zrodla": "",
       "kategorie": "DEBEL MIKST",
       "miasto": "Wyszków",
-      "miejsce": "TENIS W RYBIENKU LEŚNYM",
-      "wojewodztwo": "",
+      "miejsce": "Tenis w Rybienku Leśnym, Wyszków",
       "cykl": "",
-      "rodzaje_gry": [
-        "debel",
-        "mikst"
-      ],
       "data_od": "2026-12-19",
       "data_do": "2026-12-19"
     },
@@ -20297,6 +20254,155 @@
       ],
       "data_od": "2027-01-31",
       "data_do": "2027-01-31"
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
+      "zrodlo": "PZT TOP",
+      "nazwa": "SMESCZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+      "kategorie": "70+",
+      "miasto": "PIASECZNO",
+      "cykl": "TOP PZT",
+      "data_od": "2026-12-18",
+      "data_do": "2026-12-18"
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953",
+      "zrodlo": "PZT TOP",
+      "nazwa": "Zimowe Mistrzostwa Kalisza w grach podwójnych, Kaliskie Towarzystwo Tenisowe",
+      "kategorie": "Open Amator, Open",
+      "miasto": "Kalisz",
+      "cykl": "TOP PZT",
+      "data_od": "2026-12-18",
+      "data_do": "2026-12-20"
+    },
+    "https://kluby.org/turnieje/12617": {
+      "url": "https://kluby.org/turnieje/12617",
+      "zrodlo": "Kluby.org",
+      "nazwa": "SWIĄTECZNY MARATON DEBLOWY 4LEJDIS",
+      "kategorie": "DEBEL KOBIETY",
+      "miasto": "Warszawa",
+      "miejsce": "Spójnia Górna, Warszawa",
+      "cykl": "",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19"
+    },
+    "https://kluby.org/turnieje/12616": {
+      "url": "https://kluby.org/turnieje/12616",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Debel",
+      "kategorie": "DEBEL",
+      "miasto": "Włocławek",
+      "miejsce": "Włocławski Klub Tenisowy, Włocławek",
+      "cykl": "",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19"
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
+      "zrodlo": "PZT TOP",
+      "nazwa": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+      "kategorie": "60+, 70+, 80+",
+      "miasto": "PIASECZNO",
+      "cykl": "TOP PZT",
+      "data_od": "2026-12-20",
+      "data_do": "2026-12-20"
+    },
+    "https://kluby.org/turnieje/12623": {
+      "url": "https://kluby.org/turnieje/12623",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TURNIEJ DEBLOWY – Styczeń 2027",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Rzeszów",
+      "miejsce": "STREFA SPORTU",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://kluby.org/turnieje/12633": {
+      "url": "https://kluby.org/turnieje/12633",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES GPM MIKST CUP",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL MIKST",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-02-06",
+      "data_do": "2027-02-06"
+    },
+    "https://kluby.org/turnieje/12629": {
+      "url": "https://kluby.org/turnieje/12629",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-02-06",
+      "data_do": "2027-02-06"
+    },
+    "https://kluby.org/turnieje/12630": {
+      "url": "https://kluby.org/turnieje/12630",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Find Your Match - walentynkowy turniej w grze podwójnej ( losowane & zmienne pary )",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-02-13",
+      "data_do": "2027-02-13"
+    },
+    "https://kluby.org/turnieje/12631": {
+      "url": "https://kluby.org/turnieje/12631",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES GPM DEBEL CUP",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "data_od": "2027-02-27",
+      "data_do": "2027-02-27"
+    },
+    "https://kluby.org/turnieje/12632": {
+      "url": "https://kluby.org/turnieje/12632",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ KOBIETY - Turniej Wewnętrzny tylko dla Klubowiczek",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-02-27",
+      "data_do": "2027-02-27"
     }
   },
   "attempts": {
@@ -23387,11 +23493,11 @@
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp": {
@@ -23399,7 +23505,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12479": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12497": {
@@ -23407,7 +23513,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12480": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12494": {
@@ -23415,12 +23521,12 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12550": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B": {
-      "date": "2026-12-21",
-      "ready": false
+      "date": "2026-12-22",
+      "ready": true
     },
     "https://cuply.pl/turnieje/cuply-ladies-kolobrzeg-turniej-dla-kobiet": {
       "date": "2026-12-08",
@@ -23431,11 +23537,11 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12481": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12525": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-grand-prix-spin-u-iii-2026-5634": {
@@ -23447,7 +23553,7 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-jesienne-mistrzostwa-omega-sport-2026-5654": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751": {
@@ -23475,11 +23581,11 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-mistrzostwa-prestige-court-2026-5766": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5768": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5769": {
@@ -23495,11 +23601,11 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12579": {
@@ -23511,8 +23617,8 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B": {
-      "date": "2026-12-21",
-      "ready": false
+      "date": "2026-12-22",
+      "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5773/wyniki": {
       "date": "2026-12-08",
@@ -23559,11 +23665,11 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp": {
@@ -23579,23 +23685,23 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12581": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12584": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12578": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722": {
@@ -23611,15 +23717,15 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-gorzow-1312-do-40-ntrp": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12095": {
@@ -23631,15 +23737,15 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12585": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754": {
@@ -23663,7 +23769,7 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-lodzi-2026-5699": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771": {
@@ -23675,7 +23781,7 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12603": {
@@ -23683,131 +23789,151 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12604": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12407": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12408": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12409": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12500": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12587": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-finaly-jesiennych-mistrzostw-polski-2026-5743": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-finaly-jesiennych-mistrzostw-polski-2026-5744": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-finaly-jesiennych-mistrzostw-polski-2026-5741": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-finaly-jesiennych-mistrzostw-polski-2026-5740": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-finaly-jesiennych-mistrzostw-polski-2026-5739": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12086": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://kluby.org/turnieje/12549": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://kluby.org/turnieje/12526": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5628": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
+      "ready": false
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
+      "date": "2026-12-22",
+      "ready": false
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
+      "date": "2026-12-22",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12617": {
+      "date": "2026-12-22",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12616": {
+      "date": "2026-12-22",
+      "ready": false
+    },
+    "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
+      "date": "2026-12-22",
       "ready": false
     }
   },
@@ -570701,12 +570827,9 @@
           "event_key": "open|gra pojedyncza|mezczyzni"
         }
       ],
-      "final_id": null,
-      "gotowy": false,
-      "uwagi": [
-        "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
-        "Brak potwierdzonego pojedynczego finału"
-      ]
+      "final_id": "pzt-mecz:572722c6ad317c89ade6",
+      "gotowy": true,
+      "uwagi": []
     },
     "cuply:120": {
       "id": "cuply:120",
@@ -587088,7 +587211,6 @@
       "final_id": null,
       "gotowy": false,
       "uwagi": [
-        "Brak niezależnej klasyfikacji końcowej do potwierdzenia finału",
         "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ]
     },
@@ -614085,6 +614207,47 @@
           "kategoria_zrodlowa": "OPEN (Singiel Męski)"
         },
         {
+          "id": "kluby-mecz:590eaadc3d5d7b42ff13",
+          "grupa_id": "kluby:12526:16213:grupa a (pocieszenie)",
+          "faza": "Grupa A (pocieszenie)",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/60679",
+            "id_zrodlowe": "/gracze/60679",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/60679",
+                "nazwa": "Polak Mikołaj"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/57438",
+            "id_zrodlowe": "/gracze/57438",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/57438",
+                "nazwa": "Toporek Patryk"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 6
+            }
+          ],
+          "wynik": "3/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "OPEN (Singiel Męski)"
+        },
+        {
           "id": "kluby-mecz:4342d3c3d01d949b4ff9",
           "grupa_id": "kluby:12526:16214:grupa a",
           "faza": "Grupa A",
@@ -619606,6 +619769,1412 @@
         "019934B2-80A6-435F-868D-BDD9D063E68C: Nie znaleziono tabeli meczów",
         "Brak wyników meczów",
         "D226EE10-1B1F-4759-A5C4-F3FDD4F0EF07: Nie znaleziono tabeli meczów"
+      ]
+    },
+    "kluby:12617": {
+      "id": "kluby:12617",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12617",
+      "nazwa": "SWIĄTECZNY MARATON DEBLOWY 4LEJDIS",
+      "kategoria": "DEBEL KOBIETY",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19",
+      "miasto": "Warszawa",
+      "mecze": [
+        {
+          "id": "kluby-mecz:6d8dc661654cc7bd7fcf",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 4
+            }
+          ],
+          "wynik": "4/4",
+          "walkower": false,
+          "zwyciezca": null,
+          "zakonczony": false,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:a55a2b8a981aadc0d315",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 3
+            }
+          ],
+          "wynik": "3/3",
+          "walkower": false,
+          "zwyciezca": null,
+          "zakonczony": false,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:086de0d20e50ece2f644",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 5
+            }
+          ],
+          "wynik": "4/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:abf373128c4a4d42d1ee",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            }
+          ],
+          "wynik": "3/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:1634447a0f75511e21a1",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 5,
+              "b": 3
+            }
+          ],
+          "wynik": "5/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:e4dee0bcf204ac1d4063",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:8df5d97f9037df683bc3",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 5
+            }
+          ],
+          "wynik": "2/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:8ed7b0aea12fa3d0b1ca",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 7
+            }
+          ],
+          "wynik": "1/7",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:d35f4c8374b8217c2444",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 5,
+              "b": 4
+            }
+          ],
+          "wynik": "5/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:17134e8798b5d39268f4",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 5,
+              "b": 3
+            }
+          ],
+          "wynik": "5/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:6fc8f86b977132aa5d98",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 4
+            }
+          ],
+          "wynik": "2/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:f01b3f2718c65d8e788c",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 5
+            }
+          ],
+          "wynik": "4/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:f8ea4ac8338609cf9520",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 4",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 6
+            }
+          ],
+          "wynik": "2/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:3f1fde25e44c0bba011c",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 4",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 3
+            }
+          ],
+          "wynik": "3/3",
+          "walkower": false,
+          "zwyciezca": null,
+          "zakonczony": false,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:58dcc50fcc218a6d29ac",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 4",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 5
+            }
+          ],
+          "wynik": "2/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:c01cf2c1ab7901f577ef",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 4",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 5,
+              "b": 4
+            }
+          ],
+          "wynik": "5/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:6c0f250b9c08cf65e76a",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 5",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 5,
+              "b": 4
+            }
+          ],
+          "wynik": "5/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:1fde3fd5fe340b1d05c2",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 5",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 5,
+              "b": 4
+            }
+          ],
+          "wynik": "5/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:2b8cd7f2dd3cf447c883",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 5",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            }
+          ],
+          "wynik": "3/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:f389e436aa5b7cf8b5af",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 5",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 5
+            }
+          ],
+          "wynik": "1/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:0907d3e3455a402aa957",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 6",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 4
+            }
+          ],
+          "wynik": "3/4",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:381b7541206284c0ae88",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 6",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:0650c96cf9a33ef3c8da",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 6",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:e67a4767e697bc527424",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 6",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 7
+            }
+          ],
+          "wynik": "1/7",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:33a4d034bd95b26084d5",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 7",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/15554|/gracze/40723",
+            "id_zrodlowe": "/gracze/15554|/gracze/40723",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/15554",
+                "nazwa": "Adamczyk Marta"
+              },
+              {
+                "id": "/gracze/40723",
+                "nazwa": "Witka-Dzierżko Patrycja"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/18637|/gracze/20634",
+            "id_zrodlowe": "/gracze/18637|/gracze/20634",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/18637",
+                "nazwa": "Konarzewska Ewelina"
+              },
+              {
+                "id": "/gracze/20634",
+                "nazwa": "Wieczorek Olga"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 3,
+              "b": 5
+            }
+          ],
+          "wynik": "3/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:c85ea79adb01ca5cbc97",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 7",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/30718|/gracze/20772",
+            "id_zrodlowe": "/gracze/30718|/gracze/20772",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/30718",
+                "nazwa": "Wolska Ola"
+              },
+              {
+                "id": "/gracze/20772",
+                "nazwa": "Zaręba Edyta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/830|/gracze/1898",
+            "id_zrodlowe": "/gracze/830|/gracze/1898",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/830",
+                "nazwa": "Zielińska Dana"
+              },
+              {
+                "id": "/gracze/1898",
+                "nazwa": "Majchrzak Katarzyna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 7
+            }
+          ],
+          "wynik": "1/7",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:4e3ded7924d3afd9bdcd",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 7",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/1046|/gracze/18409",
+            "id_zrodlowe": "/gracze/1046|/gracze/18409",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1046",
+                "nazwa": "Pastryk Katarzyna"
+              },
+              {
+                "id": "/gracze/18409",
+                "nazwa": "Magdalena Gajda"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/1815|/gracze/8156",
+            "id_zrodlowe": "/gracze/1815|/gracze/8156",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/1815",
+                "nazwa": "Kozłowska Hanna"
+              },
+              {
+                "id": "/gracze/8156",
+                "nazwa": "Golonko Sylwia"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 1
+            }
+          ],
+          "wynik": "6/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        },
+        {
+          "id": "kluby-mecz:5996bd35a9adce225392",
+          "grupa_id": "kluby:12617:16398:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 7",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/54560|/gracze/294",
+            "id_zrodlowe": "/gracze/54560|/gracze/294",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54560",
+                "nazwa": "Goscieta Karolina"
+              },
+              {
+                "id": "/gracze/294",
+                "nazwa": "Żołądkiewicz Justyna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/29169|/gracze/15690",
+            "id_zrodlowe": "/gracze/29169|/gracze/15690",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/29169",
+                "nazwa": "Magriel Maria"
+              },
+              {
+                "id": "/gracze/15690",
+                "nazwa": "Piątkowska Monika"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 5
+            }
+          ],
+          "wynik": "2/5",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY"
+        }
+      ],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "DEBEL KOBIETY: Brak części rozegranych meczów lub wyników"
+      ]
+    },
+    "kluby:12616": {
+      "id": "kluby:12616",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12616",
+      "nazwa": "Debel",
+      "kategoria": "DEBEL",
+      "data_od": "2026-12-19",
+      "data_do": "2026-12-19",
+      "miasto": "Włocławek",
+      "mecze": [],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "Brak wyników meczów",
+        "DEBEL: Nie znaleziono tabeli meczów"
       ]
     }
   }
