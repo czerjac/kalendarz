@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-21T11:53:20+00:00",
-  "liczba_turniejow": 39,
+  "pobrano_utc": "2026-12-22T11:40:58+00:00",
+  "liczba_turniejow": 45,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -9,11 +9,11 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 23
+      "liczba": 24
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
-      "liczba": 4
+      "liczba": 9
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-03-01&data_do=2027-03-31&zakladka=0",
@@ -235,6 +235,16 @@
     },
     {
       "zrodlo": "Kluby.org",
+      "nazwa": "TURNIEJ DEBLOWY – Styczeń 2027",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24",
+      "miasto": "Rzeszów",
+      "miejsce": "STREFA SPORTU, Rzeszów",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12623"
+    },
+    {
+      "zrodlo": "Kluby.org",
       "nazwa": "Debel Mikst 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-01-24",
       "data_do": "2027-01-24",
@@ -295,6 +305,36 @@
     },
     {
       "zrodlo": "Kluby.org",
+      "nazwa": "TENES GPM MIKST CUP",
+      "data_od": "2027-02-06",
+      "data_do": "2027-02-06",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "DEBEL MIKST",
+      "url": "https://kluby.org/turnieje/12633"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ - wewnętrzny turniej dla Klubowiczów",
+      "data_od": "2027-02-06",
+      "data_do": "2027-02-06",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12629"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Find Your Match - walentynkowy turniej w grze podwójnej ( losowane & zmienne pary )",
+      "data_od": "2027-02-13",
+      "data_do": "2027-02-13",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12630"
+    },
+    {
+      "zrodlo": "Kluby.org",
       "nazwa": "Game, Set, Love!",
       "data_od": "2027-02-13",
       "data_do": "2027-02-13",
@@ -322,6 +362,26 @@
       "miejsce": "TKKF Wars, Warszawa",
       "kategorie": "DEBEL KOBIETY",
       "url": "https://kluby.org/turnieje/12098"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES GPM DEBEL CUP",
+      "data_od": "2027-02-27",
+      "data_do": "2027-02-27",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12631"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Single Cup kat. CLUB/ CLUB+ KOBIETY - Turniej Wewnętrzny tylko dla Klubowiczek",
+      "data_od": "2027-02-27",
+      "data_do": "2027-02-27",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12632"
     },
     {
       "zrodlo": "Kluby.org",
