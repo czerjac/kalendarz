@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-22T11:40:58+00:00",
-  "liczba_turniejow": 45,
+  "pobrano_utc": "2026-12-23T11:32:11+00:00",
+  "liczba_turniejow": 46,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -13,7 +13,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
-      "liczba": 9
+      "liczba": 10
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-03-01&data_do=2027-03-31&zakladka=0",
@@ -332,6 +332,16 @@
       "miejsce": "TENES Klub Sportowy, Warszawa",
       "kategorie": "OPEN",
       "url": "https://kluby.org/turnieje/12630"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Love Play - walentynkowy turniej w grze podwójnej (stałe pary)",
+      "data_od": "2027-02-13",
+      "data_do": "2027-02-13",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "DEBEL MIKST",
+      "url": "https://kluby.org/turnieje/12634"
     },
     {
       "zrodlo": "Kluby.org",
