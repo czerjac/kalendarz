@@ -142,6 +142,9 @@ def project_result_catalog(state):
             status = "UNCHECKED"
         if url in discovered:
             status = "FETCHED"
+        category = item.get("kategoria_zrodla") or item.get("kategoria")
+        if item["zrodlo"] == "PLT" and plt.rank_number(category):
+            name = f"{category} - {name}"
         items.append({
             "url": url,
             "source": item["zrodlo"],
@@ -336,6 +339,10 @@ def article(t, meta=None):
     else:
         title = display_name + ' — wyniki (' + t['data_od'] + ')'
 
+    if t.get('zrodlo') == 'PLT':
+        label_plt = t.get('kategoria') or meta.get('kategoria_zrodla')
+        if plt.rank_number(label_plt) and label_plt.casefold() not in title.casefold():
+            title += ' (' + label_plt + ')'
     body = '\n'.join(parts)
     return {
         'id': t['id'],
@@ -393,8 +400,13 @@ def metadata_for_result(t, known):
             continue
         meta_url = str(meta.get('url') or '')
         last_segment = meta_url.rstrip('/').split('/')[-1]
-        if source == 'PLT' and suffix and last_segment.endswith('-' + suffix):
-            matches.append(meta)
+        if source == 'PLT' and suffix:
+            try:
+                slug = plt.results_url(meta_url).split('/')[-2]
+            except ValueError:
+                continue
+            if slug.endswith('-' + suffix):
+                matches.append(meta)
         elif source == 'Kluby.org' and suffix and f'/turnieje/{suffix}' in meta_url:
             matches.append(meta)
         elif source == 'PZT TOP' and suffix and suffix.casefold() in meta_url.casefold():
@@ -459,7 +471,7 @@ def unique_jobs(jobs):
     for item in jobs:
         if item.get('zrodlo') == 'PLT':
             try:
-                key = plt.results_url(item['url'])
+                key = plt.results_url(item['url']).split('/')[-2].rsplit('-', 1)[1]
             except ValueError:
                 # Let fetch report the invalid URL in the normal error log.
                 key = item['url']

@@ -11,7 +11,7 @@ import json
 import os
 from pathlib import Path
 
-from . import build
+from . import build, plt
 
 EARLIEST = date(2026, 1, 1)
 MAX_SELECTED = 10
@@ -45,6 +45,15 @@ def validate_selection(archive: dict, urls: list[str], *, today: date) -> list[d
     return targets
 
 
+def matches_calendar(item, result):
+    if item["zrodlo"] != "PLT":
+        return result.get("url") == item["url"]
+    # A card and its results tab are different URLs for the same round.
+    expected = plt.results_url(item["url"])
+    round_id = expected.split("/")[-2].rsplit("-", 1)[1]
+    return result.get("url") == expected and result.get("id") == "plt:" + round_id
+
+
 def fetch_selected(archive: dict, urls: list[str], *, session,
                    today: date, adapters=None) -> list[dict]:
     """Fetch only selected events; persist results only when non-regressing.
@@ -69,7 +78,7 @@ def fetch_selected(archive: dict, urls: list[str], *, session,
                     or not isinstance(result.get("id"), str)
                     or not result["id"].startswith(prefix)
                     or result.get("zrodlo") != source
-                    or result.get("url") != url
+                    or not matches_calendar(item, result)
                     or not isinstance(result.get("mecze"), list)):
                 raise ValueError("Adapter zwrócił niespójny turniej lub mecze.")
             matches = result["mecze"]

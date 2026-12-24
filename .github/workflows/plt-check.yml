@@ -1,0 +1,52 @@
+name: PLT - kontrola integracji
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'plt.py'
+      - 'wyniki_news/plt.py'
+      - '.github/workflows/plt-check.yml'
+permissions:
+  contents: read
+jobs:
+  public-calendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Sprawdź bieżący kalendarz i kartę bez publikacji
+        run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from plt import collect
+          from szczegoly import extract_plt
+          with sync_playwright() as pw:
+              browser = pw.chromium.launch()
+              page = browser.new_page(locale='pl-PL')
+              rows = collect(page)
+              assert rows
+              details = extract_plt(page, next(iter(rows.values())))
+              assert details.get('wojewodztwo') and details.get('wpisowe'), list(details)
+              print('PLT: potwierdzono dane obiektu i wpisowe')
+              browser.close()
+          PY
+      - name: Sprawdź odpowiedź PLT dla zakończonych zawodów bez zapisu
+        if: success() || failure()
+        run: |
+          python - <<'PY'
+          import requests
+          from wyniki_news.plt import fetch
+          item = {'url': 'https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5816/wyniki',
+                  'data_od': '2026-12-20', 'nazwa': 'Elbląg', 'kategoria': '1. Liga'}
+          with requests.Session() as session:
+              result = fetch(item, session)
+          assert result['id'] == 'plt:5816' and result['mecze']
+          print('PLT: liczba meczów', len(result['mecze']))
+          PY

@@ -227,18 +227,16 @@ def extract_plt(page, item: dict) -> dict:
     response = page.goto(item["url"], wait_until="domcontentloaded", timeout=45000)
     if response is not None and response.status >= 400:
         raise RuntimeError(f"HTTP {response.status}")
-    page.wait_for_timeout(900)
-    lines = text_lines(main_text_from_page(page))
-
-    miejsce_line = value_prefix(lines, ["Miejsce"])
+    page.get_by_text("Miejsce", exact=True).first.wait_for(timeout=10000)
+    lines = text_lines(page.locator("body").inner_text())
+    miejsce_line = value_after(lines, ["Miejsce"])
     woj = normalize_voivodeship(miejsce_line.split(",")[-1]) if "," in miejsce_line else ""
-
+    venue_name = value_after(lines, ["Obiekt"]) or item.get("miejsce", "")
     venue_full = ""
     for i, line in enumerate(lines):
-        if line.casefold().startswith("nawierzchnia latem:") and i > 0:
+        if line.casefold().rstrip(":") == "nawierzchnia latem" and i > 0:
             venue_full = lines[i - 1]
             break
-    venue_name = venue_full.split(",", 1)[0].strip() if venue_full else ""
 
     cycle = ""
     for line in lines:
@@ -254,10 +252,10 @@ def extract_plt(page, item: dict) -> dict:
         "wojewodztwo": woj,
         "organizator": value_prefix(lines, ["Organizator"]),
         "kontakt": value_prefix(lines, ["Kontakt do organizatora"]),
-        "wpisowe": value_prefix(lines, ["Wpisowe"]),
-        "system_gier": value_prefix(lines, ["System gier"]),
-        "limit_uczestnikow": value_prefix(lines, ["Limit uczestników"]),
-        "nawierzchnia": value_prefix(lines, ["Nawierzchnia latem"]),
+        "wpisowe": value_after(lines, ["Wpisowe"]),
+        "system_gier": value_after(lines, ["System gier"]),
+        "limit_uczestnikow": value_after(lines, ["Limit uczestników"]),
+        "nawierzchnia": value_after(lines, ["Nawierzchnia latem"]),
         "zapisy_url": registration_url(page, page.url),
         "szczegoly_url": page.url,
     }
