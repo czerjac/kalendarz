@@ -1,6 +1,6 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-23T11:32:11+00:00",
+  "pobrano_utc": "2026-12-24T11:31:51+00:00",
   "liczba_turniejow": 46,
   "miesiace_sprawdzone": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 24
+      "liczba": 25
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -33,16 +33,6 @@
     }
   ],
   "turnieje": [
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "ŚWIĄTECZNA GORĄCZKA NA KORCIE - Jednodniowe półkolonie tenisowe dla dzieci i młodzieży",
-      "data_od": "2026-12-23",
-      "data_do": "2026-12-23",
-      "miasto": "Warszawa",
-      "miejsce": "Perun Wesoła, Warszawa",
-      "kategorie": "TENIS10 ZIELONA",
-      "url": "https://kluby.org/turnieje/12538"
-    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "Indywidualny Turniej Kobiet",
@@ -112,6 +102,16 @@
       "miejsce": "STREFA SPORTU, Rzeszów",
       "kategorie": "OPEN",
       "url": "https://kluby.org/turnieje/12611"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Indywidualny Turniej Tenisa Open",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12637"
     },
     {
       "zrodlo": "Kluby.org",

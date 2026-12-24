@@ -1,130 +1,548 @@
 {
   "zrodlo": "PLT",
-  "adres_startowy": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund",
-  "pobrano_utc": "2026-12-20T10:11:18+00:00",
-  "liczba_turniejow": 9,
-  "kategorie_sprawdzone": [
-    {
-      "kategoria": "Puchar PLT",
-      "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/lista-rund?incoming=true",
-      "liczba": 1
-    },
-    {
-      "kategoria": "1. Liga",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/lista-rund?incoming=true",
-      "liczba": 2
-    },
-    {
-      "kategoria": "2. Liga",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/lista-rund?incoming=true",
-      "liczba": 3
-    },
-    {
-      "kategoria": "PLT Kobiet",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/lista-rund?incoming=true",
-      "liczba": 1
-    },
-    {
-      "kategoria": "Deble i Miksty",
-      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/lista-rund?incoming=true",
-      "liczba": 1
-    },
-    {
-      "kategoria": "Kategorie wiekowe",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/lista-rund?incoming=true",
-      "liczba": 1
-    }
-  ],
-  "ostrzezenia": [
-    "Puchar PLT: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów",
-    "1. Liga: pusty odczyt po ponowieniu; zachowano 2 poprzednich przyszłych rekordów",
-    "2. Liga: pusty odczyt po ponowieniu; zachowano 3 poprzednich przyszłych rekordów",
-    "PLT Kobiet: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów",
-    "Deble i Miksty: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów",
-    "Kategorie wiekowe: pusty odczyt po ponowieniu; zachowano 1 poprzednich przyszłych rekordów"
-  ],
-  "bledy": [],
+  "adres_startowy": "https://polskaligatenisa.pl/turnieje/lista",
+  "pobrano_utc": "2026-12-24T11:31:26+00:00",
+  "liczba_turniejow": 46,
   "turnieje": [
     {
       "zrodlo": "PLT",
-      "kategoria": "Kategorie wiekowe",
-      "nazwa": "PLT 45+. Finały Jesiennych Mistrzostw Polski 2026",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-20",
-      "miasto": "Giebułtów k. Krakowa",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742"
+      "nazwa": "Zimowe Mistrzostwa Chorzowa 2027",
+      "miasto": "Chorzów",
+      "miejsce": "Starochorzowskie Centrum Sportu Sokół",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5824",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "PLT Kobiet",
-      "nazwa": "PLT KOBIET. Finały Jesiennych Mistrzostw Polski 2026",
-      "data_od": "2026-12-19",
-      "data_do": "2026-12-20",
-      "miasto": "Giebułtów k. Krakowa",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-finaly-jesiennych-mistrzostw-polski-2026-5741"
+      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "2. Liga",
-      "nazwa": "2. LIGA. Otwarte Zimowe Mistrzostwa Elbląga 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Elbląg",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760"
+      "nazwa": "Noworoczny Turniej Peruna 2027",
+      "miasto": "Warszawa",
+      "miejsce": "Perun Wesoła",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5788",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "Puchar PLT",
-      "nazwa": "PUCHAR PLT. Jesienne Mistrzostwa Ożarowa Mazowieckiego 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Ożarów Mazowiecki",
-      "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772"
+      "nazwa": "Noworoczny Turniej Peruna 2027",
+      "miasto": "Warszawa",
+      "miejsce": "Perun Wesoła",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5789",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "Deble i Miksty",
-      "nazwa": "DEBEL. Grand Prix SPIN-u II 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
+      "nazwa": "Zimowe Mistrzostwa Chorzowa 2027",
+      "miasto": "Chorzów",
+      "miejsce": "Starochorzowskie Centrum Sportu Sokół",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5825",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Gdańska 2027",
+      "miasto": "Gdańsk",
+      "miejsce": "Szkoła Tenisa Diłaj",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5781",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Gdańska 2027",
+      "miasto": "Gdańsk",
+      "miejsce": "Szkoła Tenisa Diłaj",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5782",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Noworoczny Turniej w Otwocku 2027",
+      "miasto": "Otwock",
+      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5813",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Noworoczny Turniej w Otwocku 2027",
+      "miasto": "Otwock",
+      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5814",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Rzeszowa 2027",
       "miasto": "Rzeszów",
-      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5628"
+      "miejsce": "Klub Sportowy SPIN",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5799",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "1. Liga",
-      "nazwa": "1. LIGA. Świąteczny Turniej w Smolcu 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Smolec k. Wrocławia",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728"
+      "nazwa": "Zimowe Mistrzostwa Rzeszowa 2027",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5800",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "2. Liga",
-      "nazwa": "2. LIGA. Świąteczny Turniej w Smolcu 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
-      "miasto": "Smolec k. Wrocławia",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729"
+      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "1. Liga",
-      "nazwa": "1. LIGA. Świąteczny Turniej Olszynki Grochowskiej 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
+      "nazwa": "Turniej III Króli w Dzierżoniowie 2027",
+      "miasto": "Dzierżoniów",
+      "miejsce": "Korty Vamos Dzierżoniów",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-dzierzoniowie-2027-5783",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Elblągu 2027",
+      "miasto": "Elbląg",
+      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
+      "kategoria": "PLT 175",
+      "ranga": "175",
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Mikstowy Turniej III Króli w Pile 2027",
+      "miasto": "Piła",
+      "miejsce": "Mario Tenis",
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-iii-kroli-w-pile-2027-5787",
+      "kategoria": "Deble i Miksty",
+      "ranga": "",
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Pszczynie 2027",
+      "miasto": "Pszczyna",
+      "miejsce": "Śląskie Centrum Tenisa",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5794",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Pszczynie 2027",
+      "miasto": "Pszczyna",
+      "miejsce": "Śląskie Centrum Tenisa",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5795",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Warszawie 2027",
       "miasto": "Warszawa",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752"
+      "miejsce": "ST Tie Break",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-warszawie-2027-5780",
+      "kategoria": "PLT 500",
+      "ranga": "500",
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
     },
     {
       "zrodlo": "PLT",
-      "kategoria": "2. Liga",
-      "nazwa": "2. LIGA. Świąteczny Turniej Olszynki Grochowskiej 2026",
-      "data_od": "2026-12-20",
-      "data_do": "2026-12-20",
+      "nazwa": "Zimowe Mistrzostwa Opolszczyzny 2027",
+      "miasto": "Zawada k. Opola",
+      "miejsce": "Hart Tenis Zawada",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-opolszczyzny-2027-5801",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-09",
+      "data_do": "2027-01-09"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Kołobrzegu 2027",
+      "miasto": "Kołobrzeg",
+      "miejsce": "Baltic Tennis Club Kołobrzeg",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5802",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Ożarowa Mazowieckiego 2027",
+      "miasto": "Ożarów Mazowiecki",
+      "miejsce": "Warsaw West Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5796",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Ożarowa Mazowieckiego 2027",
+      "miasto": "Ożarów Mazowiecki",
+      "miejsce": "Warsaw West Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Piaseczna 2027",
+      "miasto": "Piaseczno",
+      "miejsce": "Arena Tenisa & Badmintona Piaseczno",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-piaseczna-2027-5798",
+      "kategoria": "PLT 175",
+      "ranga": "175",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5819",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5820",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Smolca 2027",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5790",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Smolca 2027",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5791",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Legnicy 2027",
+      "miasto": "Legnica",
+      "miejsce": "Sinet Legnica",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5784",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "PLT Finals 12 - Turniej dla Najlepszych Graczy Rankingu Krajowego 2026",
+      "miasto": "Ożarów Mazowiecki",
+      "miejsce": "Warsaw West Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/plt-finals-12-turniej-dla-najlepszych-graczy-rankingu-krajowego-2026-5777",
+      "kategoria": "PLT 1500",
+      "ranga": "1500",
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Deblowe Zimowe Mistrzostwa Słupska 2027",
+      "miasto": "Słupsk",
+      "miejsce": "Klub Sportowy Perla",
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-zimowe-mistrzostwa-slupska-2027-5823",
+      "kategoria": "Deble i Miksty",
+      "ranga": "",
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Tarnowa 2027",
+      "miasto": "Tarnów",
+      "miejsce": "A.C.T. Sport Centrum Tenisowe",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5821",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Tarnowa 2027",
+      "miasto": "Tarnów",
+      "miejsce": "A.C.T. Sport Centrum Tenisowe",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5822",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Legnicy 2027",
+      "miasto": "Legnica",
+      "miejsce": "Sinet Legnica",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5785",
+      "kategoria": "PLT 175",
+      "ranga": "175",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Sopotu 2026",
+      "miasto": "Sopot",
+      "miejsce": "Sopot Tenis Klub",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5817",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Sopotu 2026",
+      "miasto": "Sopot",
+      "miejsce": "Sopot Tenis Klub",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5818",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "AO Starachowice 2027",
+      "miasto": "Starachowice",
+      "miejsce": "AS TENIS Starachowice",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/ao-starachowice-2027-5806",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Tenis Zone Winter Cup 2027",
+      "miasto": "Łódź",
+      "miejsce": "Tenis Zone Łódź",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-5807",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Tenis Zone Winter Cup 2027 [TURNIEJ KOBIET]",
+      "miasto": "Łódź",
+      "miejsce": "Tenis Zone Łódź",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-turniej-kobiet-5809",
+      "kategoria": "PLT 175",
+      "ranga": "175",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Mikstowy Turniej Tenisa Ziemnego - Aktywnie dla WOŚP 2027",
+      "miasto": "Trzcianka",
+      "miejsce": "Korty Tenisowe Trzcianka",
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-tenisa-ziemnego-aktywnie-dla-wosp-2027-5812",
+      "kategoria": "Deble i Miksty",
+      "ranga": "",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-23"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Kołobrzegu 2027",
+      "miasto": "Kołobrzeg",
+      "miejsce": "Baltic Tennis Club Kołobrzeg",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5803",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Dolnego Śląska 2027",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5804",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Dolnego Śląska 2027",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5805",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Starogardu Gdańskiego 2027",
+      "miasto": "Starogard Gdański",
+      "miejsce": "Tenis Park Klub Tenisowy",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-starogardu-gdanskiego-2027-5792",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Mazowsza 2027",
       "miasto": "Warszawa",
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753"
+      "miejsce": "Olszynka Grochowska",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5810",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Mazowsza 2027",
+      "miasto": "Warszawa",
+      "miejsce": "Olszynka Grochowska",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5811",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Otwocka 2027",
+      "miasto": "Otwock",
+      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-otwocka-2027-5815",
+      "kategoria": "PLT 175",
+      "ranga": "175",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    }
+  ],
+  "ostrzezenia": [],
+  "bledy": [],
+  "kategorie_sprawdzone": [
+    {
+      "kategoria": "Deble i Miksty",
+      "url": "https://polskaligatenisa.pl/turnieje/lista",
+      "liczba": 3
+    },
+    {
+      "kategoria": "PLT 150",
+      "url": "https://polskaligatenisa.pl/turnieje/lista",
+      "liczba": 15
+    },
+    {
+      "kategoria": "PLT 1500",
+      "url": "https://polskaligatenisa.pl/turnieje/lista",
+      "liczba": 1
+    },
+    {
+      "kategoria": "PLT 175",
+      "url": "https://polskaligatenisa.pl/turnieje/lista",
+      "liczba": 5
+    },
+    {
+      "kategoria": "PLT 250",
+      "url": "https://polskaligatenisa.pl/turnieje/lista",
+      "liczba": 21
+    },
+    {
+      "kategoria": "PLT 500",
+      "url": "https://polskaligatenisa.pl/turnieje/lista",
+      "liczba": 1
     }
   ]
 }
