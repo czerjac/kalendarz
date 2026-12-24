@@ -98,3 +98,41 @@ class ResultsTest(unittest.TestCase):
 
 
 if __name__ == '__main__': unittest.main()
+
+
+class PLTSeasonTest(unittest.TestCase):
+    def test_calendar_to_result(self):
+        from plt import parse_card
+        from normalizacja import normalize_game_types
+        from wyniki_news.build import metadata_for_result
+
+        base = 'https://polskaligatenisa.pl/turnieje/turnieje-plt/test-123'
+        row = dict(url=base, title='Finał rankingu 2026', city='Testowo',
+                   place='Testowo · Korty', months=['tc-month--1', 'tc-month2--1'],
+                   days=['16'], rank='PLT 1500')
+        for n in [100, 150, 175, 250, 500, 1000, 1500, 2000]:
+            item = parse_card(dict(row, rank=f'PLT {n}'), 2027)
+            self.assertEqual(item['data_od'], '2027-01-16')
+            self.assertEqual(item['miejsce'], 'Korty')
+            item['kategoria_zrodla'] = item.pop('kategoria')
+            self.assertEqual(normalize_game_types(item), ['singiel'])
+            session = Mock()
+            session.get.return_value.json.return_value = payload()
+            info = dict(item, url=base + '/informacje?ref=1')
+            result = plt.fetch(info, session)
+            self.assertEqual(result['source_rank'], n)
+            self.assertEqual(result['url'], base + '/wyniki')
+            self.assertEqual(metadata_for_result(result, {info['url']: info}), info)
+            self.assertIn(f'PLT {n}', article(result)['title'])
+            self.assertEqual(list(unique_jobs([item, info, dict(ITEM, zrodlo='PLT')])), [item])
+        for kind in ['Puchar PLT', 'Deble i miksty']:
+            self.assertEqual(parse_card(dict(row, rank=kind), 2027)['ranga'], '')
+        other = parse_card(dict(row, url=base.replace('123', '124')), 2027)
+        self.assertEqual(len(list(unique_jobs([item, other]))), 2)
+        with self.assertRaises(ValueError):
+            parse(dict(payload(), data=dict(payload()['data'], id=999)), ITEM)
+        with self.assertRaises(ValueError):
+            parse_card(dict(row, rank=''), 2027)
+        winter = parse_card(dict(row, months=['tc-month--12', 'tc-month2--1'],
+                                 days=['31', '1']), 2027)
+        self.assertEqual(winter['data_do'], '2028-01-01')

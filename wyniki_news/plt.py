@@ -1,6 +1,15 @@
 """PLT API projection: store sporting data only, never raw player profiles."""
 import json
+import re
 from urllib.parse import urlsplit, quote
+
+
+RANKS = (100, 150, 175, 250, 500, 1000, 1500, 2000)
+
+
+def rank_number(label):
+    label = " ".join(str(label or "").upper().split())
+    return next((n for n in RANKS if label == f"PLT {n}"), None)
 
 
 def data(value, default=None):
@@ -31,7 +40,7 @@ def parse(payload, item):
     if not isinstance(d, dict) or not d.get('id'):
         raise ValueError('Nieprawidłowa odpowiedź PLT')
     expected = urlsplit(item['url']).path.rstrip('/').split('/')[-2]
-    if d.get('slug') != expected:
+    if d.get('slug') != expected or str(d['id']) != expected.rsplit('-', 1)[-1]:
         raise ValueError('PLT zwróciło inny turniej')
     warnings, matches, seen = [], [], set()
     groups = data(d.get('groups'), [])
@@ -81,8 +90,10 @@ def parse(payload, item):
     if not knockout and len(groups) != 1: warnings.append('Niepotwierdzony format końcowy')
     if not matches or any(not m['zakonczony'] for m in matches): warnings.append('Brak części rozegranych meczów lub wyników')
     # Do not infer winners from numeric table order; no fabricated final in round-robin.
-    return {'id': 'plt:' + str(d['id']), 'zrodlo': 'PLT', 'url': item['url'],
-            'nazwa': str(d.get('title') or item['nazwa']), 'kategoria': str(item.get('kategoria_zrodla') or item.get('kategoria') or ''),
+    category = str(item.get('kategoria_zrodla') or item.get('kategoria') or '')
+    rank = rank_number(category)
+    return {**({'source_rank': rank} if rank else {}), 'id': 'plt:' + str(d['id']), 'zrodlo': 'PLT', 'url': item['url'],
+            'nazwa': str(d.get('title') or item['nazwa']), 'kategoria': category,
             'data_od': item['data_od'], 'data_do': item.get('data_do') or item['data_od'],
             'miasto': str(item.get('miasto') or d.get('location') or ''),
             'mecze': matches, 'final_id': finals[0]['id'] if len(finals) == 1 else None,
@@ -94,9 +105,9 @@ def results_url(url):
     if u.scheme != 'https' or u.hostname not in ('polskaligatenisa.pl', 'www.polskaligatenisa.pl'):
         raise ValueError('Nieprawidłowy adres PLT')
     parts = u.path.rstrip('/').split('/')
-    if parts[-1] == 'wyniki':
+    if parts[-1] in {'wyniki', 'informacje', 'zawodnicy', 'grupy', 'faza-pucharowa', 'regulamin'}:
         parts.pop()
-    if (len(parts) != 4 or parts[1] != 'turnieje' or not parts[2]
+    if (len(parts) != 4 or parts[1] != 'turnieje' or not re.fullmatch('[a-zA-Z0-9_-]+', parts[2])
             or not parts[3].rpartition('-')[0] or not parts[3].split('-')[-1].isdigit()):
         raise ValueError('Nieprawidłowa ścieżka turnieju PLT')
     return 'https://polskaligatenisa.pl' + '/'.join(parts) + '/wyniki'

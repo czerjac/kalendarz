@@ -5,6 +5,8 @@ import re
 import unicodedata
 from pathlib import Path
 
+from wyniki_news.plt import rank_number
+
 CALENDAR_FILE = Path("data/turnieje.json")
 
 SINGLES_PLT_CATEGORIES = {
@@ -55,7 +57,7 @@ def normalize_game_types(item: dict) -> list[str]:
 
     # PLT rozdziela kalendarze singlowe od osobnego działu Deble i Miksty.
     if source == "PLT" and not kinds:
-        if source_category in SINGLES_PLT_CATEGORIES:
+        if source_category in SINGLES_PLT_CATEGORIES or rank_number(source_category):
             kinds.append("singiel")
         elif source_category == "deble i miksty":
             # Jeżeli sama nazwa nie rozstrzyga, wydarzenie ma być widoczne
