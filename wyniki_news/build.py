@@ -142,6 +142,9 @@ def project_result_catalog(state):
             status = "UNCHECKED"
         if url in discovered:
             status = "FETCHED"
+        category = item.get("kategoria_zrodla") or item.get("kategoria")
+        if item["zrodlo"] == "PLT" and plt.rank_number(category):
+            name = f"{category} - {name}"
         items.append({
             "url": url,
             "source": item["zrodlo"],

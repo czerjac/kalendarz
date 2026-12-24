@@ -59,6 +59,8 @@ def parse_card(row, year):
 
 
 def collect(page):
+    notice = page.locator("app-rodo").get_by_text("Przejdź do serwisu", exact=True)
+    page.add_locator_handler(notice, lambda: notice.click())
     page.goto(START_URL, wait_until="domcontentloaded", timeout=45000)
     page.locator(CARD + " h3 a").first.wait_for(timeout=30000)
     season = page.locator(".tc-season__label").inner_text()

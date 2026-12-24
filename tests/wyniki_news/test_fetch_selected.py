@@ -26,6 +26,19 @@ def result(matches):
 
 
 class SelectedFetchTests(unittest.TestCase):
+    def test_plt_card_matches_only_its_results_tab_and_round(self):
+        base = "https://polskaligatenisa.pl/turnieje/turnieje-plt/test-321"
+        for link, rid, expected in [(base + "/wyniki", "plt:321", "FETCHED"),
+                                    (base + "/wyniki", "plt:322", "ERROR"),
+                                    (base.replace("321", "322") + "/wyniki", "plt:321", "ERROR")]:
+            archive = fixture()
+            archive["known"][base] = dict(archive["known"][URL], url=base, zrodlo="PLT")
+            response = dict(result([{"zakonczony": True}]), zrodlo="PLT", id=rid, url=link)
+            rows = fetch_selected(archive, [base], session=None, today=TODAY,
+                                  adapters={"PLT": lambda item, session: response})
+            self.assertEqual(rows[0]["status"], expected)
+            self.assertEqual(bool(archive["results"]), expected == "FETCHED")
+
     def test_source_catalog_includes_unfetched_turnament(self):
         catalog = build.project_result_catalog(fixture())
         self.assertEqual(len(catalog["items"]), 1)

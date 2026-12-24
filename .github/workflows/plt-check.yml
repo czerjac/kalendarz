@@ -38,6 +38,7 @@ jobs:
               browser.close()
           PY
       - name: Sprawdź odpowiedź PLT dla zakończonych zawodów bez zapisu
+        if: success() || failure()
         run: |
           python - <<'PY'
           import requests
