@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T15:57:27.309465+00:00",
-  "attempted": 66,
+  "generated_at": "2026-12-24T11:04:17.395051+00:00",
+  "attempted": 64,
   "errors": [
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801",
@@ -126,6 +126,6 @@
   },
   "remaining_unfetched_plt": 0,
   "remaining_unfetched_cuply": 9,
-  "remaining_unfetched_kluby": 61,
+  "remaining_unfetched_kluby": 62,
   "remaining_unfetched_pzt": 25
 }

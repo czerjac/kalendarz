@@ -20403,6 +20403,23 @@
       ],
       "data_od": "2027-02-27",
       "data_do": "2027-02-27"
+    },
+    "https://kluby.org/turnieje/12634": {
+      "url": "https://kluby.org/turnieje/12634",
+      "zrodlo": "Kluby.org",
+      "nazwa": "TENES Love Play - walentynkowy turniej w grze podwójnej (stałe pary)",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL MIKST",
+      "miasto": "Warszawa",
+      "miejsce": "TENES KLUB SPORTOWY",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-02-13",
+      "data_do": "2027-02-13"
     }
   },
   "attempts": {
@@ -23493,11 +23510,11 @@
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp": {
@@ -23505,7 +23522,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12479": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12497": {
@@ -23513,7 +23530,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12480": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12494": {
@@ -23521,7 +23538,7 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12550": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=966F0076-E046-4D35-83DC-86FAB7AD4C8B": {
@@ -23537,11 +23554,11 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12481": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12525": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-grand-prix-spin-u-iii-2026-5634": {
@@ -23553,7 +23570,7 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-jesienne-mistrzostwa-omega-sport-2026-5654": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751": {
@@ -23581,11 +23598,11 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-mistrzostwa-prestige-court-2026-5766": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5768": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5769": {
@@ -23601,11 +23618,11 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12579": {
@@ -23665,11 +23682,11 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp": {
@@ -23685,23 +23702,23 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12581": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12584": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12578": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722": {
@@ -23717,15 +23734,15 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-gorzow-1312-do-40-ntrp": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12095": {
@@ -23737,15 +23754,15 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12585": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754": {
@@ -23769,7 +23786,7 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-lodzi-2026-5699": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771": {
@@ -23781,7 +23798,7 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12603": {
@@ -23789,151 +23806,151 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12604": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12407": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12408": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12409": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12500": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12587": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-finaly-jesiennych-mistrzostw-polski-2026-5743": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-finaly-jesiennych-mistrzostw-polski-2026-5744": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-finaly-jesiennych-mistrzostw-polski-2026-5741": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-finaly-jesiennych-mistrzostw-polski-2026-5740": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-finaly-jesiennych-mistrzostw-polski-2026-5739": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12086": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://kluby.org/turnieje/12549": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12526": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5628": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12617": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://kluby.org/turnieje/12616": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "ready": false
     }
   },
@@ -601676,8 +601693,8 @@
     "pzt:5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
       "id": "pzt:5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
       "zrodlo": "PZT TOP",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
-      "nazwa": "SMESCZ PIASECZNO",
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
+      "nazwa": "SMESCZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
       "kategoria": "",
       "data_od": "2026-12-18",
       "data_do": "2026-12-18",
@@ -619755,8 +619772,8 @@
     "pzt:639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
       "id": "pzt:639A3EBA-458B-41F0-8A81-7446F36E1ED9",
       "zrodlo": "PZT TOP",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
-      "nazwa": "SMECZ PIASECZNO",
+      "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
+      "nazwa": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
       "kategoria": "",
       "data_od": "2026-12-20",
       "data_do": "2026-12-20",

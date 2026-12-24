@@ -222,6 +222,17 @@
       "checked_at": ""
     },
     {
+      "url": "https://kluby.org/turnieje/12634",
+      "source": "Kluby.org",
+      "name": "TENES Love Play - walentynkowy turniej w grze podwójnej (stałe pary)",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://kluby.org/turnieje/12630",
       "source": "Kluby.org",
       "name": "TENES Find Your Match - walentynkowy turniej w grze podwójnej ( losowane & zmienne pary )",
@@ -747,7 +758,7 @@
       "city": "Stargard",
       "status": "FETCHED",
       "matches_count": 15,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953",
@@ -758,7 +769,7 @@
       "city": "Kalisz",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953",
@@ -769,7 +780,7 @@
       "city": "Kalisz",
       "status": "FETCHED",
       "matches_count": 41,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
@@ -780,7 +791,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
@@ -791,7 +802,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12526",
@@ -802,7 +813,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 30,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772",
@@ -813,7 +824,7 @@
       "city": "Ożarów Mazowiecki",
       "status": "FETCHED",
       "matches_count": 39,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-finaly-jesiennych-mistrzostw-polski-2026-5741",
@@ -824,7 +835,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742",
@@ -835,7 +846,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-finaly-jesiennych-mistrzostw-polski-2026-5744",
@@ -846,7 +857,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12549",
@@ -857,7 +868,7 @@
       "city": "Mińsk Mazowiecki",
       "status": "FETCHED",
       "matches_count": 31,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12086",
@@ -868,7 +879,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 25,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5628",
@@ -879,7 +890,7 @@
       "city": "Rzeszów",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-finaly-jesiennych-mistrzostw-polski-2026-5743",
@@ -890,7 +901,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729",
@@ -901,7 +912,7 @@
       "city": "Smolec k. Wrocławia",
       "status": "FETCHED",
       "matches_count": 9,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5753",
@@ -912,7 +923,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 19,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760",
@@ -923,7 +934,7 @@
       "city": "Elbląg",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-finaly-jesiennych-mistrzostw-polski-2026-5740",
@@ -934,7 +945,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728",
@@ -945,7 +956,7 @@
       "city": "Smolec k. Wrocławia",
       "status": "FETCHED",
       "matches_count": 19,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-olszynki-grochowskiej-2026-5752",
@@ -956,7 +967,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 19,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-finaly-jesiennych-mistrzostw-polski-2026-5739",
@@ -967,7 +978,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12409",
@@ -978,7 +989,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 12,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12408",
@@ -989,7 +1000,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 25,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12407",
@@ -1000,7 +1011,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 15,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12500",
@@ -1011,7 +1022,7 @@
       "city": "Inowrocław",
       "status": "FETCHED",
       "matches_count": 23,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2",
@@ -1022,7 +1033,7 @@
       "city": "Stargard",
       "status": "FETCHED",
       "matches_count": 31,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12587",
@@ -1033,7 +1044,7 @@
       "city": "Wyszków",
       "status": "FETCHED",
       "matches_count": 16,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12617",
@@ -1044,7 +1055,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 28,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x",
@@ -1055,7 +1066,7 @@
       "city": "Szczecin",
       "status": "FETCHED",
       "matches_count": 19,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12616",
@@ -1066,7 +1077,7 @@
       "city": "Włocławek",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
@@ -1077,7 +1088,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
@@ -1088,7 +1099,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812",
@@ -1099,7 +1110,7 @@
       "city": "Szczecin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12604",
@@ -1110,7 +1121,7 @@
       "city": "Kielce",
       "status": "FETCHED",
       "matches_count": 34,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12585",
@@ -1121,7 +1132,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
@@ -1132,7 +1143,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
@@ -1143,7 +1154,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698",
@@ -1154,7 +1165,7 @@
       "city": "Łódź",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631",
@@ -1165,7 +1176,7 @@
       "city": "Rzeszów",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12548",
@@ -1198,7 +1209,7 @@
       "city": "Gorzów Wielkopolski",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
@@ -1209,7 +1220,7 @@
       "city": "Łęczna",
       "status": "FETCHED",
       "matches_count": 40,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
@@ -1220,7 +1231,7 @@
       "city": "Łęczna",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771",
@@ -1253,7 +1264,7 @@
       "city": "Łódź",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756",
@@ -1341,7 +1352,7 @@
       "city": "KEDZIERZYN-KOZLE",
       "status": "FETCHED",
       "matches_count": 20,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
@@ -1352,7 +1363,7 @@
       "city": "KEDZIERZYN-KOZLE",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12578",
@@ -1363,7 +1374,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12584",
@@ -1374,7 +1385,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12372",
@@ -1429,7 +1440,7 @@
       "city": "Płock",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683",
@@ -1440,7 +1451,7 @@
       "city": "Trzebownisko",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750",
@@ -1451,7 +1462,7 @@
       "city": "Lublin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722",
@@ -1473,7 +1484,7 @@
       "city": "Szczecin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
@@ -1484,7 +1495,7 @@
       "city": "PIASECZNO",
       "status": "FETCHED",
       "matches_count": 13,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
@@ -1495,7 +1506,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-soboty-2026-5751/wyniki",
@@ -1528,7 +1539,7 @@
       "city": "Smolec k. Wrocławia",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12525",
@@ -1539,7 +1550,7 @@
       "city": "Mińsk Mazowiecki",
       "status": "FETCHED",
       "matches_count": 12,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12481",
@@ -1550,7 +1561,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12090",
@@ -1627,7 +1638,7 @@
       "city": "Otwock",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienny-turniej-o-puchar-klubu-perla-2026-5724/wyniki",
@@ -1704,7 +1715,7 @@
       "city": "Rudawa k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-gdanska-2026-5773/wyniki",
@@ -1847,7 +1858,7 @@
       "city": "Płock",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12494",
@@ -1869,7 +1880,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12497",
@@ -1902,7 +1913,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://kluby.org/turnieje/12573",
@@ -1935,7 +1946,7 @@
       "city": "PIASECZNO",
       "status": "FETCHED",
       "matches_count": 10,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=332F445A-6CD5-4D60-A429-0D9F56986E4E",
@@ -1946,7 +1957,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801",
@@ -1957,7 +1968,7 @@
       "city": "Szczecin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-22"
+      "checked_at": "2026-12-24"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=90BEF6A3-95D9-4EDC-8F2B-F026D634350F",

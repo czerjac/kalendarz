@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:57:27.309465+00:00",
+  "generated_at": "2026-12-24T11:04:17.395051+00:00",
   "run_date": "2026-12-21",
   "cutoff_exclusive": "2026-07-01",
   "weekend_start": "2026-12-18",
@@ -10322,9 +10322,9 @@
     },
     {
       "id": "pzt:5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
-      "title": "SMESCZ PIASECZNO — wyniki (2026-12-18)",
-      "content": "<p>W dniu 18 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMESCZ PIASECZNO”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
+      "title": "SMESCZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-12-18)",
+      "content": "<p>W dniu 18 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMESCZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 70+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
       "source": "PZT TOP",
       "date_start": "2026-12-18",
       "date_end": "2026-12-18",
@@ -10333,12 +10333,12 @@
         "09567161-C539-40D7-B451-6A3F2BFAECBE: Nie znaleziono tabeli meczów",
         "Brak wyników meczów"
       ],
-      "voivodeship": "mazowieckie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "6102ab5117478f1ae756aab71cad771c8c0fdee52e7c07e4e4d74258260ba4e3"
+      "fingerprint": "3961c4635f532ac2f5494606f5eb623747e6de3d97e1060ba4952fcd18939f06"
     },
     {
       "id": "cuply:115",
@@ -10639,9 +10639,9 @@
     },
     {
       "id": "pzt:639A3EBA-458B-41F0-8A81-7446F36E1ED9",
-      "title": "SMECZ PIASECZNO — wyniki (2026-12-20)",
-      "content": "<p>W dniu 20 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9\">PZT TOP — wyniki turnieju</a>.</p>",
-      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
+      "title": "SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/ — wyniki (2026-12-20)",
+      "content": "<p>W dniu 20 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO, Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;Male=&amp;TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
       "source": "PZT TOP",
       "date_start": "2026-12-20",
       "date_end": "2026-12-20",
@@ -10652,12 +10652,12 @@
         "Brak wyników meczów",
         "D226EE10-1B1F-4759-A5C4-F3FDD4F0EF07: Nie znaleziono tabeli meczów"
       ],
-      "voivodeship": "mazowieckie",
+      "voivodeship": "",
       "cycle": "TOP PZT",
       "tags": [
         "Tenis Open Polska PZT"
       ],
-      "fingerprint": "2a425d31c5f3cdd66b23d83f482174ae1a6a44babbc51e70abfcee873b43064b"
+      "fingerprint": "c5b4d3c673b0b6c705e73c9bbb27fc3ac92a9c5fd04ecf77894782dd27c1aa07"
     },
     {
       "id": "pzt:73783B50-9DD9-4890-8E4D-F7BAC830F953",
