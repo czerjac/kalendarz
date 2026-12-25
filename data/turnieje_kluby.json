@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-24T11:31:51+00:00",
-  "liczba_turniejow": 46,
+  "pobrano_utc": "2026-12-25T11:35:02+00:00",
+  "liczba_turniejow": 48,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -9,7 +9,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 25
+      "liczba": 27
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -205,6 +205,16 @@
     },
     {
       "zrodlo": "Kluby.org",
+      "nazwa": "Rybienko Indoor Series - DEBEL Vol.3",
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16",
+      "miasto": "Wyszków",
+      "miejsce": "Tenis w Rybienku Leśnym, Wyszków",
+      "kategorie": "DEBEL",
+      "url": "https://kluby.org/turnieje/12639"
+    },
+    {
+      "zrodlo": "Kluby.org",
       "nazwa": "Debel Kobiet 35+ Zima z WARS-em 2026/27",
       "data_od": "2027-01-17",
       "data_do": "2027-01-17",
@@ -292,6 +302,16 @@
       "miejsce": "TENES Klub Sportowy, Warszawa",
       "kategorie": "OPEN",
       "url": "https://kluby.org/turnieje/12517"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej Tenisa \"Klinika dla Ciebie\" dla WOŚP - Singiel",
+      "data_od": "2027-01-30",
+      "data_do": "2027-01-30",
+      "miasto": "Wyszków",
+      "miejsce": "Tenis w Rybienku Leśnym, Wyszków",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12638"
     },
     {
       "zrodlo": "Kluby.org",
