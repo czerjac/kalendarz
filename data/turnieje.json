@@ -1,5 +1,5 @@
 {
-  "wygenerowano_utc": "2026-12-25T11:35:04+00:00",
+  "wygenerowano_utc": "2026-12-26T11:00:47+00:00",
   "liczba_turniejow": 115,
   "liczba_wg_zrodla": {
     "Cuply": 10,
@@ -561,14 +561,14 @@
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
         "nawierzchnia": "Ziemna",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fnoworoczny-turniej-peruna-2027-5788%2Finformacje",
+        "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5788/informacje"
       },
       "adres": "Warszawa, Armii Krajowej 32",
       "system_gier": "Faza grupowa + pucharowa",
       "limit_uczestnikow": "12",
       "nawierzchnia": "Ziemna",
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fnoworoczny-turniej-peruna-2027-5788%2Finformacje",
+      "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
       "organizacja": "Polska Liga Tenisa",
       "kategoria_zrodla": "PLT 250",
       "rodzaje_gry": [
@@ -5203,10 +5203,10 @@
       ]
     }
   ],
-  "regiony_aktualizacja_utc": "2026-12-25T11:35:12+00:00",
+  "regiony_aktualizacja_utc": "2026-12-26T11:00:56+00:00",
   "liczba_turniejow_bez_wojewodztwa": 2,
-  "szczegoly_aktualizacja_utc": "2026-12-25T11:35:50+00:00",
-  "szczegoly_pobrano_w_tym_przebiegu": 29,
+  "szczegoly_aktualizacja_utc": "2026-12-26T11:01:29+00:00",
+  "szczegoly_pobrano_w_tym_przebiegu": 22,
   "szczegoly_bledy_w_tym_przebiegu": 0,
   "liczba_wg_organizacji": {
     "Cuply": 10,
@@ -5267,7 +5267,7 @@
     "przyklady_bez_rodzaju_gry": []
   },
   "kontrola_jakosci": {
-    "sprawdzono_utc": "2026-12-25T11:35:50+00:00",
+    "sprawdzono_utc": "2026-12-26T11:01:29+00:00",
     "liczba_przed": 115,
     "liczba_po": 115,
     "odrzucono": 0,
