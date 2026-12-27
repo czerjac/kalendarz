@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-26T11:00:45+00:00",
-  "liczba_turniejow": 48,
+  "pobrano_utc": "2026-12-27T11:12:20+00:00",
+  "liczba_turniejow": 50,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 39
+      "liczba": 41
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
@@ -42,6 +42,26 @@
       "miejsce": "Klub Sportowy Masters, Mińsk Mazowiecki",
       "kategorie": "KOBIETY OPEN",
       "url": "https://kluby.org/turnieje/12574"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej Sylwestrowy - kobiety",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Płock",
+      "miejsce": "ASAJA SPORT, Płock",
+      "kategorie": "KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12641"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej Sylwestrowy - mężczyźni",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Płock",
+      "miejsce": "ASAJA SPORT, Płock",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12642"
     },
     {
       "zrodlo": "Kluby.org",

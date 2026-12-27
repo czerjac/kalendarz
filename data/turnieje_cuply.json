@@ -1,22 +1,9 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-26T11:00:13+00:00",
+  "pobrano_utc": "2026-12-27T11:11:48+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Cuply Masters Kołobrzeg - dla zaawansowanych",
-      "data_od": "2026-12-27",
-      "data_do": "2026-12-27",
-      "miasto": "Kołobrzeg",
-      "miejsce": "Baltic Tennis Club Kołobrzeg, Kołobrzeg",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych"
-    },
     {
       "zrodlo": "Cuply",
       "nazwa": "DUO ZOOM & BREJK Open V - turniej deblowy w formule Pro-AM",
@@ -133,6 +120,19 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp"
+    },
+    {
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Masters Zielona Góra 31.01 dla zaawansowanych",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31",
+      "miasto": "Zielona Góra",
+      "miejsce": "Przytok Tennis Club, Zielona Góra",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych"
     }
   ]
 }
