@@ -20420,6 +20420,1004 @@
       ],
       "data_od": "2027-02-13",
       "data_do": "2027-02-13"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5824": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5824",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Chorzowa 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Chorzów",
+      "miejsce": "Starochorzowskie Centrum Sportu Sokół",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5788": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5788",
+      "zrodlo": "PLT",
+      "nazwa": "Noworoczny Turniej Peruna 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Warszawa",
+      "miejsce": "Perun Wesoła",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5789": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5789",
+      "zrodlo": "PLT",
+      "nazwa": "Noworoczny Turniej Peruna 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Warszawa",
+      "miejsce": "Perun Wesoła",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-02"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5825": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5825",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Chorzowa 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Chorzów",
+      "miejsce": "Starochorzowskie Centrum Sportu Sokół",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5781": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5781",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Gdańska 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Gdańsk",
+      "miejsce": "Szkoła Tenisa Diłaj",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5782": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5782",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Gdańska 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Gdańsk",
+      "miejsce": "Szkoła Tenisa Diłaj",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://kluby.org/turnieje/12637": {
+      "url": "https://kluby.org/turnieje/12637",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Indywidualny Turniej Tenisa Open",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "KLUB SPORTOWY MASTERS",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5813": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5813",
+      "zrodlo": "PLT",
+      "nazwa": "Noworoczny Turniej w Otwocku 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Otwock",
+      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5814": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5814",
+      "zrodlo": "PLT",
+      "nazwa": "Noworoczny Turniej w Otwocku 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Otwock",
+      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5799": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5799",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Rzeszowa 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5800": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5800",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Rzeszowa 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Stargard",
+      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-dzierzoniowie-2027-5783": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-dzierzoniowie-2027-5783",
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Dzierżoniowie 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Dzierżoniów",
+      "miejsce": "Korty Vamos Dzierżoniów",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Elblągu 2027",
+      "kategoria_zrodla": "PLT 175",
+      "kategorie": "",
+      "miasto": "Elbląg",
+      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-iii-kroli-w-pile-2027-5787": {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-iii-kroli-w-pile-2027-5787",
+      "zrodlo": "PLT",
+      "nazwa": "Mikstowy Turniej III Króli w Pile 2027",
+      "kategoria_zrodla": "Deble i Miksty",
+      "kategorie": "",
+      "miasto": "Piła",
+      "miejsce": "Mario Tenis",
+      "wojewodztwo": "wielkopolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5794": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5794",
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Pszczynie 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Pszczyna",
+      "miejsce": "Śląskie Centrum Tenisa",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5795": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5795",
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Pszczynie 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Pszczyna",
+      "miejsce": "Śląskie Centrum Tenisa",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-warszawie-2027-5780": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-warszawie-2027-5780",
+      "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Warszawie 2027",
+      "kategoria_zrodla": "PLT 500",
+      "kategorie": "",
+      "miasto": "Warszawa",
+      "miejsce": "ST Tie Break",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-06",
+      "data_do": "2027-01-06"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5828": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5828",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Lublina 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Lublin",
+      "miejsce": "Rakietmania",
+      "wojewodztwo": "lubelskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-09",
+      "data_do": "2027-01-09"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-opolszczyzny-2027-5801": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-opolszczyzny-2027-5801",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Opolszczyzny 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Zawada k. Opola",
+      "miejsce": "Hart Tenis Zawada",
+      "wojewodztwo": "opolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-09",
+      "data_do": "2027-01-09"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5802": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5802",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Kołobrzegu 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Kołobrzeg",
+      "miejsce": "Baltic Tennis Club Kołobrzeg",
+      "wojewodztwo": "zachodniopomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://kluby.org/turnieje/12649": {
+      "url": "https://kluby.org/turnieje/12649",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej Mikstowy",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL MIKST",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "KLUB SPORTOWY MASTERS",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5796": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5796",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Ożarowa Mazowieckiego 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Ożarów Mazowiecki",
+      "miejsce": "Warsaw West Tennis Club",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Ożarowa Mazowieckiego 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Ożarów Mazowiecki",
+      "miejsce": "Warsaw West Tennis Club",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-piaseczna-2027-5798": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-piaseczna-2027-5798",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Piaseczna 2027",
+      "kategoria_zrodla": "PLT 175",
+      "kategorie": "",
+      "miasto": "Piaseczno",
+      "miejsce": "Arena Tenisa & Badmintona Piaseczno",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5819": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5819",
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "wojewodztwo": "opolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5820": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5820",
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "wojewodztwo": "opolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowe-grand-prix-spin-u-2027-5830": {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowe-grand-prix-spin-u-2027-5830",
+      "zrodlo": "PLT",
+      "nazwa": "Mikstowe Grand Prix SPIN-u 2027",
+      "kategoria_zrodla": "Deble i Miksty",
+      "kategorie": "",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5790": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5790",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Smolca 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5791": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5791",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Smolca 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5784": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5784",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Legnicy 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Legnica",
+      "miejsce": "Sinet Legnica",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/plt-finals-12-turniej-dla-najlepszych-graczy-rankingu-krajowego-2026-5777": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/plt-finals-12-turniej-dla-najlepszych-graczy-rankingu-krajowego-2026-5777",
+      "zrodlo": "PLT",
+      "nazwa": "PLT Finals 12 - Turniej dla Najlepszych Graczy Rankingu Krajowego 2026",
+      "kategoria_zrodla": "PLT 1500",
+      "kategorie": "",
+      "miasto": "Ożarów Mazowiecki",
+      "miejsce": "Warsaw West Tennis Club",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-zimowe-mistrzostwa-slupska-2027-5823": {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-zimowe-mistrzostwa-slupska-2027-5823",
+      "zrodlo": "PLT",
+      "nazwa": "Deblowe Zimowe Mistrzostwa Słupska 2027",
+      "kategoria_zrodla": "Deble i Miksty",
+      "kategorie": "",
+      "miasto": "Słupsk",
+      "miejsce": "Klub Sportowy Perla",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5821": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5821",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Tarnowa 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Tarnów",
+      "miejsce": "A.C.T. Sport Centrum Tenisowe",
+      "wojewodztwo": "opolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5822": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5822",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Tarnowa 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Tarnów",
+      "miejsce": "A.C.T. Sport Centrum Tenisowe",
+      "wojewodztwo": "opolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    "https://kluby.org/turnieje/12639": {
+      "url": "https://kluby.org/turnieje/12639",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Rybienko Indoor Series - DEBEL Vol.3",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL",
+      "miasto": "Wyszków",
+      "miejsce": "TENIS W RYBIENKU LEŚNYM",
+      "wojewodztwo": "",
+      "cykl": "RYBIENKO OPEN SERIES",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "data_od": "2027-01-16",
+      "data_do": "2027-01-16"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5785": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5785",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Legnicy 2027",
+      "kategoria_zrodla": "PLT 175",
+      "kategorie": "",
+      "miasto": "Legnica",
+      "miejsce": "Sinet Legnica",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5829": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5829",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Lublina 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Lublin",
+      "miejsce": "Rakietmania",
+      "wojewodztwo": "lubelskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://kluby.org/turnieje/12650": {
+      "url": "https://kluby.org/turnieje/12650",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Indywidualny turniej dla początkujących",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "KLUB SPORTOWY MASTERS",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-podkarpacia-2027-5832": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-podkarpacia-2027-5832",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Podkarpacia 2027",
+      "kategoria_zrodla": "PLT 500",
+      "kategorie": "",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5817": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5817",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Sopotu 2026",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Sopot",
+      "miejsce": "Sopot Tenis Klub",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5818": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5818",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Sopotu 2026",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Sopot",
+      "miejsce": "Sopot Tenis Klub",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/ao-starachowice-2027-5806": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/ao-starachowice-2027-5806",
+      "zrodlo": "PLT",
+      "nazwa": "AO Starachowice 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Starachowice",
+      "miejsce": "AS TENIS Starachowice",
+      "wojewodztwo": "świętokrzyskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-5807": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-5807",
+      "zrodlo": "PLT",
+      "nazwa": "Tenis Zone Winter Cup 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Łódź",
+      "miejsce": "Tenis Zone Łódź",
+      "wojewodztwo": "łódzkie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-turniej-kobiet-5809": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-turniej-kobiet-5809",
+      "zrodlo": "PLT",
+      "nazwa": "Tenis Zone Winter Cup 2027 [TURNIEJ KOBIET]",
+      "kategoria_zrodla": "PLT 175",
+      "kategorie": "",
+      "miasto": "Łódź",
+      "miejsce": "Tenis Zone Łódź",
+      "wojewodztwo": "łódzkie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-tenisa-ziemnego-aktywnie-dla-wosp-2027-5812": {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-tenisa-ziemnego-aktywnie-dla-wosp-2027-5812",
+      "zrodlo": "PLT",
+      "nazwa": "Mikstowy Turniej Tenisa Ziemnego - Aktywnie dla WOŚP 2027",
+      "kategoria_zrodla": "Deble i Miksty",
+      "kategorie": "",
+      "miasto": "Trzcianka",
+      "miejsce": "Korty Tenisowe Trzcianka",
+      "wojewodztwo": "wielkopolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-23"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5803": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5803",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Kołobrzegu 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Kołobrzeg",
+      "miejsce": "Baltic Tennis Club Kołobrzeg",
+      "wojewodztwo": "zachodniopomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://kluby.org/turnieje/12651": {
+      "url": "https://kluby.org/turnieje/12651",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Indywidualny Turniej Kobiet",
+      "kategoria_zrodla": "",
+      "kategorie": "KOBIETY OPEN",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "KLUB SPORTOWY MASTERS",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5826": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5826",
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "wojewodztwo": "małopolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5827": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5827",
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "wojewodztwo": "małopolskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-grand-prix-spin-u-2027-5831": {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-grand-prix-spin-u-2027-5831",
+      "zrodlo": "PLT",
+      "nazwa": "Deblowe Grand Prix SPIN-u 2027",
+      "kategoria_zrodla": "Deble i Miksty",
+      "kategorie": "",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "wojewodztwo": "podkarpackie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "debel",
+        "mikst"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5804": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5804",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Dolnego Śląska 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5805": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5805",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Dolnego Śląska 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Smolec k. Wrocławia",
+      "miejsce": "Omega Sport",
+      "wojewodztwo": "śląskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-starogardu-gdanskiego-2027-5792": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-starogardu-gdanskiego-2027-5792",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Starogardu Gdańskiego 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Starogard Gdański",
+      "miejsce": "Tenis Park Klub Tenisowy",
+      "wojewodztwo": "pomorskie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://kluby.org/turnieje/12644": {
+      "url": "https://kluby.org/turnieje/12644",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Zimowe Deble",
+      "kategoria_zrodla": "",
+      "kategorie": "DEBEL (Mężczyźni) DEBEL KOBIETY (Dziewczyny)",
+      "miasto": "Warszawa",
+      "miejsce": "PERUN WESOŁA",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5810": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5810",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Mazowsza 2027",
+      "kategoria_zrodla": "PLT 250",
+      "kategorie": "",
+      "miasto": "Warszawa",
+      "miejsce": "Olszynka Grochowska",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5811": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5811",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Mazowsza 2027",
+      "kategoria_zrodla": "PLT 150",
+      "kategorie": "",
+      "miasto": "Warszawa",
+      "miejsce": "Olszynka Grochowska",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    "https://kluby.org/turnieje/12638": {
+      "url": "https://kluby.org/turnieje/12638",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Turniej Tenisa \"Klinika dla Ciebie\" dla WOŚP - Singiel",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Wyszków",
+      "miejsce": "TENIS W RYBIENKU LEŚNYM",
+      "wojewodztwo": "",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-30",
+      "data_do": "2027-01-30"
+    },
+    "https://kluby.org/turnieje/12652": {
+      "url": "https://kluby.org/turnieje/12652",
+      "zrodlo": "Kluby.org",
+      "nazwa": "Zimowe Mistrzostwa Powiatu Mińsk Maz.",
+      "kategoria_zrodla": "",
+      "kategorie": "OPEN",
+      "miasto": "Mińsk Mazowiecki",
+      "miejsce": "KLUB SPORTOWY MASTERS",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    },
+    "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-otwocka-2027-5815": {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-otwocka-2027-5815",
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Otwocka 2027",
+      "kategoria_zrodla": "PLT 175",
+      "kategorie": "",
+      "miasto": "Otwock",
+      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
+      "wojewodztwo": "mazowieckie",
+      "cykl": "PLT",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    },
+    "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych": {
+      "url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych",
+      "zrodlo": "Cuply",
+      "nazwa": "Cuply Masters Zielona Góra 31.01 dla zaawansowanych",
+      "kategoria_zrodla": "",
+      "kategorie": "",
+      "miasto": "Zielona Góra",
+      "miejsce": "Przytok Tennis Club, Zielona Góra",
+      "wojewodztwo": "lubuskie",
+      "cykl": "Cuply",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
     }
   },
   "attempts": {
@@ -23686,7 +24684,7 @@
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://cuply.pl/turnieje/challenger-gryfino-dla-sredniozaawansowanych-do-40-ntrp": {
@@ -23702,23 +24700,23 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12581": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12584": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12578": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722": {
@@ -23734,15 +24732,15 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-gorzow-1312-do-40-ntrp": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12095": {
@@ -23754,15 +24752,15 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12585": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-baltic-tennis-club-kolobrzeg-sunday-tour-ii-2026-5754": {
@@ -23786,7 +24784,7 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-lodzi-2026-5699": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771": {
@@ -23798,7 +24796,7 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12603": {
@@ -23806,27 +24804,27 @@
       "ready": true
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12604": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://cuply.pl/turnieje/cuply-challenger-stargard-dla-sredniozaawansowanych-do-40-ntrp-2": {
@@ -23858,31 +24856,31 @@
       "ready": true
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-finaly-jesiennych-mistrzostw-polski-2026-5743": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-finaly-jesiennych-mistrzostw-polski-2026-5744": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-finaly-jesiennych-mistrzostw-polski-2026-5741": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-finaly-jesiennych-mistrzostw-polski-2026-5740": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-finaly-jesiennych-mistrzostw-polski-2026-5739": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych": {
@@ -23894,19 +24892,19 @@
       "ready": true
     },
     "https://kluby.org/turnieje/12549": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12526": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-grand-prix-spin-u-ii-2026-5628": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-otwarte-zimowe-mistrzostwa-elblaga-2026-5760": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772": {
@@ -23930,27 +24928,47 @@
       "ready": true
     },
     "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12617": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://kluby.org/turnieje/12616": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "ready": false
     },
     "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12538": {
+      "date": "2026-12-28",
+      "ready": false
+    },
+    "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych": {
+      "date": "2026-12-28",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12527": {
+      "date": "2026-12-28",
+      "ready": false
+    },
+    "https://kluby.org/turnieje/12574": {
+      "date": "2026-12-28",
+      "ready": false
+    },
+    "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=28D47015-257A-4E74-BA28-C4A944868A55": {
+      "date": "2026-12-28",
       "ready": false
     }
   },
@@ -621192,6 +622210,1456 @@
       "uwagi": [
         "Brak wyników meczów",
         "DEBEL: Nie znaleziono tabeli meczów"
+      ]
+    },
+    "kluby:12538": {
+      "id": "kluby:12538",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12538",
+      "nazwa": "ŚWIĄTECZNA GORĄCZKA NA KORCIE - Jednodniowe półkolonie tenisowe dla dzieci i młodzieży",
+      "kategoria": "TENIS10 ZIELONA",
+      "data_od": "2026-12-23",
+      "data_do": "2026-12-23",
+      "miasto": "Warszawa",
+      "mecze": [],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "Brak wyników meczów",
+        "TENIS10 ZIELONA: Nie znaleziono tabeli meczów"
+      ]
+    },
+    "kluby:12527": {
+      "id": "kluby:12527",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12527",
+      "nazwa": "Poświąteczne Deble",
+      "kategoria": "DEBEL (Debel Mężczyzn), DEBEL KOBIETY (Debel Kobiet)",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Warszawa",
+      "mecze": [
+        {
+          "id": "kluby-mecz:a274132032dd88e885b0",
+          "grupa_id": "kluby:12527:16216:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/3198|/gracze/4257",
+            "id_zrodlowe": "/gracze/3198|/gracze/4257",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/3198",
+                "nazwa": "Osiak Mariusz"
+              },
+              {
+                "id": "/gracze/4257",
+                "nazwa": "Osiak Dariusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/8541|/gracze/21840",
+            "id_zrodlowe": "/gracze/8541|/gracze/21840",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8541",
+                "nazwa": "Janiak Łukasz"
+              },
+              {
+                "id": "/gracze/21840",
+                "nazwa": "Chłopik Jakub"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 0
+            }
+          ],
+          "wynik": "6/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL (Debel Mężczyzn)"
+        },
+        {
+          "id": "kluby-mecz:230eb41b594db7da157f",
+          "grupa_id": "kluby:12527:16216:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/2631|/gracze/33564",
+            "id_zrodlowe": "/gracze/2631|/gracze/33564",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/2631",
+                "nazwa": "Bogiel Marcin"
+              },
+              {
+                "id": "/gracze/33564",
+                "nazwa": "Kosowicz Łukasz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/13783|/gracze/65",
+            "id_zrodlowe": "/gracze/13783|/gracze/65",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/13783",
+                "nazwa": "Wojciechowski Filip"
+              },
+              {
+                "id": "/gracze/65",
+                "nazwa": "Godlewski Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 1,
+              "b": 6
+            }
+          ],
+          "wynik": "1/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL (Debel Mężczyzn)"
+        },
+        {
+          "id": "kluby-mecz:7aa328125a7e3f26dfd4",
+          "grupa_id": "kluby:12527:16216:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/3198|/gracze/4257",
+            "id_zrodlowe": "/gracze/3198|/gracze/4257",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/3198",
+                "nazwa": "Osiak Mariusz"
+              },
+              {
+                "id": "/gracze/4257",
+                "nazwa": "Osiak Dariusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/13783|/gracze/65",
+            "id_zrodlowe": "/gracze/13783|/gracze/65",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/13783",
+                "nazwa": "Wojciechowski Filip"
+              },
+              {
+                "id": "/gracze/65",
+                "nazwa": "Godlewski Piotr"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL (Debel Mężczyzn)"
+        },
+        {
+          "id": "kluby-mecz:fdb654678542086d01b2",
+          "grupa_id": "kluby:12527:16216:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/2631|/gracze/33564",
+            "id_zrodlowe": "/gracze/2631|/gracze/33564",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/2631",
+                "nazwa": "Bogiel Marcin"
+              },
+              {
+                "id": "/gracze/33564",
+                "nazwa": "Kosowicz Łukasz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/8541|/gracze/21840",
+            "id_zrodlowe": "/gracze/8541|/gracze/21840",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8541",
+                "nazwa": "Janiak Łukasz"
+              },
+              {
+                "id": "/gracze/21840",
+                "nazwa": "Chłopik Jakub"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL (Debel Mężczyzn)"
+        },
+        {
+          "id": "kluby-mecz:0fd38aebe843b0a1d093",
+          "grupa_id": "kluby:12527:16216:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/3198|/gracze/4257",
+            "id_zrodlowe": "/gracze/3198|/gracze/4257",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/3198",
+                "nazwa": "Osiak Mariusz"
+              },
+              {
+                "id": "/gracze/4257",
+                "nazwa": "Osiak Dariusz"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/2631|/gracze/33564",
+            "id_zrodlowe": "/gracze/2631|/gracze/33564",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/2631",
+                "nazwa": "Bogiel Marcin"
+              },
+              {
+                "id": "/gracze/33564",
+                "nazwa": "Kosowicz Łukasz"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            }
+          ],
+          "wynik": "6/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL (Debel Mężczyzn)"
+        },
+        {
+          "id": "kluby-mecz:b1d4206a7513002c5daf",
+          "grupa_id": "kluby:12527:16216:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/13783|/gracze/65",
+            "id_zrodlowe": "/gracze/13783|/gracze/65",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/13783",
+                "nazwa": "Wojciechowski Filip"
+              },
+              {
+                "id": "/gracze/65",
+                "nazwa": "Godlewski Piotr"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/8541|/gracze/21840",
+            "id_zrodlowe": "/gracze/8541|/gracze/21840",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/8541",
+                "nazwa": "Janiak Łukasz"
+              },
+              {
+                "id": "/gracze/21840",
+                "nazwa": "Chłopik Jakub"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 7,
+              "b": 5
+            }
+          ],
+          "wynik": "7/5",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL (Debel Mężczyzn)"
+        },
+        {
+          "id": "kluby-mecz:61ab6aaca5e5e879f83a",
+          "grupa_id": "kluby:12527:16215:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/35665|/gracze/36239",
+            "id_zrodlowe": "/gracze/35665|/gracze/36239",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35665",
+                "nazwa": "Kaczynska Maja"
+              },
+              {
+                "id": "/gracze/36239",
+                "nazwa": "Konarzewska Karolina"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/254|/gracze/276",
+            "id_zrodlowe": "/gracze/254|/gracze/276",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/254",
+                "nazwa": "Żywiecka Monika"
+              },
+              {
+                "id": "/gracze/276",
+                "nazwa": "Liepelt Agnieszka"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 6
+            }
+          ],
+          "wynik": "0/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY (Debel Kobiet)"
+        },
+        {
+          "id": "kluby-mecz:e3826a59a31dd2a40891",
+          "grupa_id": "kluby:12527:16215:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/21748|/gracze/19299",
+            "id_zrodlowe": "/gracze/21748|/gracze/19299",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21748",
+                "nazwa": "Kot Agnieszka"
+              },
+              {
+                "id": "/gracze/19299",
+                "nazwa": "Zachwiej Paulina"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/6659|/gracze/1802",
+            "id_zrodlowe": "/gracze/6659|/gracze/1802",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/6659",
+                "nazwa": "Walczak Anna"
+              },
+              {
+                "id": "/gracze/1802",
+                "nazwa": "Jabłońska Joanna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 3
+            },
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6/3 6/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY (Debel Kobiet)"
+        },
+        {
+          "id": "kluby-mecz:c565b08ac9b9fcbb6138",
+          "grupa_id": "kluby:12527:16215:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/35665|/gracze/36239",
+            "id_zrodlowe": "/gracze/35665|/gracze/36239",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35665",
+                "nazwa": "Kaczynska Maja"
+              },
+              {
+                "id": "/gracze/36239",
+                "nazwa": "Konarzewska Karolina"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/6659|/gracze/1802",
+            "id_zrodlowe": "/gracze/6659|/gracze/1802",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/6659",
+                "nazwa": "Walczak Anna"
+              },
+              {
+                "id": "/gracze/1802",
+                "nazwa": "Jabłońska Joanna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 6
+            }
+          ],
+          "wynik": "0/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY (Debel Kobiet)"
+        },
+        {
+          "id": "kluby-mecz:c73af3f40f28e4dbab69",
+          "grupa_id": "kluby:12527:16215:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/21748|/gracze/19299",
+            "id_zrodlowe": "/gracze/21748|/gracze/19299",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21748",
+                "nazwa": "Kot Agnieszka"
+              },
+              {
+                "id": "/gracze/19299",
+                "nazwa": "Zachwiej Paulina"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/254|/gracze/276",
+            "id_zrodlowe": "/gracze/254|/gracze/276",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/254",
+                "nazwa": "Żywiecka Monika"
+              },
+              {
+                "id": "/gracze/276",
+                "nazwa": "Liepelt Agnieszka"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 4,
+              "b": 6
+            },
+            {
+              "a": 6,
+              "b": 2
+            },
+            {
+              "a": 6,
+              "b": 10
+            }
+          ],
+          "wynik": "4/6 6/2 6/10",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY (Debel Kobiet)"
+        },
+        {
+          "id": "kluby-mecz:c785f27628269ae31f60",
+          "grupa_id": "kluby:12527:16215:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/35665|/gracze/36239",
+            "id_zrodlowe": "/gracze/35665|/gracze/36239",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35665",
+                "nazwa": "Kaczynska Maja"
+              },
+              {
+                "id": "/gracze/36239",
+                "nazwa": "Konarzewska Karolina"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/21748|/gracze/19299",
+            "id_zrodlowe": "/gracze/21748|/gracze/19299",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/21748",
+                "nazwa": "Kot Agnieszka"
+              },
+              {
+                "id": "/gracze/19299",
+                "nazwa": "Zachwiej Paulina"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 6
+            }
+          ],
+          "wynik": "0/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY (Debel Kobiet)"
+        },
+        {
+          "id": "kluby-mecz:5173c6042fd62734165e",
+          "grupa_id": "kluby:12527:16215:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "para:/gracze/6659|/gracze/1802",
+            "id_zrodlowe": "/gracze/6659|/gracze/1802",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/6659",
+                "nazwa": "Walczak Anna"
+              },
+              {
+                "id": "/gracze/1802",
+                "nazwa": "Jabłońska Joanna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "para:/gracze/254|/gracze/276",
+            "id_zrodlowe": "/gracze/254|/gracze/276",
+            "typ": "para",
+            "zawodnicy": [
+              {
+                "id": "/gracze/254",
+                "nazwa": "Żywiecka Monika"
+              },
+              {
+                "id": "/gracze/276",
+                "nazwa": "Liepelt Agnieszka"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 4
+            },
+            {
+              "a": 6,
+              "b": 4
+            }
+          ],
+          "wynik": "6/4 6/4",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "DEBEL KOBIETY (Debel Kobiet)"
+        }
+      ],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ]
+    },
+    "kluby:12574": {
+      "id": "kluby:12574",
+      "zrodlo": "Kluby.org",
+      "url": "https://kluby.org/turnieje/12574",
+      "nazwa": "Indywidualny Turniej Kobiet",
+      "kategoria": "KOBIETY OPEN",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "Mińsk Mazowiecki",
+      "mecze": [
+        {
+          "id": "kluby-mecz:f6824754a67daf29b650",
+          "grupa_id": "kluby:12574:16310:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/62391",
+            "id_zrodlowe": "/gracze/62391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62391",
+                "nazwa": "Replin Anna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62773",
+            "id_zrodlowe": "/gracze/62773",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62773",
+                "nazwa": "Nasiłowska Izabela"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 9,
+              "b": 1
+            }
+          ],
+          "wynik": "9/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:a4ec937b416668351d9c",
+          "grupa_id": "kluby:12574:16310:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/62811",
+            "id_zrodlowe": "/gracze/62811",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62811",
+                "nazwa": "Gajcy Milena"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62773",
+            "id_zrodlowe": "/gracze/62773",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62773",
+                "nazwa": "Nasiłowska Izabela"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 9
+            }
+          ],
+          "wynik": "0/9",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:d6ab806d5a35ad318d28",
+          "grupa_id": "kluby:12574:16310:grupa a",
+          "faza": "Grupa A",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/62391",
+            "id_zrodlowe": "/gracze/62391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62391",
+                "nazwa": "Replin Anna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62811",
+            "id_zrodlowe": "/gracze/62811",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62811",
+                "nazwa": "Gajcy Milena"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 9,
+              "b": 0
+            }
+          ],
+          "wynik": "9/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:51c22ca6cba55396a897",
+          "grupa_id": "kluby:12574:16310:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/35573",
+            "id_zrodlowe": "/gracze/35573",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35573",
+                "nazwa": "Korczyńska Anna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/4004",
+            "id_zrodlowe": "/gracze/4004",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/4004",
+                "nazwa": "Krupa Iza"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 9,
+              "b": 3
+            }
+          ],
+          "wynik": "9/3",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:65d450333b706bd49bde",
+          "grupa_id": "kluby:12574:16310:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/62810",
+            "id_zrodlowe": "/gracze/62810",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62810",
+                "nazwa": "Wojewoda Iwona"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/4004",
+            "id_zrodlowe": "/gracze/4004",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/4004",
+                "nazwa": "Krupa Iza"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 9
+            }
+          ],
+          "wynik": "2/9",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:d68fe75f4030e84268ac",
+          "grupa_id": "kluby:12574:16310:grupa b",
+          "faza": "Grupa B",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/35573",
+            "id_zrodlowe": "/gracze/35573",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35573",
+                "nazwa": "Korczyńska Anna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62810",
+            "id_zrodlowe": "/gracze/62810",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62810",
+                "nazwa": "Wojewoda Iwona"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 9,
+              "b": 0
+            }
+          ],
+          "wynik": "9/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:03daa8234f28571faf43",
+          "grupa_id": "kluby:12574:16310:grupa c",
+          "faza": "Grupa C",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/54294",
+            "id_zrodlowe": "/gracze/54294",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54294",
+                "nazwa": "Bernat-Jakubczyk Jolanta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/54292",
+            "id_zrodlowe": "/gracze/54292",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54292",
+                "nazwa": "Kietlińska Agata"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 9
+            }
+          ],
+          "wynik": "0/9",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:035c581d63c81602f6c4",
+          "grupa_id": "kluby:12574:16310:grupa c",
+          "faza": "Grupa C",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/27461",
+            "id_zrodlowe": "/gracze/27461",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27461",
+                "nazwa": "Golonka Ewa"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/54292",
+            "id_zrodlowe": "/gracze/54292",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54292",
+                "nazwa": "Kietlińska Agata"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 9,
+              "b": 0
+            }
+          ],
+          "wynik": "9/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:348c75d0f69ca9fc918d",
+          "grupa_id": "kluby:12574:16310:grupa c",
+          "faza": "Grupa C",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/54294",
+            "id_zrodlowe": "/gracze/54294",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54294",
+                "nazwa": "Bernat-Jakubczyk Jolanta"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/27461",
+            "id_zrodlowe": "/gracze/27461",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27461",
+                "nazwa": "Golonka Ewa"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 8,
+              "b": 9
+            }
+          ],
+          "wynik": "8/9",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:b12e0db64b2cd929ccf6",
+          "grupa_id": "kluby:12574:16310:grupa d",
+          "faza": "Grupa D",
+          "runda": "Kolejka 1",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/55096",
+            "id_zrodlowe": "/gracze/55096",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/55096",
+                "nazwa": "Kossowska Alicja"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/54982",
+            "id_zrodlowe": "/gracze/54982",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54982",
+                "nazwa": "Pardała-Dybał Anna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 7,
+              "b": 9
+            }
+          ],
+          "wynik": "7/9",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:a25771f2e19da2e16af9",
+          "grupa_id": "kluby:12574:16310:grupa d",
+          "faza": "Grupa D",
+          "runda": "Kolejka 2",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/37348",
+            "id_zrodlowe": "/gracze/37348",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37348",
+                "nazwa": "Góral Agnieszka"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/54982",
+            "id_zrodlowe": "/gracze/54982",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54982",
+                "nazwa": "Pardała-Dybał Anna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 9,
+              "b": 0
+            }
+          ],
+          "wynik": "9/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:9d7c8fc2cce94e22084a",
+          "grupa_id": "kluby:12574:16310:grupa d",
+          "faza": "Grupa D",
+          "runda": "Kolejka 3",
+          "typ_fazy": "grupa",
+          "strona_a": {
+            "id": "osoba:/gracze/55096",
+            "id_zrodlowe": "/gracze/55096",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/55096",
+                "nazwa": "Kossowska Alicja"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/37348",
+            "id_zrodlowe": "/gracze/37348",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37348",
+                "nazwa": "Góral Agnieszka"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 2,
+              "b": 9
+            }
+          ],
+          "wynik": "2/9",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:7033cb3fac2732c6ca77",
+          "grupa_id": "kluby:12574:16310:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27461",
+            "id_zrodlowe": "/gracze/27461",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27461",
+                "nazwa": "Golonka Ewa"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/4004",
+            "id_zrodlowe": "/gracze/4004",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/4004",
+                "nazwa": "Krupa Iza"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 1
+            }
+          ],
+          "wynik": "6/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:8bc34776d228d27562dd",
+          "grupa_id": "kluby:12574:16310:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/62391",
+            "id_zrodlowe": "/gracze/62391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62391",
+                "nazwa": "Replin Anna"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/54982",
+            "id_zrodlowe": "/gracze/54982",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54982",
+                "nazwa": "Pardała-Dybał Anna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 0
+            }
+          ],
+          "wynik": "6/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:ddca31eee69bf6384a41",
+          "grupa_id": "kluby:12574:16310:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/37348",
+            "id_zrodlowe": "/gracze/37348",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37348",
+                "nazwa": "Góral Agnieszka"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62773",
+            "id_zrodlowe": "/gracze/62773",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62773",
+                "nazwa": "Nasiłowska Izabela"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 0
+            }
+          ],
+          "wynik": "6/0",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:81f8b25406bbf00967fb",
+          "grupa_id": "kluby:12574:16310:1/4 finalu",
+          "faza": "1/4 finału",
+          "runda": "1/4 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/54292",
+            "id_zrodlowe": "/gracze/54292",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/54292",
+                "nazwa": "Kietlińska Agata"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/35573",
+            "id_zrodlowe": "/gracze/35573",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35573",
+                "nazwa": "Korczyńska Anna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 0,
+              "b": 6
+            }
+          ],
+          "wynik": "0/6",
+          "walkower": false,
+          "zwyciezca": "b",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:02861b8c2a5e0912ad53",
+          "grupa_id": "kluby:12574:16310:1/2 finalu",
+          "faza": "1/2 finału",
+          "runda": "1/2 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27461",
+            "id_zrodlowe": "/gracze/27461",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27461",
+                "nazwa": "Golonka Ewa"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/62391",
+            "id_zrodlowe": "/gracze/62391",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/62391",
+                "nazwa": "Replin Anna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 2
+            }
+          ],
+          "wynik": "6/2",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:c4f543e8dbc02e5c6e42",
+          "grupa_id": "kluby:12574:16310:1/2 finalu",
+          "faza": "1/2 finału",
+          "runda": "1/2 finału",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/37348",
+            "id_zrodlowe": "/gracze/37348",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37348",
+                "nazwa": "Góral Agnieszka"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/35573",
+            "id_zrodlowe": "/gracze/35573",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/35573",
+                "nazwa": "Korczyńska Anna"
+              }
+            ]
+          },
+          "sety": [
+            {
+              "a": 6,
+              "b": 1
+            }
+          ],
+          "wynik": "6/1",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": true,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        },
+        {
+          "id": "kluby-mecz:64a4814bbd1e771e601e",
+          "grupa_id": "kluby:12574:16310:final",
+          "faza": "finał",
+          "runda": "finał",
+          "typ_fazy": "puchar",
+          "strona_a": {
+            "id": "osoba:/gracze/27461",
+            "id_zrodlowe": "/gracze/27461",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/27461",
+                "nazwa": "Golonka Ewa"
+              }
+            ]
+          },
+          "strona_b": {
+            "id": "osoba:/gracze/37348",
+            "id_zrodlowe": "/gracze/37348",
+            "typ": "osoba",
+            "zawodnicy": [
+              {
+                "id": "/gracze/37348",
+                "nazwa": "Góral Agnieszka"
+              }
+            ]
+          },
+          "sety": [],
+          "wynik": "",
+          "walkower": false,
+          "zwyciezca": "a",
+          "zakonczony": false,
+          "data_zrodlowa": null,
+          "kategoria_zrodlowa": "KOBIETY OPEN"
+        }
+      ],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "Brak potwierdzonego finału",
+        "Brak zakończonego finału",
+        "KOBIETY OPEN: Brak części rozegranych meczów lub wyników"
+      ]
+    },
+    "pzt:28D47015-257A-4E74-BA28-C4A944868A55": {
+      "id": "pzt:28D47015-257A-4E74-BA28-C4A944868A55",
+      "zrodlo": "PZT TOP",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=28D47015-257A-4E74-BA28-C4A944868A55",
+      "nazwa": "SMECZ PIASECZNO",
+      "kategoria": "",
+      "data_od": "2026-12-27",
+      "data_do": "2026-12-27",
+      "miasto": "PIASECZNO",
+      "mecze": [],
+      "final_id": null,
+      "gotowy": false,
+      "uwagi": [
+        "AF0F37EF-EEE7-46F9-BA82-A32074B2B1CF: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "CF49019A-3140-41F4-8F4C-9A3D16B22748: Nie znaleziono tabeli meczów",
+        "E2F926F4-AF14-4641-9C9D-2CA0A84AA38A: Nie znaleziono tabeli meczów"
       ]
     }
   }

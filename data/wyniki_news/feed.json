@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T11:04:17.395051+00:00",
-  "run_date": "2026-12-21",
+  "generated_at": "2026-12-28T13:17:24.562006+00:00",
+  "run_date": "2026-12-28",
   "cutoff_exclusive": "2026-07-01",
-  "weekend_start": "2026-12-18",
-  "weekend_end": "2026-12-21",
+  "weekend_start": "2026-12-25",
+  "weekend_end": "2026-12-28",
   "supported_sources": [
     "PLT",
     "Cuply",
@@ -10682,6 +10682,86 @@
         "Tenis Open Polska PZT"
       ],
       "fingerprint": "9e7c07905f689161455fcfdbe5a5f9069987544f2796040586282e9c01b25f6b"
+    },
+    {
+      "id": "kluby:12538",
+      "title": "ŚWIĄTECZNA GORĄCZKA NA KORCIE - Jednodniowe półkolonie tenisowe dla dzieci i młodzieży — wyniki (2026-12-23)",
+      "content": "<p>W dniu 23 grudnia 2026 na obiekcie PERUN WESOŁA (Warszawa) rozegrano turniej <em>„ŚWIĄTECZNA GORĄCZKA NA KORCIE - Jednodniowe półkolonie tenisowe dla dzieci i młodzieży”</em> w kategorii TENIS10 ZIELONA. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12538\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12538",
+      "source": "Kluby.org",
+      "date_start": "2026-12-23",
+      "date_end": "2026-12-23",
+      "ready": false,
+      "issues": [
+        "Brak wyników meczów",
+        "TENIS10 ZIELONA: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "9caf136ba6d0817c227d83dfffa67b745ecb984142e2ed76805f735881d69488"
+    },
+    {
+      "id": "kluby:12527",
+      "title": "Poświąteczne Deble — wyniki (2026-12-27)",
+      "content": "<p>W dniu 27 grudnia 2026 na obiekcie PERUN WESOŁA (Warszawa) rozegrano turniej <em>„Poświąteczne Deble”</em> w kategorii DEBEL (Debel Mężczyzn) DEBEL KOBIETY (Debel Kobiet). Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>DEBEL (Debel Mężczyzn)</h2>\n<h3>Grupa A</h3>\n<p><strong>Osiak Mariusz, Osiak Dariusz</strong> – Janiak Łukasz, Chłopik Jakub 6/0<br>\nBogiel Marcin, Kosowicz Łukasz – <strong>Wojciechowski Filip, Godlewski Piotr</strong> 1/6<br>\n<strong>Osiak Mariusz, Osiak Dariusz</strong> – Wojciechowski Filip, Godlewski Piotr 6/4<br>\n<strong>Bogiel Marcin, Kosowicz Łukasz</strong> – Janiak Łukasz, Chłopik Jakub 6/4<br>\n<strong>Osiak Mariusz, Osiak Dariusz</strong> – Bogiel Marcin, Kosowicz Łukasz 6/3<br>\n<strong>Wojciechowski Filip, Godlewski Piotr</strong> – Janiak Łukasz, Chłopik Jakub 7/5</p>\n<h2>DEBEL KOBIETY (Debel Kobiet)</h2>\n<h3>Grupa A</h3>\n<p>Kaczynska Maja, Konarzewska Karolina – <strong>Żywiecka Monika, Liepelt Agnieszka</strong> 0/6<br>\n<strong>Kot Agnieszka, Zachwiej Paulina</strong> – Walczak Anna, Jabłońska Joanna 6/3 6/4<br>\nKaczynska Maja, Konarzewska Karolina – <strong>Walczak Anna, Jabłońska Joanna</strong> 0/6<br>\nKot Agnieszka, Zachwiej Paulina – <strong>Żywiecka Monika, Liepelt Agnieszka</strong> 4/6 6/2 6/10<br>\nKaczynska Maja, Konarzewska Karolina – <strong>Kot Agnieszka, Zachwiej Paulina</strong> 0/6<br>\n<strong>Walczak Anna, Jabłońska Joanna</strong> – Żywiecka Monika, Liepelt Agnieszka 6/4 6/4</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12527\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12527",
+      "source": "Kluby.org",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "ready": false,
+      "issues": [
+        "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "e1716f47b4cf3b1247a2cf89fff98e7158c88858e3f7dadc76853dfdb4846f19"
+    },
+    {
+      "id": "kluby:12574",
+      "title": "Indywidualny Turniej Kobiet — wyniki (2026-12-27)",
+      "content": "<p>W dniu 27 grudnia 2026 na obiekcie KLUB SPORTOWY MASTERS (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Kobiet”</em> w kategorii KOBIETY OPEN. Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p><strong>Replin Anna</strong> – Nasiłowska Izabela 9/1<br>\nGajcy Milena – <strong>Nasiłowska Izabela</strong> 0/9<br>\n<strong>Replin Anna</strong> – Gajcy Milena 9/0</p>\n<h2>Grupa B</h2>\n<p><strong>Korczyńska Anna</strong> – Krupa Iza 9/3<br>\nWojewoda Iwona – <strong>Krupa Iza</strong> 2/9<br>\n<strong>Korczyńska Anna</strong> – Wojewoda Iwona 9/0</p>\n<h2>Grupa C</h2>\n<p>Bernat-Jakubczyk Jolanta – <strong>Kietlińska Agata</strong> 0/9<br>\n<strong>Golonka Ewa</strong> – Kietlińska Agata 9/0<br>\nBernat-Jakubczyk Jolanta – <strong>Golonka Ewa</strong> 8/9</p>\n<h2>Grupa D</h2>\n<p>Kossowska Alicja – <strong>Pardała-Dybał Anna</strong> 7/9<br>\n<strong>Góral Agnieszka</strong> – Pardała-Dybał Anna 9/0<br>\nKossowska Alicja – <strong>Góral Agnieszka</strong> 2/9</p>\n<h2>1/4 finału</h2>\n<p><strong>Golonka Ewa</strong> – Krupa Iza 6/1<br>\n<strong>Replin Anna</strong> – Pardała-Dybał Anna 6/0<br>\n<strong>Góral Agnieszka</strong> – Nasiłowska Izabela 6/0<br>\nKietlińska Agata – <strong>Korczyńska Anna</strong> 0/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Golonka Ewa</strong> – Replin Anna 6/2<br>\n<strong>Góral Agnieszka</strong> – Korczyńska Anna 6/1</p>\n<h2>finał</h2>\n<p><strong>Golonka Ewa</strong> – Góral Agnieszka Brak potwierdzonego wyniku</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12574\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12574",
+      "source": "Kluby.org",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "ready": false,
+      "issues": [
+        "Brak potwierdzonego finału",
+        "Brak zakończonego finału",
+        "KOBIETY OPEN: Brak części rozegranych meczów lub wyników"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "Grand Prix Mazowsza",
+      "tags": [
+        "Grand Prix Mazowsza"
+      ],
+      "fingerprint": "b464a28419cc9d5206c5680971d22bb6bddb6c307ff819bc4b19fe9ecf01e980"
+    },
+    {
+      "id": "pzt:28D47015-257A-4E74-BA28-C4A944868A55",
+      "title": "SMECZ PIASECZNO — wyniki (2026-12-27)",
+      "content": "<p>W dniu 27 grudnia 2026 w miejscowości PIASECZNO rozegrano turniej <em>„SMECZ PIASECZNO”</em> w kategorii 60+, 70+, 80+. Zawody były częścią cyklu TOP PZT. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<p>Źródło: <a href=\"http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&amp;TournamentID=28D47015-257A-4E74-BA28-C4A944868A55\">PZT TOP — wyniki turnieju</a>.</p>",
+      "source_url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=28D47015-257A-4E74-BA28-C4A944868A55",
+      "source": "PZT TOP",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "ready": false,
+      "issues": [
+        "AF0F37EF-EEE7-46F9-BA82-A32074B2B1CF: Nie znaleziono tabeli meczów",
+        "Brak wyników meczów",
+        "CF49019A-3140-41F4-8F4C-9A3D16B22748: Nie znaleziono tabeli meczów",
+        "E2F926F4-AF14-4641-9C9D-2CA0A84AA38A: Nie znaleziono tabeli meczów"
+      ],
+      "voivodeship": "mazowieckie",
+      "cycle": "TOP PZT",
+      "tags": [
+        "Tenis Open Polska PZT"
+      ],
+      "fingerprint": "5a76a80e3f7b46a1ed74043baae7c1c954bc52d0423647f7e14a5b6dcf5bcea3"
     }
   ]
 }

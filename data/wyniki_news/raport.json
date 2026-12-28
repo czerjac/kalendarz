@@ -1,29 +1,11 @@
 {
-  "generated_at": "2026-12-24T11:04:17.395051+00:00",
-  "attempted": 64,
+  "generated_at": "2026-12-28T13:17:24.562006+00:00",
+  "attempted": 42,
   "errors": [
     {
-      "url": "https://cuply.pl/turnieje/slt-mexicano-diamonds-dla-kobiet-1-liga-ekstraliga-1-kolejka-0801",
+      "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych",
       "source": "Cuply",
       "error": "HTTPError"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-kobiet/plt-kobiet-jesienne-mistrzostwa-omega-sport-2026-5654",
-      "source": "PLT",
-      "error": "ValueError",
-      "message": "Nieprawidłowa odpowiedź PLT"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-mistrzostwa-prestige-court-2026-5766",
-      "source": "PLT",
-      "error": "ValueError",
-      "message": "Nieprawidłowa odpowiedź PLT"
-    },
-    {
-      "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-singlowe-weekendy-w-rudawa-tennis-club-turniej-finalowy-2026-5768",
-      "source": "PLT",
-      "error": "ValueError",
-      "message": "Nieprawidłowa odpowiedź PLT"
     },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112",
@@ -120,12 +102,12 @@
     }
   ],
   "ready": 392,
-  "needs_review": 214,
+  "needs_review": 218,
   "awaiting_adapter": {
     "TKKF Skanda": 1
   },
   "remaining_unfetched_plt": 0,
   "remaining_unfetched_cuply": 9,
-  "remaining_unfetched_kluby": 62,
+  "remaining_unfetched_kluby": 61,
   "remaining_unfetched_pzt": 25
 }

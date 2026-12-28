@@ -288,6 +288,17 @@
       "checked_at": ""
     },
     {
+      "url": "https://kluby.org/turnieje/12652",
+      "source": "Kluby.org",
+      "name": "Zimowe Mistrzostwa Powiatu Mińsk Maz.",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "city": "Mińsk Mazowiecki",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://kluby.org/turnieje/12609",
       "source": "Kluby.org",
       "name": "Tady Cup - 13. edycja",
@@ -299,12 +310,45 @@
       "checked_at": ""
     },
     {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-otwocka-2027-5815",
+      "source": "PLT",
+      "name": "PLT 175 - Zimowe Mistrzostwa Otwocka 2027",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "city": "Otwock",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych",
+      "source": "Cuply",
+      "name": "Cuply Masters Zielona Góra 31.01 dla zaawansowanych",
+      "start": "2027-01-31",
+      "end": "2027-01-31",
+      "city": "Zielona Góra",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp",
       "source": "Cuply",
       "name": "Cuply Challenger Kołobrzeg do 4.0 NTRP",
       "start": "2027-01-31",
       "end": "2027-01-31",
       "city": "Kołobrzeg",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://kluby.org/turnieje/12638",
+      "source": "Kluby.org",
+      "name": "Turniej Tenisa \"Klinika dla Ciebie\" dla WOŚP - Singiel",
+      "start": "2027-01-30",
+      "end": "2027-01-30",
+      "city": "Wyszków",
       "status": "UNCHECKED",
       "matches_count": 0,
       "checked_at": ""
@@ -365,9 +409,130 @@
       "checked_at": ""
     },
     {
+      "url": "https://kluby.org/turnieje/12644",
+      "source": "Kluby.org",
+      "name": "Zimowe Deble",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://kluby.org/turnieje/12623",
       "source": "Kluby.org",
       "name": "TURNIEJ DEBLOWY – Styczeń 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Rzeszów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-starogardu-gdanskiego-2027-5792",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Starogardu Gdańskiego 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Starogard Gdański",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5810",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Mazowsza 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5804",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Dolnego Śląska 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Smolec k. Wrocławia",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5826",
+      "source": "PLT",
+      "name": "PLT 250 - Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Rudawa k. Krakowa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-mazowsza-2027-5811",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Mazowsza 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5803",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Kołobrzegu 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Kołobrzeg",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5805",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Dolnego Śląska 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Smolec k. Wrocławia",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5827",
+      "source": "PLT",
+      "name": "PLT 150 - Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Rudawa k. Krakowa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://kluby.org/turnieje/12651",
+      "source": "Kluby.org",
+      "name": "Indywidualny Turniej Kobiet",
+      "start": "2027-01-24",
+      "end": "2027-01-24",
+      "city": "Mińsk Mazowiecki",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-grand-prix-spin-u-2027-5831",
+      "source": "PLT",
+      "name": "Deblowe Grand Prix SPIN-u 2027",
       "start": "2027-01-24",
       "end": "2027-01-24",
       "city": "Rzeszów",
@@ -431,12 +596,122 @@
       "checked_at": ""
     },
     {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-tenisa-ziemnego-aktywnie-dla-wosp-2027-5812",
+      "source": "PLT",
+      "name": "Mikstowy Turniej Tenisa Ziemnego - Aktywnie dla WOŚP 2027",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "city": "Trzcianka",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://cuply.pl/turnieje/cuply-masters-stargard-2301-dla-zaawansowanych",
       "source": "Cuply",
       "name": "Cuply Masters Stargard 23.01 dla zaawansowanych",
       "start": "2027-01-23",
       "end": "2027-01-23",
       "city": "Stargard",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-podkarpacia-2027-5832",
+      "source": "PLT",
+      "name": "PLT 500 - Zimowe Mistrzostwa Podkarpacia 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Rzeszów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5817",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Sopotu 2026",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Sopot",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5829",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Lublina 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Lublin",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-5807",
+      "source": "PLT",
+      "name": "PLT 250 - Tenis Zone Winter Cup 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Łódź",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/ao-starachowice-2027-5806",
+      "source": "PLT",
+      "name": "PLT 250 - AO Starachowice 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Starachowice",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5785",
+      "source": "PLT",
+      "name": "PLT 175 - Zimowe Mistrzostwa Legnicy 2027",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Legnica",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/tenis-zone-winter-cup-2027-turniej-kobiet-5809",
+      "source": "PLT",
+      "name": "PLT 175 - Tenis Zone Winter Cup 2027 [TURNIEJ KOBIET]",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Łódź",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-sopotu-2026-5818",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Sopotu 2026",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Sopot",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://kluby.org/turnieje/12650",
+      "source": "Kluby.org",
+      "name": "Indywidualny turniej dla początkujących",
+      "start": "2027-01-17",
+      "end": "2027-01-17",
+      "city": "Mińsk Mazowiecki",
       "status": "UNCHECKED",
       "matches_count": 0,
       "checked_at": ""
@@ -486,6 +761,72 @@
       "checked_at": ""
     },
     {
+      "url": "https://kluby.org/turnieje/12639",
+      "source": "Kluby.org",
+      "name": "Rybienko Indoor Series - DEBEL Vol.3",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "city": "Wyszków",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5821",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Tarnowa 2027",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "city": "Tarnów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5784",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Legnicy 2027",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "city": "Legnica",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/plt-finals-12-turniej-dla-najlepszych-graczy-rankingu-krajowego-2026-5777",
+      "source": "PLT",
+      "name": "PLT 1500 - PLT Finals 12 - Turniej dla Najlepszych Graczy Rankingu Krajowego 2026",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "city": "Ożarów Mazowiecki",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-tarnowa-2027-5822",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Tarnowa 2027",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "city": "Tarnów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-zimowe-mistrzostwa-slupska-2027-5823",
+      "source": "PLT",
+      "name": "Deblowe Zimowe Mistrzostwa Słupska 2027",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "city": "Słupsk",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://cuply.pl/turnieje/slt-mexicano-masters-ekstraliga-ultraliga-1-kolejka-1501",
       "source": "Cuply",
       "name": "SLT Mexicano Masters (Ekstraliga, Ultraliga) - 1 kolejka 15.01",
@@ -497,12 +838,122 @@
       "checked_at": ""
     },
     {
+      "url": "https://kluby.org/turnieje/12649",
+      "source": "Kluby.org",
+      "name": "Turniej Mikstowy",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Mińsk Mazowiecki",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5790",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Smolca 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Smolec k. Wrocławia",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5796",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Ożarowa Mazowieckiego 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Ożarów Mazowiecki",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5802",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Kołobrzegu 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Kołobrzeg",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5819",
+      "source": "PLT",
+      "name": "PLT 250 - Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Rudawa k. Krakowa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-piaseczna-2027-5798",
+      "source": "PLT",
+      "name": "PLT 175 - Zimowe Mistrzostwa Piaseczna 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Piaseczno",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5791",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Smolca 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Smolec k. Wrocławia",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Ożarowa Mazowieckiego 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Ożarów Mazowiecki",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5820",
+      "source": "PLT",
+      "name": "PLT 150 - Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Rudawa k. Krakowa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-zielonej-gory-dla-sredniozaawansowanych-do-40-ntrp",
       "source": "Cuply",
       "name": "Otwarte Mistrzostwa Zielonej Góry dla średniozaawansowanych do 4.0 NTRP",
       "start": "2027-01-10",
       "end": "2027-01-10",
       "city": "Zielona Góra",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowe-grand-prix-spin-u-2027-5830",
+      "source": "PLT",
+      "name": "Mikstowe Grand Prix SPIN-u 2027",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "city": "Rzeszów",
       "status": "UNCHECKED",
       "matches_count": 0,
       "checked_at": ""
@@ -585,6 +1036,28 @@
       "checked_at": ""
     },
     {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-opolszczyzny-2027-5801",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Opolszczyzny 2027",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "city": "Zawada k. Opola",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5828",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Lublina 2027",
+      "start": "2027-01-09",
+      "end": "2027-01-09",
+      "city": "Lublin",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://kluby.org/turnieje/12561",
       "source": "Kluby.org",
       "name": "Deblowe Soboty",
@@ -607,6 +1080,72 @@
       "checked_at": ""
     },
     {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-warszawie-2027-5780",
+      "source": "PLT",
+      "name": "PLT 500 - Turniej III Króli w Warszawie 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5794",
+      "source": "PLT",
+      "name": "PLT 250 - Turniej III Króli w Pszczynie 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "city": "Pszczyna",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-dzierzoniowie-2027-5783",
+      "source": "PLT",
+      "name": "PLT 250 - Turniej III Króli w Dzierżoniowie 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "city": "Dzierżoniów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
+      "source": "PLT",
+      "name": "PLT 175 - Turniej III Króli w Elblągu 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "city": "Elbląg",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-pszczynie-2027-5795",
+      "source": "PLT",
+      "name": "PLT 150 - Turniej III Króli w Pszczynie 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "city": "Pszczyna",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowy-turniej-iii-kroli-w-pile-2027-5787",
+      "source": "PLT",
+      "name": "Mikstowy Turniej III Króli w Pile 2027",
+      "start": "2027-01-06",
+      "end": "2027-01-06",
+      "city": "Piła",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=DE919800-8950-4E88-9AE1-04EDEB0AF93C",
       "source": "PZT TOP",
       "name": "SMECZ PIASECZNO",
@@ -618,12 +1157,111 @@
       "checked_at": ""
     },
     {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5799",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Rzeszowa 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Rzeszów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5781",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Gdańska 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Gdańsk",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5825",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Chorzowa 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Chorzów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5813",
+      "source": "PLT",
+      "name": "PLT 250 - Noworoczny Turniej w Otwocku 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Otwock",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Zachodniego Pomorza 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Stargard",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-rzeszowa-2027-5800",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Rzeszowa 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Rzeszów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5782",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Gdańska 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Gdańsk",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5814",
+      "source": "PLT",
+      "name": "PLT 150 - Noworoczny Turniej w Otwocku 2027",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Otwock",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
       "url": "https://kluby.org/turnieje/12528",
       "source": "Kluby.org",
       "name": "Noworoczne Miksty",
       "start": "2027-01-03",
       "end": "2027-01-03",
       "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://kluby.org/turnieje/12637",
+      "source": "Kluby.org",
+      "name": "Indywidualny Turniej Tenisa Open",
+      "start": "2027-01-03",
+      "end": "2027-01-03",
+      "city": "Mińsk Mazowiecki",
       "status": "UNCHECKED",
       "matches_count": 0,
       "checked_at": ""
@@ -646,6 +1284,50 @@
       "start": "2027-01-02",
       "end": "2027-01-02",
       "city": "Rzeszów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778",
+      "source": "PLT",
+      "name": "PLT 250 - Zimowe Mistrzostwa Zachodniego Pomorza 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "Stargard",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5788",
+      "source": "PLT",
+      "name": "PLT 250 - Noworoczny Turniej Peruna 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "Warszawa",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5824",
+      "source": "PLT",
+      "name": "PLT 150 - Zimowe Mistrzostwa Chorzowa 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "Chorzów",
+      "status": "UNCHECKED",
+      "matches_count": 0,
+      "checked_at": ""
+    },
+    {
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-peruna-2027-5789",
+      "source": "PLT",
+      "name": "PLT 150 - Noworoczny Turniej Peruna 2027",
+      "start": "2027-01-02",
+      "end": "2027-01-02",
+      "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
       "checked_at": ""
@@ -703,7 +1385,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": ""
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12527",
@@ -712,9 +1394,9 @@
       "start": "2026-12-27",
       "end": "2026-12-27",
       "city": "Warszawa",
-      "status": "UNCHECKED",
-      "matches_count": 0,
-      "checked_at": ""
+      "status": "FETCHED",
+      "matches_count": 12,
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12574",
@@ -723,9 +1405,9 @@
       "start": "2026-12-27",
       "end": "2026-12-27",
       "city": "Mińsk Mazowiecki",
-      "status": "UNCHECKED",
-      "matches_count": 0,
-      "checked_at": ""
+      "status": "FETCHED",
+      "matches_count": 19,
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych",
@@ -736,7 +1418,7 @@
       "city": "Kołobrzeg",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": ""
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12538",
@@ -747,7 +1429,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": ""
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://cuply.pl/turnieje/otwarte-mistrzostwa-stargardu-cuply-masters-dla-zaawansowanych",
@@ -769,7 +1451,7 @@
       "city": "Kalisz",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=73783B50-9DD9-4890-8E4D-F7BAC830F953",
@@ -780,7 +1462,7 @@
       "city": "Kalisz",
       "status": "FETCHED",
       "matches_count": 41,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
@@ -791,7 +1473,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=639A3EBA-458B-41F0-8A81-7446F36E1ED9",
@@ -802,7 +1484,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12526",
@@ -813,7 +1495,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 30,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-jesienne-mistrzostwa-ozarowa-mazowieckiego-2026-5772",
@@ -835,7 +1517,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-liga-tenisa-45/plt-45-finaly-jesiennych-mistrzostw-polski-2026-5742",
@@ -846,7 +1528,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-finaly-jesiennych-mistrzostw-polski-2026-5744",
@@ -857,7 +1539,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12549",
@@ -868,7 +1550,7 @@
       "city": "Mińsk Mazowiecki",
       "status": "FETCHED",
       "matches_count": 31,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12086",
@@ -890,7 +1572,7 @@
       "city": "Rzeszów",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/debel-finaly-jesiennych-mistrzostw-polski-2026-5743",
@@ -901,7 +1583,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-swiateczny-turniej-w-smolcu-2026-5729",
@@ -934,7 +1616,7 @@
       "city": "Elbląg",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-finaly-jesiennych-mistrzostw-polski-2026-5740",
@@ -945,7 +1627,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-swiateczny-turniej-w-smolcu-2026-5728",
@@ -978,7 +1660,7 @@
       "city": "Giebułtów k. Krakowa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12409",
@@ -1055,7 +1737,7 @@
       "city": "Warszawa",
       "status": "FETCHED",
       "matches_count": 28,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://cuply.pl/turnieje/majeran-zoom-tenis-cup-x",
@@ -1077,7 +1759,7 @@
       "city": "Włocławek",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
@@ -1088,7 +1770,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=5EBAB35A-D94B-4F7F-81E2-CE4ACB127F67",
@@ -1099,7 +1781,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-challenger-2-i-1-liga-1-kolejka-1812",
@@ -1110,7 +1792,7 @@
       "city": "Szczecin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12604",
@@ -1121,7 +1803,7 @@
       "city": "Kielce",
       "status": "FETCHED",
       "matches_count": 34,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12585",
@@ -1132,7 +1814,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
@@ -1143,7 +1825,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=0F436F14-D292-4686-AF9F-C82BC5690CFB",
@@ -1154,7 +1836,7 @@
       "city": "PIASECZNO",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/puchar-plt/puchar-plt-otwarte-jesienne-mistrzostwa-lodzi-2026-5698",
@@ -1165,7 +1847,7 @@
       "city": "Łódź",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikst-grand-prix-spin-u-iii-2026-5631",
@@ -1176,7 +1858,7 @@
       "city": "Rzeszów",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12548",
@@ -1209,7 +1891,7 @@
       "city": "Gorzów Wielkopolski",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
@@ -1220,7 +1902,7 @@
       "city": "Łęczna",
       "status": "FETCHED",
       "matches_count": 40,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=ED76549F-1330-42C6-AA6F-0CB08728D738",
@@ -1231,7 +1913,7 @@
       "city": "Łęczna",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-silesia-bytom-cup-ii-2026-5771",
@@ -1264,7 +1946,7 @@
       "city": "Łódź",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-warszawy-2026-5756",
@@ -1352,7 +2034,7 @@
       "city": "KEDZIERZYN-KOZLE",
       "status": "FETCHED",
       "matches_count": 20,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=4665E584-85BE-4DD2-87B8-EC4376625AED",
@@ -1363,7 +2045,7 @@
       "city": "KEDZIERZYN-KOZLE",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12578",
@@ -1374,7 +2056,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12584",
@@ -1385,7 +2067,7 @@
       "city": "Warszawa",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://kluby.org/turnieje/12372",
@@ -1440,7 +2122,7 @@
       "city": "Płock",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-teho-cup-iv-2026-5683",
@@ -1451,7 +2133,7 @@
       "city": "Trzebownisko",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-ii-liga-tenisa/2-liga-jesienne-mistrzostwa-rakietmanii-2026-5750",
@@ -1462,7 +2144,7 @@
       "city": "Lublin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://polskaligatenisa.pl/turnieje/polska-i-liga-tenisa/1-liga-otwarte-jesienne-mistrzostwa-opolszczyzny-2026-5722",
@@ -1484,7 +2166,7 @@
       "city": "Szczecin",
       "status": "UNCHECKED",
       "matches_count": 0,
-      "checked_at": "2026-12-24"
+      "checked_at": "2026-12-28"
     },
     {
       "url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&Male=&TournamentID=7DA3E68B-CFEE-44A6-A17E-6E6CDD5659DB",
