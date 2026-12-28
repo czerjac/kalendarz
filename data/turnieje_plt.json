@@ -1,8 +1,8 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/lista",
-  "pobrano_utc": "2026-12-27T11:11:55+00:00",
-  "liczba_turniejow": 46,
+  "pobrano_utc": "2026-12-28T13:12:26+00:00",
+  "liczba_turniejow": 53,
   "turnieje": [
     {
       "zrodlo": "PLT",
@@ -204,6 +204,17 @@
     },
     {
       "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Lublina 2027",
+      "miasto": "Lublin",
+      "miejsce": "Rakietmania",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5828",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-09",
+      "data_do": "2027-01-09"
+    },
+    {
+      "zrodlo": "PLT",
       "nazwa": "Zimowe Mistrzostwa Opolszczyzny 2027",
       "miasto": "Zawada k. Opola",
       "miejsce": "Hart Tenis Zawada",
@@ -276,6 +287,17 @@
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5820",
       "kategoria": "PLT 150",
       "ranga": "150",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Mikstowe Grand Prix SPIN-u 2027",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/mikstowe-grand-prix-spin-u-2027-5830",
+      "kategoria": "Deble i Miksty",
+      "ranga": "",
       "data_od": "2027-01-10",
       "data_do": "2027-01-10"
     },
@@ -369,6 +391,28 @@
     },
     {
       "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Lublina 2027",
+      "miasto": "Lublin",
+      "miejsce": "Rakietmania",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-lublina-2027-5829",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Podkarpacia 2027",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-podkarpacia-2027-5832",
+      "kategoria": "PLT 500",
+      "ranga": "500",
+      "data_od": "2027-01-17",
+      "data_do": "2027-01-17"
+    },
+    {
+      "zrodlo": "PLT",
       "nazwa": "Zimowe Mistrzostwa Sopotu 2026",
       "miasto": "Sopot",
       "miejsce": "Sopot Tenis Klub",
@@ -446,6 +490,39 @@
     },
     {
       "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5826",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Singlowe Weekendy w Rudawa Tennis Club 2027",
+      "miasto": "Rudawa k. Krakowa",
+      "miejsce": "Rudawa Tennis Club",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/singlowe-weekendy-w-rudawa-tennis-club-2027-5827",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Deblowe Grand Prix SPIN-u 2027",
+      "miasto": "Rzeszów",
+      "miejsce": "Klub Sportowy SPIN",
+      "url": "https://polskaligatenisa.pl/turnieje/deble-miksty/deblowe-grand-prix-spin-u-2027-5831",
+      "kategoria": "Deble i Miksty",
+      "ranga": "",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24"
+    },
+    {
+      "zrodlo": "PLT",
       "nazwa": "Zimowe Mistrzostwa Dolnego Śląska 2027",
       "miasto": "Smolec k. Wrocławia",
       "miejsce": "Omega Sport",
@@ -517,12 +594,12 @@
     {
       "kategoria": "Deble i Miksty",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 3
+      "liczba": 5
     },
     {
       "kategoria": "PLT 150",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 15
+      "liczba": 16
     },
     {
       "kategoria": "PLT 1500",
@@ -537,12 +614,12 @@
     {
       "kategoria": "PLT 250",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 21
+      "liczba": 24
     },
     {
       "kategoria": "PLT 500",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 1
+      "liczba": 2
     }
   ]
 }

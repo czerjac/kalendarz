@@ -1,19 +1,9 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-27T11:11:47+00:00",
-  "liczba_turniejow": 13,
+  "pobrano_utc": "2026-12-28T13:12:17+00:00",
+  "liczba_turniejow": 12,
   "turnieje": [
-    {
-      "zrodlo": "PZT TOP",
-      "nazwa": "SMECZ PIASECZNO",
-      "data_od": "2026-12-27",
-      "data_do": "2026-12-27",
-      "miasto": "PIASECZNO",
-      "ranga": "3",
-      "kategorie": "60+, 70+, 80+",
-      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=28D47015-257A-4E74-BA28-C4A944868A55"
-    },
     {
       "zrodlo": "PZT TOP",
       "nazwa": "SMECZ PIASECZNO",
