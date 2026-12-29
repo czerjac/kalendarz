@@ -1,12 +1,7 @@
 {
-  "generated_at": "2026-12-28T13:17:24.562006+00:00",
-  "attempted": 42,
+  "generated_at": "2026-12-29T16:37:18.408520+00:00",
+  "attempted": 45,
   "errors": [
-    {
-      "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych",
-      "source": "Cuply",
-      "error": "HTTPError"
-    },
     {
       "url": "https://cuply.pl/turnieje/slt-mexicano-pearls-dla-kobiet-2-liga-rookie-1-kolejka-1112",
       "source": "Cuply",
@@ -99,9 +94,14 @@
       "source": "PLT",
       "error": "ValueError",
       "message": "Nieprawidłowa odpowiedź PLT"
+    },
+    {
+      "url": "https://cuply.pl/turnieje/cuply-masters-kolobrzeg-dla-zaawansowanych",
+      "source": "Cuply",
+      "error": "HTTPError"
     }
   ],
-  "ready": 392,
+  "ready": 394,
   "needs_review": 218,
   "awaiting_adapter": {
     "TKKF Skanda": 1

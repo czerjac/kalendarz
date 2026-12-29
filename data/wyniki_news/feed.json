@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T13:17:24.562006+00:00",
+  "generated_at": "2026-12-29T16:37:18.408520+00:00",
   "run_date": "2026-12-28",
   "cutoff_exclusive": "2026-07-01",
   "weekend_start": "2026-12-25",
@@ -10350,7 +10350,7 @@
       "date_end": "2026-12-19",
       "ready": true,
       "issues": [],
-      "voivodeship": "zachodniopomorskie",
+      "voivodeship": "",
       "cycle": "Cuply",
       "tags": [
         "Cuply"
@@ -10367,7 +10367,7 @@
       "date_end": "2026-12-19",
       "ready": true,
       "issues": [],
-      "voivodeship": "zachodniopomorskie",
+      "voivodeship": "",
       "cycle": "Cuply",
       "tags": [
         "Cuply"
@@ -10494,7 +10494,7 @@
       "date_end": "2026-12-20",
       "ready": true,
       "issues": [],
-      "voivodeship": "zachodniopomorskie",
+      "voivodeship": "",
       "cycle": "Cuply",
       "tags": [
         "Cuply"
@@ -10704,7 +10704,7 @@
     {
       "id": "kluby:12527",
       "title": "Poświąteczne Deble — wyniki (2026-12-27)",
-      "content": "<p>W dniu 27 grudnia 2026 na obiekcie PERUN WESOŁA (Warszawa) rozegrano turniej <em>„Poświąteczne Deble”</em> w kategorii DEBEL (Debel Mężczyzn) DEBEL KOBIETY (Debel Kobiet). Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>DEBEL (Debel Mężczyzn)</h2>\n<h3>Grupa A</h3>\n<p><strong>Osiak Mariusz, Osiak Dariusz</strong> – Janiak Łukasz, Chłopik Jakub 6/0<br>\nBogiel Marcin, Kosowicz Łukasz – <strong>Wojciechowski Filip, Godlewski Piotr</strong> 1/6<br>\n<strong>Osiak Mariusz, Osiak Dariusz</strong> – Wojciechowski Filip, Godlewski Piotr 6/4<br>\n<strong>Bogiel Marcin, Kosowicz Łukasz</strong> – Janiak Łukasz, Chłopik Jakub 6/4<br>\n<strong>Osiak Mariusz, Osiak Dariusz</strong> – Bogiel Marcin, Kosowicz Łukasz 6/3<br>\n<strong>Wojciechowski Filip, Godlewski Piotr</strong> – Janiak Łukasz, Chłopik Jakub 7/5</p>\n<h2>DEBEL KOBIETY (Debel Kobiet)</h2>\n<h3>Grupa A</h3>\n<p>Kaczynska Maja, Konarzewska Karolina – <strong>Żywiecka Monika, Liepelt Agnieszka</strong> 0/6<br>\n<strong>Kot Agnieszka, Zachwiej Paulina</strong> – Walczak Anna, Jabłońska Joanna 6/3 6/4<br>\nKaczynska Maja, Konarzewska Karolina – <strong>Walczak Anna, Jabłońska Joanna</strong> 0/6<br>\nKot Agnieszka, Zachwiej Paulina – <strong>Żywiecka Monika, Liepelt Agnieszka</strong> 4/6 6/2 6/10<br>\nKaczynska Maja, Konarzewska Karolina – <strong>Kot Agnieszka, Zachwiej Paulina</strong> 0/6<br>\n<strong>Walczak Anna, Jabłońska Joanna</strong> – Żywiecka Monika, Liepelt Agnieszka 6/4 6/4</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12527\">Kluby.org — wyniki turnieju</a>.</p>",
+      "content": "<p>W dniu 27 grudnia 2026 na obiekcie Perun Wesoła, Warszawa (Warszawa) rozegrano turniej <em>„Poświąteczne Deble”</em> w kategorii DEBEL (Debel Mężczyzn) DEBEL KOBIETY (Debel Kobiet). Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>DEBEL (Debel Mężczyzn)</h2>\n<h3>Grupa A</h3>\n<p><strong>Osiak Mariusz, Osiak Dariusz</strong> – Janiak Łukasz, Chłopik Jakub 6/0<br>\nBogiel Marcin, Kosowicz Łukasz – <strong>Wojciechowski Filip, Godlewski Piotr</strong> 1/6<br>\n<strong>Osiak Mariusz, Osiak Dariusz</strong> – Wojciechowski Filip, Godlewski Piotr 6/4<br>\n<strong>Bogiel Marcin, Kosowicz Łukasz</strong> – Janiak Łukasz, Chłopik Jakub 6/4<br>\n<strong>Osiak Mariusz, Osiak Dariusz</strong> – Bogiel Marcin, Kosowicz Łukasz 6/3<br>\n<strong>Wojciechowski Filip, Godlewski Piotr</strong> – Janiak Łukasz, Chłopik Jakub 7/5</p>\n<h2>DEBEL KOBIETY (Debel Kobiet)</h2>\n<h3>Grupa A</h3>\n<p>Kaczynska Maja, Konarzewska Karolina – <strong>Żywiecka Monika, Liepelt Agnieszka</strong> 0/6<br>\n<strong>Kot Agnieszka, Zachwiej Paulina</strong> – Walczak Anna, Jabłońska Joanna 6/3 6/4<br>\nKaczynska Maja, Konarzewska Karolina – <strong>Walczak Anna, Jabłońska Joanna</strong> 0/6<br>\nKot Agnieszka, Zachwiej Paulina – <strong>Żywiecka Monika, Liepelt Agnieszka</strong> 4/6 6/2 6/10<br>\nKaczynska Maja, Konarzewska Karolina – <strong>Kot Agnieszka, Zachwiej Paulina</strong> 0/6<br>\n<strong>Walczak Anna, Jabłońska Joanna</strong> – Żywiecka Monika, Liepelt Agnieszka 6/4 6/4</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12527\">Kluby.org — wyniki turnieju</a>.</p>",
       "source_url": "https://kluby.org/turnieje/12527",
       "source": "Kluby.org",
       "date_start": "2026-12-27",
@@ -10713,17 +10713,15 @@
       "issues": [
         "Turniej wielokategoriowy — news wymaga kontroli redakcyjnej"
       ],
-      "voivodeship": "mazowieckie",
-      "cycle": "Grand Prix Mazowsza",
-      "tags": [
-        "Grand Prix Mazowsza"
-      ],
-      "fingerprint": "e1716f47b4cf3b1247a2cf89fff98e7158c88858e3f7dadc76853dfdb4846f19"
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "212717fd04278eef9c4b33423c0cc9aaaaf71816642d2bdcf9d9d0999c6b7068"
     },
     {
       "id": "kluby:12574",
       "title": "Indywidualny Turniej Kobiet — wyniki (2026-12-27)",
-      "content": "<p>W dniu 27 grudnia 2026 na obiekcie KLUB SPORTOWY MASTERS (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Kobiet”</em> w kategorii KOBIETY OPEN. Zawody były częścią cyklu Grand Prix Mazowsza. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p><strong>Replin Anna</strong> – Nasiłowska Izabela 9/1<br>\nGajcy Milena – <strong>Nasiłowska Izabela</strong> 0/9<br>\n<strong>Replin Anna</strong> – Gajcy Milena 9/0</p>\n<h2>Grupa B</h2>\n<p><strong>Korczyńska Anna</strong> – Krupa Iza 9/3<br>\nWojewoda Iwona – <strong>Krupa Iza</strong> 2/9<br>\n<strong>Korczyńska Anna</strong> – Wojewoda Iwona 9/0</p>\n<h2>Grupa C</h2>\n<p>Bernat-Jakubczyk Jolanta – <strong>Kietlińska Agata</strong> 0/9<br>\n<strong>Golonka Ewa</strong> – Kietlińska Agata 9/0<br>\nBernat-Jakubczyk Jolanta – <strong>Golonka Ewa</strong> 8/9</p>\n<h2>Grupa D</h2>\n<p>Kossowska Alicja – <strong>Pardała-Dybał Anna</strong> 7/9<br>\n<strong>Góral Agnieszka</strong> – Pardała-Dybał Anna 9/0<br>\nKossowska Alicja – <strong>Góral Agnieszka</strong> 2/9</p>\n<h2>1/4 finału</h2>\n<p><strong>Golonka Ewa</strong> – Krupa Iza 6/1<br>\n<strong>Replin Anna</strong> – Pardała-Dybał Anna 6/0<br>\n<strong>Góral Agnieszka</strong> – Nasiłowska Izabela 6/0<br>\nKietlińska Agata – <strong>Korczyńska Anna</strong> 0/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Golonka Ewa</strong> – Replin Anna 6/2<br>\n<strong>Góral Agnieszka</strong> – Korczyńska Anna 6/1</p>\n<h2>finał</h2>\n<p><strong>Golonka Ewa</strong> – Góral Agnieszka Brak potwierdzonego wyniku</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12574\">Kluby.org — wyniki turnieju</a>.</p>",
+      "content": "<p>W dniu 27 grudnia 2026 na obiekcie Klub Sportowy Masters, Mińsk Mazowiecki (Mińsk Mazowiecki) rozegrano turniej <em>„Indywidualny Turniej Kobiet”</em> w kategorii KOBIETY OPEN. Poniżej szczegółowe wyniki.</p>\n<p><strong>Wyniki wymagają sprawdzenia; zestawienie może być niepełne.</strong></p>\n<h2>Grupa A</h2>\n<p><strong>Replin Anna</strong> – Nasiłowska Izabela 9/1<br>\nGajcy Milena – <strong>Nasiłowska Izabela</strong> 0/9<br>\n<strong>Replin Anna</strong> – Gajcy Milena 9/0</p>\n<h2>Grupa B</h2>\n<p><strong>Korczyńska Anna</strong> – Krupa Iza 9/3<br>\nWojewoda Iwona – <strong>Krupa Iza</strong> 2/9<br>\n<strong>Korczyńska Anna</strong> – Wojewoda Iwona 9/0</p>\n<h2>Grupa C</h2>\n<p>Bernat-Jakubczyk Jolanta – <strong>Kietlińska Agata</strong> 0/9<br>\n<strong>Golonka Ewa</strong> – Kietlińska Agata 9/0<br>\nBernat-Jakubczyk Jolanta – <strong>Golonka Ewa</strong> 8/9</p>\n<h2>Grupa D</h2>\n<p>Kossowska Alicja – <strong>Pardała-Dybał Anna</strong> 7/9<br>\n<strong>Góral Agnieszka</strong> – Pardała-Dybał Anna 9/0<br>\nKossowska Alicja – <strong>Góral Agnieszka</strong> 2/9</p>\n<h2>1/4 finału</h2>\n<p><strong>Golonka Ewa</strong> – Krupa Iza 6/1<br>\n<strong>Replin Anna</strong> – Pardała-Dybał Anna 6/0<br>\n<strong>Góral Agnieszka</strong> – Nasiłowska Izabela 6/0<br>\nKietlińska Agata – <strong>Korczyńska Anna</strong> 0/6</p>\n<h2>1/2 finału</h2>\n<p><strong>Golonka Ewa</strong> – Replin Anna 6/2<br>\n<strong>Góral Agnieszka</strong> – Korczyńska Anna 6/1</p>\n<h2>finał</h2>\n<p><strong>Golonka Ewa</strong> – Góral Agnieszka Brak potwierdzonego wyniku</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12574\">Kluby.org — wyniki turnieju</a>.</p>",
       "source_url": "https://kluby.org/turnieje/12574",
       "source": "Kluby.org",
       "date_start": "2026-12-27",
@@ -10734,12 +10732,40 @@
         "Brak zakończonego finału",
         "KOBIETY OPEN: Brak części rozegranych meczów lub wyników"
       ],
-      "voivodeship": "mazowieckie",
-      "cycle": "Grand Prix Mazowsza",
-      "tags": [
-        "Grand Prix Mazowsza"
-      ],
-      "fingerprint": "b464a28419cc9d5206c5680971d22bb6bddb6c307ff819bc4b19fe9ecf01e980"
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "a84da5821456810429358b621f640b66704fcaa692c439ecc2830f5ab4b0bcde"
+    },
+    {
+      "id": "kluby:12641",
+      "title": "Turniej Sylwestrowy - kobiety — wyniki (2026-12-27)",
+      "content": "<p>W dniu 27 grudnia 2026 na obiekcie ASAJA SPORT, Płock (Płock) rozegrano turniej <em>„Turniej Sylwestrowy - kobiety”</em> w kategorii KOBIETY OPEN. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p>Niedbała Joanna – <strong>Gajewska Julia</strong> 2/10<br>\n<strong>Krzeska-Gomułka Anna</strong> – Gralicka Monika 10/7<br>\n<strong>Ciska Iwona</strong> – Wypych Alicja 10/6<br>\nWypych Alicja – <strong>Gajewska Julia</strong> 3/10<br>\n<strong>Ciska Iwona</strong> – Gralicka Monika 11/9<br>\nNiedbała Joanna – <strong>Krzeska-Gomułka Anna</strong> 5/10<br>\nKrzeska-Gomułka Anna – <strong>Gajewska Julia</strong> 4/10<br>\nNiedbała Joanna – <strong>Ciska Iwona</strong> 6/10<br>\nWypych Alicja – <strong>Gralicka Monika</strong> 10/12<br>\nGralicka Monika – <strong>Gajewska Julia</strong> 5/10<br>\n<strong>Niedbała Joanna</strong> – Wypych Alicja 10/6<br>\n<strong>Krzeska-Gomułka Anna</strong> – Ciska Iwona 10/5<br>\nCiska Iwona – <strong>Gajewska Julia</strong> 5/10<br>\n<strong>Krzeska-Gomułka Anna</strong> – Wypych Alicja 10/6<br>\nNiedbała Joanna – <strong>Gralicka Monika</strong> 4/10</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12641\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12641",
+      "source": "Kluby.org",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "7d1f1889f3a875b892f09644097031c528c444e734e45d14bb919fa27255cc19"
+    },
+    {
+      "id": "kluby:12642",
+      "title": "Płock: Olejniczak Kamil triumfuje w turnieju Turniej Sylwestrowy - mężczyźni",
+      "content": "<p>W dniu 27 grudnia 2026 na obiekcie ASAJA SPORT, Płock (Płock) rozegrano turniej <em>„Turniej Sylwestrowy - mężczyźni”</em> w kategorii OPEN. W turnieju triumfuje <strong>Olejniczak Kamil</strong>. Poniżej szczegółowe wyniki.</p>\n<h2>Grupa A</h2>\n<p><strong>Olejniczak Kamil</strong> – Dołęgowski Nicolas 12/10<br>\nSzajewski Igor – <strong>Bartosiak Karol</strong> 3/10<br>\nWiniarek Olek – <strong>Adamski Sławomir</strong> 1/10<br>\nAdamski Sławomir – <strong>Dołęgowski Nicolas</strong> 6/10<br>\nWiniarek Olek – <strong>Bartosiak Karol</strong> 1/10<br>\n<strong>Olejniczak Kamil</strong> – Szajewski Igor 10/1<br>\nSzajewski Igor – <strong>Dołęgowski Nicolas</strong> 4/10<br>\n<strong>Olejniczak Kamil</strong> – Winiarek Olek 10/5<br>\n<strong>Adamski Sławomir</strong> – Bartosiak Karol 10/5<br>\nBartosiak Karol – <strong>Dołęgowski Nicolas</strong> 6/10<br>\n<strong>Olejniczak Kamil</strong> – Adamski Sławomir 10/6<br>\n<strong>Szajewski Igor</strong> – Winiarek Olek 10/7<br>\nWiniarek Olek – <strong>Dołęgowski Nicolas</strong> 6/10<br>\nSzajewski Igor – <strong>Adamski Sławomir</strong> 5/10<br>\n<strong>Olejniczak Kamil</strong> – Bartosiak Karol 10/0</p>\n<h2>Grupa B</h2>\n<p><strong>Petera Radosław</strong> – Ciski Andrzej 10/8<br>\nMarcinkowski Damian – <strong>Chyczewski Maciej</strong> 4/10<br>\nEjman Paweł – <strong>Borniński Marcin</strong> 1/10<br>\n<strong>Borniński Marcin</strong> – Ciski Andrzej 10/5<br>\nEjman Paweł – <strong>Chyczewski Maciej</strong> 1/10<br>\n<strong>Petera Radosław</strong> – Marcinkowski Damian 10/1<br>\n<strong>Marcinkowski Damian</strong> – Ciski Andrzej 10/8<br>\n<strong>Petera Radosław</strong> – Ejman Paweł 10/0<br>\n<strong>Borniński Marcin</strong> – Chyczewski Maciej 10/7<br>\n<strong>Chyczewski Maciej</strong> – Ciski Andrzej 10/5<br>\n<strong>Petera Radosław</strong> – Borniński Marcin 10/3<br>\n<strong>Marcinkowski Damian</strong> – Ejman Paweł 10/3<br>\nEjman Paweł – <strong>Ciski Andrzej</strong> 2/10<br>\nMarcinkowski Damian – <strong>Borniński Marcin</strong> 6/10<br>\nPetera Radosław – <strong>Chyczewski Maciej</strong> 6/10</p>\n<h2>Grupa C</h2>\n<p>Flakiewicz Marek – <strong>Gralicki Sławomir</strong> 7/10<br>\n<strong>Dul Piotr</strong> – Piechowicz Aleksander 10/8<br>\nFabiszak Mikołaj – <strong>Antoszkiewicz Witold</strong> 7/10<br>\n<strong>Antoszkiewicz Witold</strong> – Gralicki Sławomir 10/8<br>\nFabiszak Mikołaj – <strong>Piechowicz Aleksander</strong> 1/10<br>\nFlakiewicz Marek – <strong>Dul Piotr</strong> 0/10<br>\n<strong>Dul Piotr</strong> – Gralicki Sławomir 10/1<br>\nFlakiewicz Marek – <strong>Fabiszak Mikołaj</strong> 0/10<br>\nAntoszkiewicz Witold – <strong>Piechowicz Aleksander</strong> 3/10<br>\n<strong>Piechowicz Aleksander</strong> – Gralicki Sławomir 10/6<br>\nFlakiewicz Marek – <strong>Antoszkiewicz Witold</strong> 0/10<br>\n<strong>Dul Piotr</strong> – Fabiszak Mikołaj 10/2<br>\nFabiszak Mikołaj – <strong>Gralicki Sławomir</strong> 4/10<br>\n<strong>Dul Piotr</strong> – Antoszkiewicz Witold 10/0<br>\nFlakiewicz Marek – <strong>Piechowicz Aleksander</strong> 0/10</p>\n<h2>Grupa D</h2>\n<p><strong>Rutkowski Daniel</strong> – Wilk Marek 10/6<br>\n<strong>Swat Konrad</strong> – Gralicki Olek 10/8<br>\n<strong>Gąsiorowski Mateusz</strong> – Nowak Bartosz 10/5<br>\nNowak Bartosz – <strong>Wilk Marek</strong> 9/11<br>\n<strong>Gąsiorowski Mateusz</strong> – Gralicki Olek 10/4<br>\n<strong>Rutkowski Daniel</strong> – Swat Konrad 10/2<br>\nSwat Konrad – <strong>Wilk Marek</strong> 7/10<br>\nRutkowski Daniel – <strong>Gąsiorowski Mateusz</strong> 8/10<br>\n<strong>Nowak Bartosz</strong> – Gralicki Olek 10/4<br>\nGralicki Olek – <strong>Wilk Marek</strong> 4/10<br>\nRutkowski Daniel – <strong>Nowak Bartosz</strong> 7/10<br>\nSwat Konrad – <strong>Gąsiorowski Mateusz</strong> 7/10<br>\nGąsiorowski Mateusz – <strong>Wilk Marek</strong> 8/10<br>\nSwat Konrad – <strong>Nowak Bartosz</strong> 10/12<br>\n<strong>Rutkowski Daniel</strong> – Gralicki Olek 10/4</p>\n<h2>1/8 finału</h2>\n<p>Borniński Marcin – <strong>Piechowicz Aleksander</strong> 4/10<br>\n<strong>Chyczewski Maciej</strong> – Gralicki Sławomir 10/7<br>\n<strong>Nowak Bartosz</strong> – Dołęgowski Nicolas 11/9<br>\nGąsiorowski Mateusz – <strong>Adamski Sławomir</strong> 8/10</p>\n<h2>1/4 finału</h2>\n<p><strong>Olejniczak Kamil</strong> – Piechowicz Aleksander 10/6<br>\n<strong>Chyczewski Maciej</strong> – Wilk Marek 10/7<br>\n<strong>Dul Piotr</strong> – Nowak Bartosz 12/10<br>\nAdamski Sławomir – <strong>Petera Radosław</strong> 7/10</p>\n<h2>1/2 finału</h2>\n<p><strong>Olejniczak Kamil</strong> – Chyczewski Maciej 10/6<br>\n<strong>Dul Piotr</strong> – Petera Radosław 10/4</p>\n<h2>finał</h2>\n<p><strong>Olejniczak Kamil</strong> – Dul Piotr 10/5</p>\n<p>Źródło: <a href=\"https://kluby.org/turnieje/12642\">Kluby.org — wyniki turnieju</a>.</p>",
+      "source_url": "https://kluby.org/turnieje/12642",
+      "source": "Kluby.org",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "ready": true,
+      "issues": [],
+      "voivodeship": "",
+      "cycle": "",
+      "tags": [],
+      "fingerprint": "2cf2dbdbc49f8c5c560ec164ca13e5350e79f0f9770c5eb52f9d94cf3bb2de78"
     },
     {
       "id": "pzt:28D47015-257A-4E74-BA28-C4A944868A55",
