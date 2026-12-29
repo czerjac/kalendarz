@@ -1,8 +1,8 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/lista",
-  "pobrano_utc": "2026-12-28T13:12:26+00:00",
-  "liczba_turniejow": 53,
+  "pobrano_utc": "2026-12-29T12:36:58+00:00",
+  "liczba_turniejow": 58,
   "turnieje": [
     {
       "zrodlo": "PLT",
@@ -586,6 +586,61 @@
       "ranga": "175",
       "data_od": "2027-01-31",
       "data_do": "2027-01-31"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Wielkopolski 2027",
+      "miasto": "Sobota k. Poznania",
+      "miejsce": "Centrum Tenisowe Sobota",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-wielkopolski-2027-5833",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Wielkopolski 2027",
+      "miasto": "Sobota k. Poznania",
+      "miejsce": "Centrum Tenisowe Sobota",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-wielkopolski-2027-5834",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Wielkopolski 2027 [TURNIEJ KOBIET]",
+      "miasto": "Sobota k. Poznania",
+      "miejsce": "Centrum Tenisowe Sobota",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-wielkopolski-2027-turniej-kobiet-5835",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Leszna 2027",
+      "miasto": "Leszno",
+      "miejsce": "Hala Tenisowa Leszno Tenis Klub",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-leszna-2027-5836",
+      "kategoria": "PLT 250",
+      "ranga": "250",
+      "data_od": "2027-02-14",
+      "data_do": "2027-02-14"
+    },
+    {
+      "zrodlo": "PLT",
+      "nazwa": "Zimowe Mistrzostwa Leszna 2027",
+      "miasto": "Leszno",
+      "miejsce": "Hala Tenisowa Leszno Tenis Klub",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-leszna-2027-5837",
+      "kategoria": "PLT 150",
+      "ranga": "150",
+      "data_od": "2027-02-14",
+      "data_do": "2027-02-14"
     }
   ],
   "ostrzezenia": [],
@@ -599,7 +654,7 @@
     {
       "kategoria": "PLT 150",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 16
+      "liczba": 18
     },
     {
       "kategoria": "PLT 1500",
@@ -614,7 +669,7 @@
     {
       "kategoria": "PLT 250",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 24
+      "liczba": 27
     },
     {
       "kategoria": "PLT 500",
