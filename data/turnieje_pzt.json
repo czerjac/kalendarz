@@ -1,8 +1,8 @@
 {
   "zrodlo": "PZT TOP",
   "adres_zrodla": "https://top.pzt.pl/Kalendarz.aspx",
-  "pobrano_utc": "2026-12-29T12:36:50+00:00",
-  "liczba_turniejow": 12,
+  "pobrano_utc": "2026-12-30T11:55:16+00:00",
+  "liczba_turniejow": 15,
   "turnieje": [
     {
       "zrodlo": "PZT TOP",
@@ -26,6 +26,16 @@
     },
     {
       "zrodlo": "PZT TOP",
+      "nazwa": "SMESCZ PIASECZNO",
+      "data_od": "2027-01-08",
+      "data_do": "2027-01-08",
+      "miasto": "PIASECZNO",
+      "ranga": "3",
+      "kategorie": "70+",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=917B0FFD-BF58-4F4C-B5F6-27B607724917"
+    },
+    {
+      "zrodlo": "PZT TOP",
       "nazwa": "\"Quaglia Cup\" TENIS CLUB KK \"ZIMA 2026/27\"",
       "data_od": "2027-01-09",
       "data_do": "2027-01-10",
@@ -43,6 +53,26 @@
       "ranga": "3",
       "kategorie": "Open Amator, Open",
       "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=D8B08A83-75FD-463D-863E-327B4C3B5394"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "SMESCZ PIASECZNO",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10",
+      "miasto": "PIASECZNO",
+      "ranga": "3",
+      "kategorie": "60+, 65+, 75+, 80+",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=F1CA7A7A-C9ED-4F38-96D4-1AD8B9961321"
+    },
+    {
+      "zrodlo": "PZT TOP",
+      "nazwa": "SMESCZ PIASECZNO",
+      "data_od": "2027-01-22",
+      "data_do": "2027-01-22",
+      "miasto": "PIASECZNO",
+      "ranga": "3",
+      "kategorie": "70+",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=C34B00DE-FC26-49EC-B6C9-28B3C53AB600"
     },
     {
       "zrodlo": "PZT TOP",

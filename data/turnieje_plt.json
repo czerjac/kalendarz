@@ -1,8 +1,8 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/lista",
-  "pobrano_utc": "2026-12-29T12:36:58+00:00",
-  "liczba_turniejow": 58,
+  "pobrano_utc": "2026-12-30T11:55:24+00:00",
+  "liczba_turniejow": 56,
   "turnieje": [
     {
       "zrodlo": "PLT",
@@ -12,17 +12,6 @@
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5824",
       "kategoria": "PLT 150",
       "ranga": "150",
-      "data_od": "2027-01-02",
-      "data_do": "2027-01-02"
-    },
-    {
-      "zrodlo": "PLT",
-      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778",
-      "kategoria": "PLT 250",
-      "ranga": "250",
       "data_od": "2027-01-02",
       "data_do": "2027-01-02"
     },
@@ -127,34 +116,12 @@
     },
     {
       "zrodlo": "PLT",
-      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779",
-      "kategoria": "PLT 150",
-      "ranga": "150",
-      "data_od": "2027-01-03",
-      "data_do": "2027-01-03"
-    },
-    {
-      "zrodlo": "PLT",
       "nazwa": "Turniej III Króli w Dzierżoniowie 2027",
       "miasto": "Dzierżoniów",
       "miejsce": "Korty Vamos Dzierżoniów",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-dzierzoniowie-2027-5783",
       "kategoria": "PLT 250",
       "ranga": "250",
-      "data_od": "2027-01-06",
-      "data_do": "2027-01-06"
-    },
-    {
-      "zrodlo": "PLT",
-      "nazwa": "Turniej III Króli w Elblągu 2027",
-      "miasto": "Elbląg",
-      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
-      "kategoria": "PLT 175",
-      "ranga": "175",
       "data_od": "2027-01-06",
       "data_do": "2027-01-06"
     },
@@ -578,6 +545,17 @@
     },
     {
       "zrodlo": "PLT",
+      "nazwa": "Turniej III Króli w Elblągu 2027",
+      "miasto": "Elbląg",
+      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
+      "kategoria": "PLT 175",
+      "ranga": "175",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31"
+    },
+    {
+      "zrodlo": "PLT",
       "nazwa": "Zimowe Mistrzostwa Otwocka 2027",
       "miasto": "Otwock",
       "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
@@ -654,7 +632,7 @@
     {
       "kategoria": "PLT 150",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 18
+      "liczba": 17
     },
     {
       "kategoria": "PLT 1500",
@@ -669,7 +647,7 @@
     {
       "kategoria": "PLT 250",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 27
+      "liczba": 26
     },
     {
       "kategoria": "PLT 500",

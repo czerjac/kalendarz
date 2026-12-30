@@ -1,11 +1,11 @@
 {
-  "wygenerowano_utc": "2026-12-29T12:37:25+00:00",
-  "liczba_turniejow": 129,
+  "wygenerowano_utc": "2026-12-30T11:55:50+00:00",
+  "liczba_turniejow": 132,
   "liczba_wg_zrodla": {
-    "Kluby.org": 49,
-    "PLT": 58,
+    "Kluby.org": 51,
+    "PLT": 56,
     "Cuply": 10,
-    "PZT TOP": 12
+    "PZT TOP": 15
   },
   "odfiltrowano_turnieje_mlodziezowe": 2,
   "liczba_potencjalnych_par_duplikatow": 0,
@@ -192,6 +192,43 @@
       "grupy_uczestnikow": []
     },
     {
+      "id": "b1943c6fd8d837",
+      "zrodlo": "Cuply",
+      "cykl": "Cuply",
+      "nazwa": "Christmas CUP 2027",
+      "data_od": "2027-01-02",
+      "data_do": "2027-01-03",
+      "miasto": "Gorzów Wielkopolski",
+      "miejsce": "Gorzowskie Centrum Tenisowe, Gorzów Wielkopolski",
+      "kategorie": "",
+      "typ_gry": "Debel",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "ranga": "",
+      "url": "https://cuply.pl/turnieje/christmas-cup-2027",
+      "status": "nadchodzacy",
+      "wojewodztwo": "lubuskie",
+      "szczegoly": {
+        "system_gier": "Grupowy + pucharowy",
+        "limit_uczestnikow": "40",
+        "typ_gry": "Debel",
+        "zapisy_url": "https://cuply.pl/turnieje/christmas-cup-2027",
+        "szczegoly_url": "https://cuply.pl/turnieje/christmas-cup-2027",
+        "adres": "Gorzowskie Centrum Tenisowe, Okulickiego 18 , Gorzów Wielkopolski"
+      },
+      "adres": "Gorzowskie Centrum Tenisowe, Okulickiego 18 , Gorzów Wielkopolski",
+      "system_gier": "Grupowy + pucharowy",
+      "limit_uczestnikow": "40",
+      "zapisy_url": "https://cuply.pl/turnieje/christmas-cup-2027",
+      "organizacja": "Cuply",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "grupy_uczestnikow": []
+    },
+    {
       "id": "ab47228e02478b",
       "zrodlo": "Kluby.org",
       "cykl": "",
@@ -254,47 +291,6 @@
       "zapisy_url": "https://kluby.org/turnieje/12611/zapisy",
       "organizacja": "Kluby.org",
       "kategoria_zrodla": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
-      "grupy_uczestnikow": []
-    },
-    {
-      "id": "d7d0206a61cd68",
-      "zrodlo": "PLT",
-      "cykl": "PLT",
-      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
-      "data_od": "2027-01-02",
-      "data_do": "2027-01-02",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
-      "kategorie": "",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "180 zł",
-      "ranga": "250",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778",
-      "status": "nadchodzacy",
-      "wojewodztwo": "pomorskie",
-      "szczegoly": {
-        "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
-        "adres": "Stargard, ul. Władysława Broniewskiego 19",
-        "wojewodztwo": "pomorskie",
-        "wpisowe": "180 zł",
-        "system_gier": "Faza grupowa + pucharowa",
-        "limit_uczestnikow": "12",
-        "nawierzchnia": "Trawiasta",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-zachodniego-pomorza-2027-5778%2Finformacje",
-        "szczegoly_url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-2027-5778/informacje"
-      },
-      "adres": "Stargard, ul. Władysława Broniewskiego 19",
-      "system_gier": "Faza grupowa + pucharowa",
-      "limit_uczestnikow": "12",
-      "nawierzchnia": "Trawiasta",
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-zachodniego-pomorza-2027-5778%2Finformacje",
-      "organizacja": "Polska Liga Tenisa",
-      "kategoria_zrodla": "PLT 250",
       "rodzaje_gry": [
         "singiel"
       ],
@@ -805,47 +801,6 @@
       "grupy_uczestnikow": []
     },
     {
-      "id": "0fd5936a4e7343",
-      "zrodlo": "PLT",
-      "cykl": "PLT",
-      "nazwa": "Zimowe Mistrzostwa Zachodniego Pomorza 2027",
-      "data_od": "2027-01-03",
-      "data_do": "2027-01-03",
-      "miasto": "Stargard",
-      "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
-      "kategorie": "",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "180 zł",
-      "ranga": "150",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779",
-      "status": "nadchodzacy",
-      "wojewodztwo": "pomorskie",
-      "szczegoly": {
-        "miejsce": "SOT Stargardzki Ośrodek Tenisowy",
-        "adres": "Stargard, ul. Władysława Broniewskiego 19",
-        "wojewodztwo": "pomorskie",
-        "wpisowe": "180 zł",
-        "system_gier": "Faza grupowa + pucharowa",
-        "limit_uczestnikow": "12",
-        "nawierzchnia": "Trawiasta",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-zachodniego-pomorza-5779%2Finformacje",
-        "szczegoly_url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-zachodniego-pomorza-5779/informacje"
-      },
-      "adres": "Stargard, ul. Władysława Broniewskiego 19",
-      "system_gier": "Faza grupowa + pucharowa",
-      "limit_uczestnikow": "12",
-      "nawierzchnia": "Trawiasta",
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-zachodniego-pomorza-5779%2Finformacje",
-      "organizacja": "Polska Liga Tenisa",
-      "kategoria_zrodla": "PLT 150",
-      "rodzaje_gry": [
-        "singiel"
-      ],
-      "grupy_uczestnikow": []
-    },
-    {
       "id": "46351c0c0dbf33",
       "zrodlo": "Kluby.org",
       "cykl": "Grand Prix Mazowsza",
@@ -919,11 +874,11 @@
       "ranga": "250",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/turniej-iii-kroli-w-dzierzoniowie-2027-5783",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Korty Vamos Dzierżoniów",
         "adres": "Dzierżoniów, Staszica 32",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "170 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -938,47 +893,6 @@
       "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fturniej-iii-kroli-w-dzierzoniowie-2027-5783%2Finformacje",
       "organizacja": "Polska Liga Tenisa",
       "kategoria_zrodla": "PLT 250",
-      "rodzaje_gry": [
-        "singiel"
-      ],
-      "grupy_uczestnikow": []
-    },
-    {
-      "id": "b65d970cd05ae5",
-      "zrodlo": "PLT",
-      "cykl": "PLT",
-      "nazwa": "Turniej III Króli w Elblągu 2027",
-      "data_od": "2027-01-06",
-      "data_do": "2027-01-06",
-      "miasto": "Elbląg",
-      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
-      "kategorie": "",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "269 zł",
-      "ranga": "175",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
-      "status": "nadchodzacy",
-      "wojewodztwo": "warmińsko-mazurskie",
-      "szczegoly": {
-        "miejsce": "Ośrodek Tenisowy Kazimierzowo",
-        "adres": "Elbląg, Kazimierzowo 4F",
-        "wojewodztwo": "warmińsko-mazurskie",
-        "wpisowe": "269 zł",
-        "system_gier": "Faza grupowa + pucharowa",
-        "limit_uczestnikow": "12",
-        "nawierzchnia": "Trawiasta",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-elblaga-2027-5793%2Finformacje",
-        "szczegoly_url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793/informacje"
-      },
-      "adres": "Elbląg, Kazimierzowo 4F",
-      "system_gier": "Faza grupowa + pucharowa",
-      "limit_uczestnikow": "12",
-      "nawierzchnia": "Trawiasta",
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-elblaga-2027-5793%2Finformacje",
-      "organizacja": "Polska Liga Tenisa",
-      "kategoria_zrodla": "PLT 175",
       "rodzaje_gry": [
         "singiel"
       ],
@@ -1201,6 +1115,56 @@
         "singiel"
       ],
       "grupy_uczestnikow": []
+    },
+    {
+      "id": "9701ab6dfc1886",
+      "zrodlo": "PZT TOP",
+      "cykl": "TOP PZT",
+      "nazwa": "SMESCZ PIASECZNO",
+      "data_od": "2027-01-08",
+      "data_do": "2027-01-08",
+      "miasto": "PIASECZNO",
+      "miejsce": "",
+      "kategorie": "70+",
+      "typ_gry": "Gra podwójna; Mężczyźni; Grupy + Grupy 8",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "Zawodnik zrzeszony: 70,00 zł | Zawodnik NST: 110,00 zł | Opis | Gra podwójna 70+ początek gier 13.00",
+      "ranga": "3",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=917B0FFD-BF58-4F4C-B5F6-27B607724917",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+        "adres": "05-500 PIASECZNO",
+        "kategorie": "70+",
+        "termin_zgloszen": "2027-01-07 21:00",
+        "termin_odwolan": "2027-01-07 20:00",
+        "dyrektor_turnieju": "Samojłowicz Krzysztof",
+        "sedzia_naczelny": "Sędzia nieustalony",
+        "szczegoly_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=917B0FFD-BF58-4F4C-B5F6-27B607724917",
+        "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=917B0FFD-BF58-4F4C-B5F6-27B607724917",
+        "kontakt": "tel.: 501655772",
+        "wpisowe": "Zawodnik zrzeszony: 70,00 zł | Zawodnik NST: 110,00 zł | Opis | Gra podwójna 70+ początek gier 13.00",
+        "typ_gry": "Gra podwójna; Mężczyźni; Grupy + Grupy 8",
+        "opis": "05-500 Siedliska, Mostowa 4"
+      },
+      "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+      "adres": "05-500 PIASECZNO",
+      "termin_zgloszen": "2027-01-07 21:00",
+      "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=917B0FFD-BF58-4F4C-B5F6-27B607724917",
+      "opis": "05-500 Siedliska, Mostowa 4",
+      "kontakt": "tel.: 501655772",
+      "dyrektor_turnieju": "Samojłowicz Krzysztof",
+      "sedzia_naczelny": "Sędzia nieustalony",
+      "organizacja": "TOP PZT",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "grupy_uczestnikow": [
+        "mężczyźni"
+      ]
     },
     {
       "id": "cab1f619f2e697",
@@ -1596,11 +1560,11 @@
       "ranga": "250",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5802",
       "status": "nadchodzacy",
-      "wojewodztwo": "zachodniopomorskie",
+      "wojewodztwo": "pomorskie",
       "szczegoly": {
         "miejsce": "Baltic Tennis Club Kołobrzeg",
         "adres": "Kołobrzeg, Sikorskiego 1",
-        "wojewodztwo": "zachodniopomorskie",
+        "wojewodztwo": "pomorskie",
         "wpisowe": "169 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -1738,20 +1702,72 @@
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
         "nawierzchnia": "Twarda",
-        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797%2Finformacje",
+        "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
         "szczegoly_url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797/informacje"
       },
       "adres": "Ożarów Mazowiecki, ul. Strzykulska 6A",
       "system_gier": "Faza grupowa + pucharowa",
       "limit_uczestnikow": "12",
       "nawierzchnia": "Twarda",
-      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-ozarowa-mazowieckiego-2027-5797%2Finformacje",
+      "zapisy_url": "https://polskaligatenisa.pl/rejestracja",
       "organizacja": "Polska Liga Tenisa",
       "kategoria_zrodla": "PLT 150",
       "rodzaje_gry": [
         "singiel"
       ],
       "grupy_uczestnikow": []
+    },
+    {
+      "id": "e8b4198ded74e2",
+      "zrodlo": "PZT TOP",
+      "cykl": "TOP PZT",
+      "nazwa": "SMESCZ PIASECZNO",
+      "data_od": "2027-01-10",
+      "data_do": "2027-01-10",
+      "miasto": "PIASECZNO",
+      "miejsce": "",
+      "kategorie": "60+, 65+, 75+, 80+",
+      "typ_gry": "Gra pojedyncza; Mężczyźni; Grupy + Grupy 8",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "Zawodnik zrzeszony: 140,00 zł | Zawodnik NST: 180,00 zł | Opis | 60+ początek gier 14.00 | 65+ początek gier 14,00 | 75+ 80+ początek gier 10,00",
+      "ranga": "3",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=F1CA7A7A-C9ED-4F38-96D4-1AD8B9961321",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+        "adres": "05-500 PIASECZNO",
+        "kategorie": "60+, 65+, 75+, 80+",
+        "termin_zgloszen": "2027-01-09 20:59",
+        "termin_odwolan": "2027-01-09 20:59",
+        "dyrektor_turnieju": "Samojłowicz Krzysztof",
+        "sedzia_naczelny": "Sędzia nieustalony",
+        "pilka": "Tretorn Control+",
+        "szczegoly_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=F1CA7A7A-C9ED-4F38-96D4-1AD8B9961321",
+        "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=F1CA7A7A-C9ED-4F38-96D4-1AD8B9961321",
+        "kontakt": "tel.: 501655772",
+        "wpisowe": "Zawodnik zrzeszony: 140,00 zł | Zawodnik NST: 180,00 zł | Opis | 60+ początek gier 14.00 | 65+ początek gier 14,00 | 75+ 80+ początek gier 10,00",
+        "typ_gry": "Gra pojedyncza; Mężczyźni; Grupy + Grupy 8",
+        "opis": "05-500 Siedliska, Mostowa 4"
+      },
+      "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+      "adres": "05-500 PIASECZNO",
+      "termin_zgloszen": "2027-01-09 20:59",
+      "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=F1CA7A7A-C9ED-4F38-96D4-1AD8B9961321",
+      "opis": "05-500 Siedliska, Mostowa 4",
+      "kontakt": "tel.: 501655772",
+      "dyrektor_turnieju": "Samojłowicz Krzysztof",
+      "sedzia_naczelny": "Sędzia nieustalony",
+      "pilka": "Tretorn Control+",
+      "organizacja": "TOP PZT",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": [
+        "mężczyźni"
+      ]
     },
     {
       "id": "1034c551925929",
@@ -1938,11 +1954,11 @@
       "ranga": "250",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5790",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Omega Sport",
         "adres": "Smolec k. Wrocławia, ul. Granitowa 4",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "269 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -1979,11 +1995,11 @@
       "ranga": "150",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-smolca-2027-5791",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Omega Sport",
         "adres": "Smolec k. Wrocławia, ul. Granitowa 4",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "269 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -2153,11 +2169,11 @@
       "ranga": "250",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5784",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Sinet Legnica",
         "adres": "Legnica, ul. Bielańska 29",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "249 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -2556,11 +2572,11 @@
       "ranga": "175",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-legnicy-2027-5785",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Sinet Legnica",
         "adres": "Legnica, ul. Bielańska 29",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "249 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -2966,6 +2982,58 @@
       ]
     },
     {
+      "id": "8d8a256d227b8d",
+      "zrodlo": "PZT TOP",
+      "cykl": "TOP PZT",
+      "nazwa": "SMESCZ PIASECZNO",
+      "data_od": "2027-01-22",
+      "data_do": "2027-01-22",
+      "miasto": "PIASECZNO",
+      "miejsce": "",
+      "kategorie": "70+",
+      "typ_gry": "Gra podwójna; Mężczyźni; Grupy + Grupy 8",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "Zawodnik zrzeszony: 70,00 zł | Zawodnik NST: 110,00 zł | Opis | Gra podwójna 70+",
+      "ranga": "3",
+      "url": "http://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=C34B00DE-FC26-49EC-B6C9-28B3C53AB600",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+        "adres": "05-500 PIASECZNO",
+        "kategorie": "70+",
+        "termin_zgloszen": "2027-01-21 21:00",
+        "termin_odwolan": "2027-01-21 21:00",
+        "dyrektor_turnieju": "Samojłowicz Krzysztof",
+        "sedzia_naczelny": "Sędzia nieustalony",
+        "pilka": "Tretorn Control+",
+        "szczegoly_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=C34B00DE-FC26-49EC-B6C9-28B3C53AB600",
+        "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=C34B00DE-FC26-49EC-B6C9-28B3C53AB600",
+        "kontakt": "tel.: 5016557726",
+        "wpisowe": "Zawodnik zrzeszony: 70,00 zł | Zawodnik NST: 110,00 zł | Opis | Gra podwójna 70+",
+        "typ_gry": "Gra podwójna; Mężczyźni; Grupy + Grupy 8",
+        "opis": "05-500 Siedliska, Mostowa 4"
+      },
+      "organizator": "Smecz Bogumił i Wspólnicy Sp. j. /Smecz Siedliska-Piaseczno/",
+      "adres": "05-500 PIASECZNO",
+      "termin_zgloszen": "2027-01-21 21:00",
+      "zapisy_url": "https://portal.pzt.pl/TournamentResults.aspx?CategoryID=AIS&TournamentID=C34B00DE-FC26-49EC-B6C9-28B3C53AB600",
+      "opis": "05-500 Siedliska, Mostowa 4",
+      "kontakt": "tel.: 5016557726",
+      "dyrektor_turnieju": "Samojłowicz Krzysztof",
+      "sedzia_naczelny": "Sędzia nieustalony",
+      "pilka": "Tretorn Control+",
+      "organizacja": "TOP PZT",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "debel"
+      ],
+      "grupy_uczestnikow": [
+        "mężczyźni"
+      ]
+    },
+    {
       "id": "1a1b1a09bd7476",
       "zrodlo": "PZT TOP",
       "cykl": "TOP PZT",
@@ -3101,6 +3169,51 @@
       ]
     },
     {
+      "id": "cac2b72fa86f6f",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "Cztery Pory Roku 4/4 - Zima 2027 / Singiel M Open",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-23",
+      "miasto": "Warszawa",
+      "miejsce": "KORTY MACIEJA",
+      "kategorie": "OPEN",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "150zł",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12657",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "miejsce": "KORTY MACIEJA",
+        "adres": "Korty Macieja, Warszawa",
+        "kategorie": "OPEN",
+        "wpisowe": "150zł",
+        "dyrektor_turnieju": "Zbigniew Głuchowski",
+        "telefon_organizatora": "514646853",
+        "termin_zgloszen": "na turniej odbywają się za pośrednictwem formularza zgłoszeniowego:",
+        "zapisy_url": "https://kluby.org/turnieje/12657/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12657",
+        "opis": "CZTERY PORY ROKU – EDYCJA ZIMOWA ❄️\nZapraszamy na ostatni turniej całorocznego cyklu Cztery Pory Roku organizowanego przez Korty Macieja.\n23.01.2027 – Singiel Mężczyzn\n24.01.2027 – Singiel Kobiet\nKorty Macieja, ul. Batalionów Chłopskich 106 Wpisowe: 150 zł\nZimowa edycja będzie decydującym etapem rywalizacji rankingowej. Po jej zakończeniu poznamy ośmiu najlepszych zawodników oraz osiem najlepszych zawodniczek całego cyklu, którzy latem 2027 roku zmierzą się w prestiżowym turnieju finałowym MASTERS.\nTo ostatnia szansa na zdobycie punktów rankingowych i awans do grona najlepszych!\nSportowe emocje, zdrowa rywalizacja i świetna tenisowa atmosfera gwarantowane!\nDo zobaczenia na kortach!\nRegulamin\nREGULAMIN TURNIEJU CZTERY PORY ROKU – EDYCJA ZIMOWA\nOrganizatorem turnieju są Korty Macieja.\nTurniej przeznaczony jest dla amatorów tenisa ziemnego.\nRozgrywki prowadzone są w dwóch kategoriach: singiel mężczyzn oraz singiel kobiet.\nWarunkiem uczestnictwa jest dokonanie zgłoszenia oraz uiszczenie wpisowego w wysokości 150 zł.\nSystem rozgrywek zostanie ustalony przez organizatora w zależności od liczby zgłoszonych uczestników.\nWyniki turnieju zostaną uwzględnione w klasyfikacji generalnej cyklu Cztery Pory Roku.\nOśmiu najlepszych zawodników oraz osiem najlepszych zawodniczek klasyfikacji końcowej uzyska kwalifikację do letniego turnieju MASTERS 2027.\nUczestnicy zobowiązani są do przestrzegania zasad fair play oraz regulaminu obiektu.\nKwestie organizacyjne i sporne rozstrzyga organizator.",
+        "kontakt": "514646853"
+      },
+      "adres": "Korty Macieja, Warszawa",
+      "termin_zgloszen": "na turniej odbywają się za pośrednictwem formularza zgłoszeniowego:",
+      "zapisy_url": "https://kluby.org/turnieje/12657/zapisy",
+      "opis": "CZTERY PORY ROKU – EDYCJA ZIMOWA ❄️\nZapraszamy na ostatni turniej całorocznego cyklu Cztery Pory Roku organizowanego przez Korty Macieja.\n23.01.2027 – Singiel Mężczyzn\n24.01.2027 – Singiel Kobiet\nKorty Macieja, ul. Batalionów Chłopskich 106 Wpisowe: 150 zł\nZimowa edycja będzie decydującym etapem rywalizacji rankingowej. Po jej zakończeniu poznamy ośmiu najlepszych zawodników oraz osiem najlepszych zawodniczek całego cyklu, którzy latem 2027 roku zmierzą się w prestiżowym turnieju finałowym MASTERS.\nTo ostatnia szansa na zdobycie punktów rankingowych i awans do grona najlepszych!\nSportowe emocje, zdrowa rywalizacja i świetna tenisowa atmosfera gwarantowane!\nDo zobaczenia na kortach!\nRegulamin\nREGULAMIN TURNIEJU CZTERY PORY ROKU – EDYCJA ZIMOWA\nOrganizatorem turnieju są Korty Macieja.\nTurniej przeznaczony jest dla amatorów tenisa ziemnego.\nRozgrywki prowadzone są w dwóch kategoriach: singiel mężczyzn oraz singiel kobiet.\nWarunkiem uczestnictwa jest dokonanie zgłoszenia oraz uiszczenie wpisowego w wysokości 150 zł.\nSystem rozgrywek zostanie ustalony przez organizatora w zależności od liczby zgłoszonych uczestników.\nWyniki turnieju zostaną uwzględnione w klasyfikacji generalnej cyklu Cztery Pory Roku.\nOśmiu najlepszych zawodników oraz osiem najlepszych zawodniczek klasyfikacji końcowej uzyska kwalifikację do letniego turnieju MASTERS 2027.\nUczestnicy zobowiązani są do przestrzegania zasad fair play oraz regulaminu obiektu.\nKwestie organizacyjne i sporne rozstrzyga organizator.",
+      "telefon_organizatora": "514646853",
+      "kontakt": "514646853",
+      "dyrektor_turnieju": "Zbigniew Głuchowski",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": []
+    },
+    {
       "id": "8eff9fb5b1d9c4",
       "zrodlo": "Kluby.org",
       "cykl": "Grand Prix Mazowsza",
@@ -3215,11 +3328,11 @@
       "ranga": "150",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-kolobrzegu-2027-5803",
       "status": "nadchodzacy",
-      "wojewodztwo": "zachodniopomorskie",
+      "wojewodztwo": "pomorskie",
       "szczegoly": {
         "miejsce": "Baltic Tennis Club Kołobrzeg",
         "adres": "Kołobrzeg, Sikorskiego 1",
-        "wojewodztwo": "zachodniopomorskie",
+        "wojewodztwo": "pomorskie",
         "wpisowe": "169 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -3479,11 +3592,11 @@
       "ranga": "250",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5804",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Omega Sport",
         "adres": "Smolec k. Wrocławia, ul. Granitowa 4",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "269 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -3520,11 +3633,11 @@
       "ranga": "150",
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-dolnego-slaska-2027-5805",
       "status": "nadchodzacy",
-      "wojewodztwo": "śląskie",
+      "wojewodztwo": "dolnośląskie",
       "szczegoly": {
         "miejsce": "Omega Sport",
         "adres": "Smolec k. Wrocławia, ul. Granitowa 4",
-        "wojewodztwo": "śląskie",
+        "wojewodztwo": "dolnośląskie",
         "wpisowe": "269 zł",
         "system_gier": "Faza grupowa + pucharowa",
         "limit_uczestnikow": "12",
@@ -3625,6 +3738,53 @@
         "singiel"
       ],
       "grupy_uczestnikow": []
+    },
+    {
+      "id": "7818a544bc306b",
+      "zrodlo": "Kluby.org",
+      "cykl": "",
+      "nazwa": "Cztery Pory Roku 4/4 - Zima 2027 / Singiel K Open",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24",
+      "miasto": "Warszawa",
+      "miejsce": "KORTY MACIEJA",
+      "kategorie": "KOBIETY OPEN",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "150zł",
+      "ranga": "",
+      "url": "https://kluby.org/turnieje/12658",
+      "status": "nadchodzacy",
+      "wojewodztwo": "mazowieckie",
+      "szczegoly": {
+        "miejsce": "KORTY MACIEJA",
+        "adres": "Korty Macieja, Warszawa",
+        "kategorie": "KOBIETY OPEN",
+        "wpisowe": "150zł",
+        "dyrektor_turnieju": "Zbigniew Głuchowski",
+        "telefon_organizatora": "514 646 853",
+        "termin_zgloszen": "na turniej odbywają się za pośrednictwem formularza zgłoszeniowego:",
+        "zapisy_url": "https://kluby.org/turnieje/12658/zapisy",
+        "szczegoly_url": "https://kluby.org/turnieje/12658",
+        "opis": "CZTERY PORY ROKU – EDYCJA ZIMOWA ❄️\nZapraszamy na ostatni turniej całorocznego cyklu Cztery Pory Roku organizowanego przez Korty Macieja.\n23.01.2027 – Singiel Mężczyzn\n24.01.2027 – Singiel Kobiet\nKorty Macieja, ul. Batalionów Chłopskich 106 Wpisowe: 150 zł\nZimowa edycja będzie decydującym etapem rywalizacji rankingowej. Po jej zakończeniu poznamy ośmiu najlepszych zawodników oraz osiem najlepszych zawodniczek całego cyklu, którzy latem 2027 roku zmierzą się w prestiżowym turnieju finałowym MASTERS.\nTo ostatnia szansa na zdobycie punktów rankingowych i awans do grona najlepszych!\nSportowe emocje, zdrowa rywalizacja i świetna tenisowa atmosfera gwarantowane!\nDo zobaczenia na kortach!\nRegulamin\nREGULAMIN TURNIEJU CZTERY PORY ROKU – EDYCJA ZIMOWA\nOrganizatorem turnieju są Korty Macieja.\nTurniej przeznaczony jest dla amatorów tenisa ziemnego.\nRozgrywki prowadzone są w dwóch kategoriach: singiel mężczyzn oraz singiel kobiet.\nWarunkiem uczestnictwa jest dokonanie zgłoszenia oraz uiszczenie wpisowego w wysokości 150 zł.\nSystem rozgrywek zostanie ustalony przez organizatora w zależności od liczby zgłoszonych uczestników.\nWyniki turnieju zostaną uwzględnione w klasyfikacji generalnej cyklu Cztery Pory Roku.\nOśmiu najlepszych zawodników oraz osiem najlepszych zawodniczek klasyfikacji końcowej uzyska kwalifikację do letniego turnieju MASTERS 2027.\nUczestnicy zobowiązani są do przestrzegania zasad fair play oraz regulaminu obiektu.\nKwestie organizacyjne i sporne rozstrzyga organizator.",
+        "kontakt": "514 646 853"
+      },
+      "adres": "Korty Macieja, Warszawa",
+      "termin_zgloszen": "na turniej odbywają się za pośrednictwem formularza zgłoszeniowego:",
+      "zapisy_url": "https://kluby.org/turnieje/12658/zapisy",
+      "opis": "CZTERY PORY ROKU – EDYCJA ZIMOWA ❄️\nZapraszamy na ostatni turniej całorocznego cyklu Cztery Pory Roku organizowanego przez Korty Macieja.\n23.01.2027 – Singiel Mężczyzn\n24.01.2027 – Singiel Kobiet\nKorty Macieja, ul. Batalionów Chłopskich 106 Wpisowe: 150 zł\nZimowa edycja będzie decydującym etapem rywalizacji rankingowej. Po jej zakończeniu poznamy ośmiu najlepszych zawodników oraz osiem najlepszych zawodniczek całego cyklu, którzy latem 2027 roku zmierzą się w prestiżowym turnieju finałowym MASTERS.\nTo ostatnia szansa na zdobycie punktów rankingowych i awans do grona najlepszych!\nSportowe emocje, zdrowa rywalizacja i świetna tenisowa atmosfera gwarantowane!\nDo zobaczenia na kortach!\nRegulamin\nREGULAMIN TURNIEJU CZTERY PORY ROKU – EDYCJA ZIMOWA\nOrganizatorem turnieju są Korty Macieja.\nTurniej przeznaczony jest dla amatorów tenisa ziemnego.\nRozgrywki prowadzone są w dwóch kategoriach: singiel mężczyzn oraz singiel kobiet.\nWarunkiem uczestnictwa jest dokonanie zgłoszenia oraz uiszczenie wpisowego w wysokości 150 zł.\nSystem rozgrywek zostanie ustalony przez organizatora w zależności od liczby zgłoszonych uczestników.\nWyniki turnieju zostaną uwzględnione w klasyfikacji generalnej cyklu Cztery Pory Roku.\nOśmiu najlepszych zawodników oraz osiem najlepszych zawodniczek klasyfikacji końcowej uzyska kwalifikację do letniego turnieju MASTERS 2027.\nUczestnicy zobowiązani są do przestrzegania zasad fair play oraz regulaminu obiektu.\nKwestie organizacyjne i sporne rozstrzyga organizator.",
+      "telefon_organizatora": "514 646 853",
+      "kontakt": "514 646 853",
+      "dyrektor_turnieju": "Zbigniew Głuchowski",
+      "organizacja": "Kluby.org",
+      "kategoria_zrodla": "",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": [
+        "kobiety"
+      ]
     },
     {
       "id": "c27e0a4b5bf5a6",
@@ -3841,7 +4001,7 @@
         "termin_zgloszen": "do 26 stycznia 2027 r. lub do wyczerpania limitu zgłoszeń",
         "zapisy_url": "https://kluby.org/turnieje/12609/zapisy",
         "szczegoly_url": "https://kluby.org/turnieje/12609",
-        "opis": "TADY CUP 2027 - XIII Urodzinowy Turniej Deblowy\nZapraszamy na 13. edycję TADY CUP - tradycyjnego turnieju deblowego organizowanego z okazji urodzin Tadeusza, który na stałe wpisał się w kalendarz wydarzeń Centrum Tenisowego Zwierzyniec.\n- Limit uczestników: 20 par\n- System rozgrywek: grupowo-pucharowy\n- Zapisy: do 26 stycznia 2027 r. lub do wyczerpania limitu zgłoszeń\n- Zgłoszenia: online\nJak co roku liczymy na sportową rywalizację, dobrą atmosferę i wspólne świętowanie urodzin Tadeusza.\nDo zobaczenia na kortach Zwierzyńca!",
+        "opis": "TADY CUP 2027 - XIII Urodzinowy Turniej Deblowy\nZapraszamy na 13. edycję TADY CUP - tradycyjnego turnieju deblowego organizowanego z okazji urodzin Tadeusza, który na stałe wpisał się w kalendarz wydarzeń Centrum Tenisowego Zwierzyniec.\n- Limit uczestników: 20 par\n- System rozgrywek: grupowo-pucharowy\n- Zapisy: do 26 stycznia 2027 r. lub do wyczerpania limitu zgłoszeń\n- Zgłoszenia: online\nJak co roku liczymy na sportową rywalizację, dobrą atmosferę i wspólne świętowanie urodzin Tadeusza.\nDo zobaczenia na kortach Zwierzyńca :)\nRegulamin\nUwaga!\nWycofania z turnieju przyjmujemy do 26. stycznia włącznie. Wycofanie po losowaniu skutkuje koniecznością wpłaty wpisowego od obu graczy z pary.\nDziękujemy za zrozumienie.",
         "limit_uczestnikow": "20",
         "kontakt": "697710624 | ctzwierzyniec@gmail.com"
       },
@@ -3849,7 +4009,7 @@
       "termin_zgloszen": "do 26 stycznia 2027 r. lub do wyczerpania limitu zgłoszeń",
       "limit_uczestnikow": "20",
       "zapisy_url": "https://kluby.org/turnieje/12609/zapisy",
-      "opis": "TADY CUP 2027 - XIII Urodzinowy Turniej Deblowy\nZapraszamy na 13. edycję TADY CUP - tradycyjnego turnieju deblowego organizowanego z okazji urodzin Tadeusza, który na stałe wpisał się w kalendarz wydarzeń Centrum Tenisowego Zwierzyniec.\n- Limit uczestników: 20 par\n- System rozgrywek: grupowo-pucharowy\n- Zapisy: do 26 stycznia 2027 r. lub do wyczerpania limitu zgłoszeń\n- Zgłoszenia: online\nJak co roku liczymy na sportową rywalizację, dobrą atmosferę i wspólne świętowanie urodzin Tadeusza.\nDo zobaczenia na kortach Zwierzyńca!",
+      "opis": "TADY CUP 2027 - XIII Urodzinowy Turniej Deblowy\nZapraszamy na 13. edycję TADY CUP - tradycyjnego turnieju deblowego organizowanego z okazji urodzin Tadeusza, który na stałe wpisał się w kalendarz wydarzeń Centrum Tenisowego Zwierzyniec.\n- Limit uczestników: 20 par\n- System rozgrywek: grupowo-pucharowy\n- Zapisy: do 26 stycznia 2027 r. lub do wyczerpania limitu zgłoszeń\n- Zgłoszenia: online\nJak co roku liczymy na sportową rywalizację, dobrą atmosferę i wspólne świętowanie urodzin Tadeusza.\nDo zobaczenia na kortach Zwierzyńca :)\nRegulamin\nUwaga!\nWycofania z turnieju przyjmujemy do 26. stycznia włącznie. Wycofanie po losowaniu skutkuje koniecznością wpłaty wpisowego od obu graczy z pary.\nDziękujemy za zrozumienie.",
       "telefon_organizatora": "697710624",
       "email_organizatora": "ctzwierzyniec@gmail.com",
       "kontakt": "697710624 | ctzwierzyniec@gmail.com",
@@ -4101,7 +4261,7 @@
       "id": "911982fd2e6526",
       "zrodlo": "Kluby.org",
       "cykl": "",
-      "nazwa": "Mixt Americano",
+      "nazwa": "Mixt Americano x WOŚP",
       "data_od": "2027-01-30",
       "data_do": "2027-01-30",
       "miasto": "Żyrardów",
@@ -4145,6 +4305,47 @@
         "kobiety",
         "mężczyźni"
       ]
+    },
+    {
+      "id": "b65d970cd05ae5",
+      "zrodlo": "PLT",
+      "cykl": "PLT",
+      "nazwa": "Turniej III Króli w Elblągu 2027",
+      "data_od": "2027-01-31",
+      "data_do": "2027-01-31",
+      "miasto": "Elbląg",
+      "miejsce": "Ośrodek Tenisowy Kazimierzowo",
+      "kategorie": "",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "269 zł",
+      "ranga": "175",
+      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793",
+      "status": "nadchodzacy",
+      "wojewodztwo": "warmińsko-mazurskie",
+      "szczegoly": {
+        "miejsce": "Ośrodek Tenisowy Kazimierzowo",
+        "adres": "Elbląg, Kazimierzowo 4F",
+        "wojewodztwo": "warmińsko-mazurskie",
+        "wpisowe": "269 zł",
+        "system_gier": "Faza grupowa + pucharowa",
+        "limit_uczestnikow": "12",
+        "nawierzchnia": "Trawiasta",
+        "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-elblaga-2027-5793%2Finformacje",
+        "szczegoly_url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-elblaga-2027-5793/informacje"
+      },
+      "adres": "Elbląg, Kazimierzowo 4F",
+      "system_gier": "Faza grupowa + pucharowa",
+      "limit_uczestnikow": "12",
+      "nawierzchnia": "Trawiasta",
+      "zapisy_url": "https://polskaligatenisa.pl/logowanie?returnUrl=%2Fturnieje%2Fturnieje-plt%2Fzimowe-mistrzostwa-elblaga-2027-5793%2Finformacje",
+      "organizacja": "Polska Liga Tenisa",
+      "kategoria_zrodla": "PLT 175",
+      "rodzaje_gry": [
+        "singiel"
+      ],
+      "grupy_uczestnikow": []
     },
     {
       "id": "d0c916e45e9002",
@@ -4396,48 +4597,6 @@
       ],
       "grupy_uczestnikow": [
         "kobiety"
-      ]
-    },
-    {
-      "id": "9c19adc9b4f15e",
-      "zrodlo": "Cuply",
-      "cykl": "Cuply",
-      "nazwa": "Cuply Masters Zielona Góra 31.01 dla zaawansowanych",
-      "data_od": "2027-01-31",
-      "data_do": "2027-01-31",
-      "miasto": "Zielona Góra",
-      "miejsce": "Przytok Tennis Club, Zielona Góra",
-      "kategorie": "",
-      "typ_gry": "Singiel",
-      "poziom": "Cuply Masters (dla zaawansowanych amatorów)",
-      "plec": "Wszyscy",
-      "wpisowe": "",
-      "ranga": "",
-      "url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych",
-      "status": "nadchodzacy",
-      "wojewodztwo": "lubuskie",
-      "szczegoly": {
-        "system_gier": "Grupowy + pucharowy",
-        "limit_uczestnikow": "16",
-        "typ_gry": "Singiel",
-        "poziom": "Cuply Masters (dla zaawansowanych amatorów)",
-        "plec": "Wszyscy",
-        "zapisy_url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych",
-        "szczegoly_url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych",
-        "adres": "Przytok Tennis Club, Golfowa 1, Zielona Góra"
-      },
-      "adres": "Przytok Tennis Club, Golfowa 1, Zielona Góra",
-      "system_gier": "Grupowy + pucharowy",
-      "limit_uczestnikow": "16",
-      "zapisy_url": "https://cuply.pl/turnieje/cuply-masters-zielona-gora-3101-dla-zaawansowanych",
-      "organizacja": "Cuply",
-      "kategoria_zrodla": "",
-      "rodzaje_gry": [
-        "singiel"
-      ],
-      "grupy_uczestnikow": [
-        "kobiety",
-        "mężczyźni"
       ]
     },
     {
@@ -5792,16 +5951,16 @@
       ]
     }
   ],
-  "regiony_aktualizacja_utc": "2026-12-29T12:37:37+00:00",
+  "regiony_aktualizacja_utc": "2026-12-30T11:56:01+00:00",
   "liczba_turniejow_bez_wojewodztwa": 2,
-  "szczegoly_aktualizacja_utc": "2026-12-29T12:38:39+00:00",
-  "szczegoly_pobrano_w_tym_przebiegu": 36,
+  "szczegoly_aktualizacja_utc": "2026-12-30T11:57:45+00:00",
+  "szczegoly_pobrano_w_tym_przebiegu": 68,
   "szczegoly_bledy_w_tym_przebiegu": 0,
   "liczba_wg_organizacji": {
     "Cuply": 10,
-    "Kluby.org": 49,
-    "Polska Liga Tenisa": 58,
-    "TOP PZT": 12
+    "Kluby.org": 51,
+    "Polska Liga Tenisa": 56,
+    "TOP PZT": 15
   },
   "filtry": {
     "organizacje": [
@@ -5826,6 +5985,7 @@
       "PLT 500"
     ],
     "wojewodztwa": [
+      "dolnośląskie",
       "lubelskie",
       "lubuskie",
       "mazowieckie",
@@ -5857,9 +6017,9 @@
     "przyklady_bez_rodzaju_gry": []
   },
   "kontrola_jakosci": {
-    "sprawdzono_utc": "2026-12-29T12:38:39+00:00",
-    "liczba_przed": 129,
-    "liczba_po": 129,
+    "sprawdzono_utc": "2026-12-30T11:57:45+00:00",
+    "liczba_przed": 132,
+    "liczba_po": 132,
     "odrzucono": 0,
     "zasada": "PZT: odrzucamy wielotygodniowe ligi/challenge oraz trwające rekordy bez drabinki i meczów co najmniej 7 dni po starcie"
   }

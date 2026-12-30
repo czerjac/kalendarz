@@ -1,7 +1,7 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-29T12:37:23+00:00",
-  "liczba_turniejow": 51,
+  "pobrano_utc": "2026-12-30T11:55:49+00:00",
+  "liczba_turniejow": 53,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
@@ -9,7 +9,7 @@
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 32
+      "liczba": 34
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -225,6 +225,16 @@
     },
     {
       "zrodlo": "Kluby.org",
+      "nazwa": "Cztery Pory Roku 4/4 - Zima 2027 / Singiel M Open",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-23",
+      "miasto": "Warszawa",
+      "miejsce": "Korty Macieja, Warszawa",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12657"
+    },
+    {
+      "zrodlo": "Kluby.org",
       "nazwa": "TENES GPM Single Cup OPEN",
       "data_od": "2027-01-23",
       "data_do": "2027-01-23",
@@ -262,6 +272,16 @@
       "miejsce": "STREFA SPORTU, Rzeszów",
       "kategorie": "DEBEL",
       "url": "https://kluby.org/turnieje/12623"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Cztery Pory Roku 4/4 - Zima 2027 / Singiel K Open",
+      "data_od": "2027-01-24",
+      "data_do": "2027-01-24",
+      "miasto": "Warszawa",
+      "miejsce": "Korty Macieja, Warszawa",
+      "kategorie": "KOBIETY OPEN",
+      "url": "https://kluby.org/turnieje/12658"
     },
     {
       "zrodlo": "Kluby.org",
@@ -335,7 +355,7 @@
     },
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "Mixt Americano",
+      "nazwa": "Mixt Americano x WOŚP",
       "data_od": "2027-01-30",
       "data_do": "2027-01-30",
       "miasto": "Żyrardów",
