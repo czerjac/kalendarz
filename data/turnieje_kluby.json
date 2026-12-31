@@ -1,6 +1,6 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-30T11:55:49+00:00",
+  "pobrano_utc": "2026-12-31T12:24:00+00:00",
   "liczba_turniejow": 53,
   "miesiace_sprawdzone": [
     {
@@ -35,16 +35,6 @@
   "turnieje": [
     {
       "zrodlo": "Kluby.org",
-      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. Basic+",
-      "data_od": "2027-01-01",
-      "data_do": "2027-01-01",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "DEBEL",
-      "url": "https://kluby.org/turnieje/12614"
-    },
-    {
-      "zrodlo": "Kluby.org",
       "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. OPEN",
       "data_od": "2027-01-01",
       "data_do": "2027-01-01",
@@ -52,6 +42,16 @@
       "miejsce": "TENES Klub Sportowy, Warszawa",
       "kategorie": "DEBEL",
       "url": "https://kluby.org/turnieje/12615"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Singlowy - kat. Club",
+      "data_od": "2027-01-01",
+      "data_do": "2027-01-01",
+      "miasto": "Warszawa",
+      "miejsce": "TENES Klub Sportowy, Warszawa",
+      "kategorie": "OPEN",
+      "url": "https://kluby.org/turnieje/12659"
     },
     {
       "zrodlo": "Kluby.org",
