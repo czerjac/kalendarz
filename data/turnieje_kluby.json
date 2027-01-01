@@ -1,15 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2026-12-31T12:24:00+00:00",
-  "liczba_turniejow": 53,
+  "pobrano_utc": "2027-01-01T12:53:47+00:00",
+  "liczba_turniejow": 52,
   "miesiace_sprawdzone": [
     {
-      "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2026-12-01&data_do=2026-12-31&zakladka=0",
-      "liczba": 41
-    },
-    {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 34
+      "liczba": 33
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -30,6 +26,10 @@
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-06-01&data_do=2027-06-30&zakladka=0",
       "liczba": 2
+    },
+    {
+      "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-07-01&data_do=2027-07-31&zakladka=0",
+      "liczba": 0
     }
   ],
   "turnieje": [
@@ -42,16 +42,6 @@
       "miejsce": "TENES Klub Sportowy, Warszawa",
       "kategorie": "DEBEL",
       "url": "https://kluby.org/turnieje/12615"
-    },
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Singlowy - kat. Club",
-      "data_od": "2027-01-01",
-      "data_do": "2027-01-01",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "OPEN",
-      "url": "https://kluby.org/turnieje/12659"
     },
     {
       "zrodlo": "Kluby.org",

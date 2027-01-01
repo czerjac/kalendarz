@@ -1,8 +1,8 @@
 {
   "zrodlo": "PLT",
   "adres_startowy": "https://polskaligatenisa.pl/turnieje/lista",
-  "pobrano_utc": "2026-12-31T12:23:34+00:00",
-  "liczba_turniejow": 56,
+  "pobrano_utc": "2027-01-01T12:53:06+00:00",
+  "liczba_turniejow": 54,
   "turnieje": [
     {
       "zrodlo": "PLT",
@@ -39,17 +39,6 @@
     },
     {
       "zrodlo": "PLT",
-      "nazwa": "Zimowe Mistrzostwa Chorzowa 2027",
-      "miasto": "Chorzów",
-      "miejsce": "Starochorzowskie Centrum Sportu Sokół",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-chorzowa-2027-5825",
-      "kategoria": "PLT 250",
-      "ranga": "250",
-      "data_od": "2027-01-03",
-      "data_do": "2027-01-03"
-    },
-    {
-      "zrodlo": "PLT",
       "nazwa": "Zimowe Mistrzostwa Gdańska 2027",
       "miasto": "Gdańsk",
       "miejsce": "Szkoła Tenisa Diłaj",
@@ -67,17 +56,6 @@
       "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/zimowe-mistrzostwa-gdanska-2027-5782",
       "kategoria": "PLT 150",
       "ranga": "150",
-      "data_od": "2027-01-03",
-      "data_do": "2027-01-03"
-    },
-    {
-      "zrodlo": "PLT",
-      "nazwa": "Noworoczny Turniej w Otwocku 2027",
-      "miasto": "Otwock",
-      "miejsce": "Prestige Court - Otwocka Akademia Tenisa",
-      "url": "https://polskaligatenisa.pl/turnieje/turnieje-plt/noworoczny-turniej-w-otwocku-2027-5813",
-      "kategoria": "PLT 250",
-      "ranga": "250",
       "data_od": "2027-01-03",
       "data_do": "2027-01-03"
     },
@@ -647,7 +625,7 @@
     {
       "kategoria": "PLT 250",
       "url": "https://polskaligatenisa.pl/turnieje/lista",
-      "liczba": 26
+      "liczba": 24
     },
     {
       "kategoria": "PLT 500",
