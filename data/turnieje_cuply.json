@@ -1,7 +1,7 @@
 {
   "zrodlo": "Cuply",
   "adres_zrodla": "https://cuply.pl/turnieje",
-  "pobrano_utc": "2026-12-30T11:55:18+00:00",
+  "pobrano_utc": "2027-01-02T11:31:13+00:00",
   "liczba_turniejow": 10,
   "turnieje": [
     {
@@ -84,6 +84,19 @@
     },
     {
       "zrodlo": "Cuply",
+      "nazwa": "Australian Open - gorzowski szlem",
+      "data_od": "2027-01-23",
+      "data_do": "2027-01-24",
+      "miasto": "Gorzów Wielkopolski",
+      "miejsce": "Gorzowskie Centrum Tenisowe, Gorzów Wielkopolski",
+      "typ_gry": "",
+      "poziom": "",
+      "plec": "",
+      "wpisowe": "",
+      "url": "https://cuply.pl/turnieje/AO%202027%20gorzowski%20szlem"
+    },
+    {
+      "zrodlo": "Cuply",
       "nazwa": "Cuply Masters Stargard 23.01 dla zaawansowanych",
       "data_od": "2027-01-23",
       "data_do": "2027-01-23",
@@ -120,19 +133,6 @@
       "plec": "",
       "wpisowe": "",
       "url": "https://cuply.pl/turnieje/cuply-futures-stargard-3001-dla-poczatkujacych-do-25-ntrp"
-    },
-    {
-      "zrodlo": "Cuply",
-      "nazwa": "Cuply Challenger Kołobrzeg do 4.0 NTRP",
-      "data_od": "2027-01-31",
-      "data_do": "2027-01-31",
-      "miasto": "Kołobrzeg",
-      "miejsce": "Baltic Tennis Club Kołobrzeg, Kołobrzeg",
-      "typ_gry": "",
-      "poziom": "",
-      "plec": "",
-      "wpisowe": "",
-      "url": "https://cuply.pl/turnieje/cuply-challenger-kolobrzeg-do-40-ntrp"
     }
   ]
 }

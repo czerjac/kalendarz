@@ -1,11 +1,11 @@
 {
   "zrodlo": "Kluby.org",
-  "pobrano_utc": "2027-01-01T12:53:47+00:00",
+  "pobrano_utc": "2027-01-02T11:32:00+00:00",
   "liczba_turniejow": 52,
   "miesiace_sprawdzone": [
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-01-01&data_do=2027-01-31&zakladka=0",
-      "liczba": 33
+      "liczba": 34
     },
     {
       "url": "https://kluby.org/tenis/turnieje?filtr=1&opcja=kalendarz&data_od=2027-02-01&data_do=2027-02-28&zakladka=0",
@@ -33,16 +33,6 @@
     }
   ],
   "turnieje": [
-    {
-      "zrodlo": "Kluby.org",
-      "nazwa": "NOWOROCZNA PRYWATKA LAT 90. Turniej Deblowo-Mixtowy - kat. OPEN",
-      "data_od": "2027-01-01",
-      "data_do": "2027-01-01",
-      "miasto": "Warszawa",
-      "miejsce": "TENES Klub Sportowy, Warszawa",
-      "kategorie": "DEBEL",
-      "url": "https://kluby.org/turnieje/12615"
-    },
     {
       "zrodlo": "Kluby.org",
       "nazwa": "Noworoczny Turniej Deblowy Kobiet",
@@ -92,6 +82,16 @@
       "miejsce": "Perun Wesoła, Warszawa",
       "kategorie": "DEBEL MIKST",
       "url": "https://kluby.org/turnieje/12528"
+    },
+    {
+      "zrodlo": "Kluby.org",
+      "nazwa": "Perun Kids Cup",
+      "data_od": "2027-01-03",
+      "data_do": "2027-01-03",
+      "miasto": "Warszawa",
+      "miejsce": "Perun Wesoła, Warszawa",
+      "kategorie": "TENIS10 CZERWONA (Dziewczynki) TENIS10 CZERWONA (Chłopcy)",
+      "url": "https://kluby.org/turnieje/12664"
     },
     {
       "zrodlo": "Kluby.org",
